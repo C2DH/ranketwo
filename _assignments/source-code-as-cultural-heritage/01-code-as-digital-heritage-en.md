@@ -21,12 +21,12 @@ Every app, website and digital service we use today is built on layers of source
 ### 1.a Source code: from technical function to cultural expression | 25 mins  
 <!-- section-contents -->
  
-Look at the image below. It is a piece of paper from 1978, containing a short handwritten text by computer scientist [Brian Kernighan](https://en.wikipedia.org/wiki/Brian_Kernighan), reproduced on dot-matrix computer paper. Before reading on, take a moment to consider: what do you think this document does? Who was it written for, a human or a machine?
+Look at the image below. It is a piece of paper, containing a short handwritten text by computer scientist [Brian Kernighan](https://en.wikipedia.org/wiki/Brian_Kernighan), reproduced on dot-matrix computer paper. Before reading on, take a moment to consider: what do you think this document does? Who was it written for, a human or a machine?
 
 ![The famous “Hello, World!” program written in C by Brian Kernighan on dot-matrix computer paper, from The C Programming Language (1978)](/assets/images/source-code-as-cultural-heritage/hello-world-brian-kernighan-1978.jpg "Hello World program by Brian Kernighan")
-Figure 1 Brian Kernighan,“Hello, World!” program in C, handwritten and reproduced on dot-matrix computer paper. Published in *The C Programming Language*, 1978. *Credit: Brian Kernighan, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hello_World_Brian_Kernighan_1978.jpg)*
+Figure 1 Brian Kernighan,“Hello, World!” program in C, handwritten and reproduced on dot-matrix computer paper, made for Artsy's *Algorythm Auction*. Based on Kernighan's 1974 Bell Labs memo *Programming in C: A Tutorial*; the example was reprinted in *The C Programming Language*, 1978. *Credit: Brian Kernighan, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hello_World_Brian_Kernighan_1978.jpg)*
 
-Now try to execute the same piece of code yourself. Click on the link and press `Run`: [W3Schools editor](https://www.w3schools.com/cpp/trycpp.asp?filename=demo_helloworld) 
+Now try to execute the same piece of code yourself. Click on the link and press `Run`: [W3Schools editor](https://www.w3schools.com/c/tryc.php?filename=demo_helloworld) 
 
 You’ve just executed a program that has been reproduced by generations of programmers. The phrase “Hello, World!” has become a classic first output, symbolising the first step in learning any new programming language.
 
@@ -69,7 +69,7 @@ Let us examine this aspect from the perspective of video games.
 
 > A 2023 study by the Video Game History Foundation and the Software Preservation Network measured the scale of this loss. The study found that 87 percent of classic video games released in the United States before 2010 are no longer commercially available. The situation is even more severe for early games: less than 3 percent of titles released before 1985 have been reissued. The period from roughly 1977 to 1985 marked the emergence of home computing and the first generation of commercial video games; these availability rates are nonetheless comparable to the survival rates of American silent films (14 percent) and pre-World War II audio recordings (10 percent) ([Video Game History Foundation 2023](https://gamehistory.org/study-explainer/)).
 
-Many classic video games survive only as reverse-engineered approximations after their original code was lost through corporate restructuring, technological changes or simple neglect. Reverse engineering is the process of deconstructing a digital object, whether finished or unfinished, to understand its design and composition in the absence of full access to the original source code or documentation. It enables programmers to recreate software functionality, but the resulting code is an approximation rather than the historical original. For a more detailed introduction to reverse engineering as a method for historical research, see the *Programming Historian* lesson [Reverse Engineering Born-Digital Artefacts: A Beginner’s Guide](https://programminghistorian.org/en/lessons/reverse-engineering-born-digital-artefacts) (Demleitner and Gammenthaler 2026).
+Many classic video games survive only as executable code after their original source was lost through corporate restructuring, technological changes or simple neglect. Reverse engineering is the process of deconstructing a digital object, whether finished or unfinished, to understand its design and composition in the absence of full access to the original source code or documentation. It enables programmers to recreate software functionality, but the resulting code is an approximation rather than the historical original. For a more detailed introduction to reverse engineering as a method for historical research, see the *Programming Historian* lesson [Reverse Engineering Born-Digital Artefacts: A Beginner’s Guide](https://programminghistorian.org/en/lessons/reverse-engineering-born-digital-artefacts) (Demleitner and Gammenthaler 2026).
 
 Look at the image below. You are looking at a storage medium from 1984. It contains a complete software program – a video game called Jet Set Willy, popular in the early home computing era. Before reading on, consider the following questions: What do you think is stored on this cassette? And what do you think might be missing from it?
 
@@ -118,7 +118,7 @@ These documents show how digital heritage recognition has developed over time an
 Questions for reflection:
 
 1. How does the 2003 Charter define digital heritage, and where might source code fit within this definition? Consider the language used and the types of materials mentioned.
-2. Looking at the 2023 UNESCO article, what specific arguments are presented for treating source code as heritage? How has this perspective evolved over the twenty years since the original Charter?
+2. Looking at the 2023 UNESCO article, what specific arguments are presented for treating source code as heritage? How has this perspective evolved over the twenty years since the original Charter? 
 3. What specific benefits does code preservation offer to society, and in which fields (legacy, research, etc.) is it recognized as having particular value?
 
 
