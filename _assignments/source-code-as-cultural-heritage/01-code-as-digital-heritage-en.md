@@ -133,13 +133,13 @@ Questions for reflection:
 ### Reading/viewing suggestions
 <!-- section-contents --> 
 
-Abelson, Harold, and Gerald Jay Sussman. 1996. *Structure and Interpretation of Computer Programs*. 2nd ed. Cambridge, MA: MIT Press. [URL](https://sarabander.github.io/sicp/html/index.xhtml)
+Abelson, Harold, and Gerald Jay Sussman. 1996. *Structure and Interpretation of Computer Programs*. 2nd ed. Cambridge, MA: MIT Press. [URL](https://sarabander.github.io/sicp/html/index.xhtml){:target="_blank"}
 
 Chen, Su-shing. 2001. “The Paradox of Digital Preservation”. *Computer* 34 (3): 24–28.
 
-De Mol, Liesbeth, Maarten Bullynck. What's in a name? Origins, transpositions and transformations of the triptych Algorithm -Code -Program. J. Abbate and S. Dick. Abstractions and embodiments. New histories of computing and society, Johns Hopkins, 2022. [URL](https://hal.science/hal-03081203) 
+De Mol, Liesbeth, Maarten Bullynck. What's in a name? Origins, transpositions and transformations of the triptych Algorithm -Code -Program. J. Abbate and S. Dick. Abstractions and embodiments. New histories of computing and society, Johns Hopkins, 2022. [URL](https://hal.science/hal-03081203){:target="_blank"} 
 
-Knuth, Donald. 1984. “Literate Programming”. *The Computer Journal* 27 (2): 97–111. [URL](https://www.cs.tufts.edu/~nr/cs257/archive/literate-programming/01-knuth-lp.pdf) 
+Knuth, Donald. 1984. “Literate Programming”. *The Computer Journal* 27 (2): 97–111. [URL](https://www.cs.tufts.edu/~nr/cs257/archive/literate-programming/01-knuth-lp.pdf){:target="_blank"} 
 
 Petzold, Charles. 1999. Code: *The Hidden Language of Computer Hardware and Software*. Redmond, WA: Microsoft Press. 
 
@@ -148,13 +148,13 @@ Tanenbaum, Andrew S. 2012. *Structured Computer Organization*. 6th ed. Upper Sad
 
 **Digital heritage theory and preservation challenges**
 
-Conway, Paul. 1996. *Preservation in the Digital World*. Commission on Preservation and Access. [URL](https://www.clir.org/pubs/reports/pub154/)
+Conway, Paul. 1996. *Preservation in the Digital World*. Commission on Preservation and Access. [URL](https://www.clir.org/pubs/reports/pub154/){:target="_blank"}
 
-Kirschenbaum, Matthew G., Richard Ovenden, and Gabriela Redwine. “Digital Forensics and Born-Digital Content in Cultural Heritage Collections”. *CLIR*, December 2010. [URL](https://www.clir.org/pubs/reports/pub149/)
+Kirschenbaum, Matthew G., Richard Ovenden, and Gabriela Redwine. “Digital Forensics and Born-Digital Content in Cultural Heritage Collections”. *CLIR*, December 2010. [URL](https://www.clir.org/pubs/reports/pub149/){:target="_blank"}
 
-Musiani, Francesca, and Valérie Schafer. 2016. “Digital Heritage and Heritagization”. *RESET: Recherches en Sciences Sociales sur Internet* 6. [DOI](https://doi.org/10.4000/reset.806)
+Musiani, Francesca, and Valérie Schafer. 2016. “Digital Heritage and Heritagization”. *RESET: Recherches en Sciences Sociales sur Internet* 6. [DOI](https://doi.org/10.4000/reset.806){:target="_blank"}
 
-Shustek, Len. 2006. “What Should We Collect to Preserve the History of Software?” *IEEE Annals of the History of Computing* 28 (4): 112–111. [DOI](https://doi.org/10.1109/MAHC.2006.78)
+Shustek, Len. 2006. “What Should We Collect to Preserve the History of Software?” *IEEE Annals of the History of Computing* 28 (4): 112–111. [DOI](https://doi.org/10.1109/MAHC.2006.78){:target="_blank"}
 
 
 **On Jet Set Willy**
