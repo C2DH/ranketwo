@@ -40,7 +40,7 @@ But where did this tradition come from? It can be traced back to Brian Kernighan
 ### 1.b Source code as a historical source | 30 mins
 <!-- section-contents -->
 
-Go to the *[Source Code Exhibition](https://www.sourcecode-exhibition.softwareheritage.org/)*and examine the following document: 
+Go to the *[Source Code Exhibition](https://www.sourcecode-exhibition.softwareheritage.org/)* and examine the following document: 
 [OPTIMIZING THE FUTURE: the Fortran Source Code of the Latin American World Model](https://www.sourcecode-exhibition.softwareheritage.org/optimizing-the-future-the-fortran-source-code-of-the-latin-american-world-model/){:target="_blank"}.
 
 The [Latin American World Model (LAWM)](https://encyclopedia.pub/entry/31189){:target="_blank"} was a program developed in the 1970s by a multidisciplinary Argentinian team as an explicit political response to Western-dominated global models of development. Its source code, preserved as a printed sheet, is written in [Fortran](https://en.wikipedia.org/wiki/Fortran){:target="_blank"}, one of the earliest programming languages, developed in 1957 for scientific computing.
@@ -133,13 +133,13 @@ Questions for reflection:
 ### Reading/viewing suggestions
 <!-- section-contents --> 
 
-Abelson, Harold, and Gerald Jay Sussman. 1996. *Structure and Interpretation of Computer Programs*. 2nd ed. Cambridge, MA: MIT Press. https://sarabander.github.io/sicp/html/index.xhtml
+Abelson, Harold, and Gerald Jay Sussman. 1996. *Structure and Interpretation of Computer Programs*. 2nd ed. Cambridge, MA: MIT Press. [URL](https://sarabander.github.io/sicp/html/index.xhtml)
 
 Chen, Su-shing. 2001. “The Paradox of Digital Preservation”. *Computer* 34 (3): 24–28.
 
-De Mol, Liesbeth, Maarten Bullynck. What's in a name? Origins, transpositions and transformations of the triptych Algorithm -Code -Program. J. Abbate and S. Dick. Abstractions and embodiments. New histories of computing and society, Johns Hopkins, 2022. ⟨hal-03081203v3⟩ https://hal.science/hal-03081203 
+De Mol, Liesbeth, Maarten Bullynck. What's in a name? Origins, transpositions and transformations of the triptych Algorithm -Code -Program. J. Abbate and S. Dick. Abstractions and embodiments. New histories of computing and society, Johns Hopkins, 2022. [URL](https://hal.science/hal-03081203) 
 
-Knuth, Donald. 1984. “Literate Programming”. *The Computer Journal* 27 (2): 97–111. https://www.cs.tufts.edu/~nr/cs257/archive/literate-programming/01-knuth-lp.pdf 
+Knuth, Donald. 1984. “Literate Programming”. *The Computer Journal* 27 (2): 97–111. [URL](https://www.cs.tufts.edu/~nr/cs257/archive/literate-programming/01-knuth-lp.pdf) 
 
 Petzold, Charles. 1999. Code: *The Hidden Language of Computer Hardware and Software*. Redmond, WA: Microsoft Press. 
 
@@ -148,18 +148,18 @@ Tanenbaum, Andrew S. 2012. *Structured Computer Organization*. 6th ed. Upper Sad
 
 **Digital heritage theory and preservation challenges**
 
-Conway, Paul. 1996. *Preservation in the Digital World*. Commission on Preservation and Access. https://www.clir.org/pubs/reports/pub154/
+Conway, Paul. 1996. *Preservation in the Digital World*. Commission on Preservation and Access. [URL](https://www.clir.org/pubs/reports/pub154/)
 
-Kirschenbaum, Matthew G., Richard Ovenden, and Gabriela Redwine. “Digital Forensics and Born-Digital Content in Cultural Heritage Collections”. *CLIR*, December 2010. https://www.clir.org/pubs/reports/pub149/.
+Kirschenbaum, Matthew G., Richard Ovenden, and Gabriela Redwine. “Digital Forensics and Born-Digital Content in Cultural Heritage Collections”. *CLIR*, December 2010. [URL](https://www.clir.org/pubs/reports/pub149/)
 
-Musiani, Francesca, and Valérie Schafer. 2016. “Digital Heritage and Heritagization”. *RESET: Recherches en Sciences Sociales sur Internet* 6. https://doi.org/10.4000/reset.806
+Musiani, Francesca, and Valérie Schafer. 2016. “Digital Heritage and Heritagization”. *RESET: Recherches en Sciences Sociales sur Internet* 6. [DOI](https://doi.org/10.4000/reset.806)
 
-Shustek, Len. 2006. “What Should We Collect to Preserve the History of Software?” *IEEE Annals of the History of Computing* 28 (4): 112–111. https://doi.org/10.1109/MAHC.2006.78
+Shustek, Len. 2006. “What Should We Collect to Preserve the History of Software?” *IEEE Annals of the History of Computing* 28 (4): 112–111. [DOI](https://doi.org/10.1109/MAHC.2006.78)
 
 
 **On Jet Set Willy**
-Aycock, John, Andrew Reinhard, and Archaeogaming. 2017. “Copy Protection in Jet Set Willy: Developing Methodology for Retrogame Archaeology”. *Internet Archaeology* 45. https://doi.org/10.11141/ia.45.2
+Aycock, John, Andrew Reinhard, and Archaeogaming. 2017. “Copy Protection in Jet Set Willy: Developing Methodology for Retrogame Archaeology”. *Internet Archaeology* 45. [DOI](https://doi.org/10.11141/ia.45.2)
 
-Internet Archive. *Jet Set Willy* (Commodore 64, 1984). Playable in browser-based emulator. https://archive.org/details/Jet_Set_Willy_1984_Software_Projects
+Internet Archive. *Jet Set Willy* (Commodore 64, 1984). Playable in browser-based emulator. [URL](https://archive.org/details/Jet_Set_Willy_1984_Software_Projects)
 
 <!-- briefing-teacher -->

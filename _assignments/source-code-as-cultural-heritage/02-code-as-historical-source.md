@@ -2,13 +2,13 @@
 layout: assignment
 unit: source-code-as-cultural-heritage 
 lang: en
-title: "Reading Code as Historical Source"
+title: "Reading code as historical source"
 cover:
 documents:
   - 
 tags:
 outcomes:
-  - Apply source criticism methods to code, considering its technical function, textual content, historical context and archival transmission
+  - Apply source criticism to code, considering its technical function, textual content, historical context and archival transmission
 order: 2
 ---
 Understanding source code as a historical source means developing code literacy skills that bridge technical and cultural analysis. Source code is fundamentally a form of writing – a way for humans to communicate instructions, ideas and solutions to both computers and other humans. Like other written forms, it bears the marks of its author’s background, the conventions of its era and its cultural context. Programming languages function much like human languages in that they have their own grammar, style conventions and cultural associations that evolve across different communities and historical periods.
