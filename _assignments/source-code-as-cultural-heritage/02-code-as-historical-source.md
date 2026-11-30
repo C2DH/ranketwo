@@ -11,22 +11,7 @@ outcomes:
   - Apply source criticism to code, considering its technical function, textual content, historical context and archival transmission
 order: 2
 ---
-Understanding source code as a historical source means developing code literacy skills that bridge technical and cultural analysis. Source code is fundamentally a form of writing – a way for humans to communicate instructions, ideas and solutions to both computers and other humans. Like other written forms, it bears the marks of its author’s background, the conventions of its era and its cultural context. Programming languages function much like human languages in that they have their own grammar, style conventions and cultural associations that evolve across different communities and historical periods.
 
-This analogy has its limits, however. Terms such as interpretation, syntax, grammar and correctness carry precise, often narrow technical meanings in computer science that do not map cleanly onto their use in historical or everyday language. In programming, an interpreter is software that executes source code directly, whereas for a historian, interpretation is a form of critical reading. Keeping this difference in mind matters throughout this lesson, since the same word can carry different meanings depending on which community is using it.
-
-Approaching code as a historical source does not require you to become a programmer, but you will need to develop code literacy. This lesson develops that awareness without assuming prior programming experience, while recognising that code is not simply “text in another language” but a distinctive form of human expression with its own material and logical properties.
-
-Code can also be misleading if read in isolation. A comment, naming choice or note left in the source may seem to speak for itself, but its meaning often depends on a context that the code itself cannot supply. Section 2.b works through a specific example of this: a comment in the Microsoft BASIC interpreter that, read on its own, invites a plausible but incorrect inference about how the program was written. Source code is valuable evidence, but it is not self-sufficient: like any historical source, it requires corroboration from other sources.
-
-
-The relationship between historical analysis and technical understanding operates at several levels:
-
-* **Reading code as cultural text** does not require programming expertise – you can analyse naming conventions, comments, documentation practices and embedded cultural references without being able to write or execute code yourself.
-* **Understanding what code does** is aided by basic familiarity with programming concepts – not expertise, but a sufficient degree of literacy to recognise structures, follow logic and understand why certain choices were made.
-* **Evaluating code's technical quality or reconstructing functionality** requires genuine programming knowledge at a level beyond what this lesson addresses.
-
-This lesson focuses primarily on the first level while acknowledging that deeper engagement benefits from the second.
 
 <!-- more -->
 
@@ -214,11 +199,11 @@ MONTE DAVIDOFF WROTE THE MATH PACKAGE (F4I.MAC).
 The meaning is similar, but the wording has shifted. The specific technical terms (“RUNTIME”, “NON-RUNTIME”) have been replaced with vaguer language (“A LOT OF STUFF”, “A LOT OF OTHER STUFF”). This is a small but telling reminder: when code evolves across versions, even the comments, which represent the human-readable parts intended to document the work, can change. As discussed in Section 2.a, historians must be aware of any changes that occur when code passes through different hands and contexts.
 
 **Visit the GitHub repository**
-Microsoft. 2020. GW-BASIC Source Code Repository. GitHub. https://github.com/microsoft/GW-BASIC
+Microsoft. 2020. [GW-BASIC Source Code Repository](https://github.com/microsoft/GW-BASIC). Repository on GitHub, archived on 16 November 2023.
 
 Microsoft published this code on GitHub in 2020 ([Microsoft, 2020](https://github.com/microsoft/GW-BASIC/blob/master/GWMAIN.ASM)). Take a moment to visit the [GW-BASIC repository](https://github.com/microsoft/GW-BASIC) on GitHub, and consider this as a republication rather than a simple upload. Why might Microsoft have chosen 2020, thirty-seven years after the code was written, to make it public? The repository’s own README offers one answer; further research online may bring others to light. Consulting sources beyond the artefact itself – including official statements, later commentary and related releases – is standard historical practice, not a departure from it.
 
-When you examine the [commit history](https://github.com/microsoft/GW-BASIC/commits/master/), you will notice something unusual: the commit is dated to 1983 – not to 2020, when the code was actually uploaded. This is because git, the version-control tool GitHub is built on, allows whoever makes a commit to set its recorded date to any value, including one that predates the tool’s own existence: git did not exist in 1983. The commit metadata also lists an author whose name is unlikely to be one of the code’s original 1975 or 1983 authors, since that person is the Microsoft employee who performed the digitisation and upload, not Gates, Allen or Davidoff.
+When you examine the [history of contributions](https://github.com/microsoft/GW-BASIC/commits/master/), you will notice something unusual: they are dated to 1983 – not to 2020, when the code was actually uploaded. This is because git, the version-control tool GitHub is built on, allows whoever makes a contribution (commit) to set its recorded date to any value, including one that predates the repository’s own existence (since it did not exist in 1983). The commit metadata also lists an author whose name is unlikely to be one of the code’s original 1975 or 1983 authors, since that person is the Microsoft employee who performed the digitisation and upload, not Gates, Allen or Davidoff.
 
 This distinction matters for how you read the repository: the commit date and author fields describe the act of republishing the code on GitHub, not the act of writing it. Treating them as though they describe the original creation would be an anachronism, the same kind of error a historian would make in treating a modern facsimile’s publication date as the date of the manuscript it reproduces. There is also no way to verify, from the repository alone, whether the deposited files are complete or unaltered relative to the original 1983 source; in principle, the upload could omit or modify material without this being visible in the code itself.
 
@@ -232,12 +217,12 @@ Finally, consider the question of reuse. The 1983 GW-BASIC source as deposited i
 ### Reading/viewing suggestions
 <!-- section-contents --> 
 
-Marino, Mark C. 2020. *Critical Code Studies*. Cambridge, MA: MIT Press. https://direct.mit.edu/books/monograph/4627/Critical-Code-Studies
+Marino, Mark C. 2020. *Critical Code Studies*. Cambridge, MA: MIT Press. [URL](https://direct.mit.edu/books/monograph/4627/Critical-Code-Studies){:target="_blank"}
 
-Hayden, Gabrielle. 2022. 'Language Hierarchies in Programming'. YouTube video, approx. 20 min. https://www.youtube.com/watch?v=kCZRauYfqvg — Draws on feminist and post-colonial theory to analyze biases in discussions of programming languages.
+Hayden, Gabrielle. 2022. “Language Hierarchies in Programming”. YouTube video [https://www.youtube.com/watch?v=kCZRauYfqvg](https://www.youtube.com/watch?v=kCZRauYfqvg){:target="_blank"}
 
-Gates, Bill. 2025. 'Celebrating 50 Years of Microsoft'. *Gates Notes*. https://www.gatesnotes.com/home/home-page-topic/reader/microsoft-original-source-code
+Gates, Bill. 2025. “Celebrating 50 Years of Microsoft”. *Gates Notes*. [URL](https://www.gatesnotes.com/home/home-page-topic/reader/microsoft-original-source-code){:target="_blank"}
 
-James, Mike. 2025. 'Bill Gates Shares The Code That Launched Microsoft'. *I Programmer*. https://www.i-programmer.info/news/82-heritage/17946-bill-gates-shares-the-code-that-launched-microsoft.html
+James, Mike. 2025. “Bill Gates Shares The Code That Launched Microsoft”. *I Programmer*. [URL](https://www.i-programmer.info/news/82-heritage/17946-bill-gates-shares-the-code-that-launched-microsoft.html){:target="_blank"}
 
 <!-- briefing-teacher -->

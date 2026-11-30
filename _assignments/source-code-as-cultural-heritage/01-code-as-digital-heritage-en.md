@@ -2,7 +2,7 @@
 layout: assignment
 unit: source-code-as-cultural-heritage 
 lang: en
-title: "Understanding why source code is recognised as digital cultural heritage"
+title: "Why source code is cultural heritage"
 cover:
 documents:
   - 
