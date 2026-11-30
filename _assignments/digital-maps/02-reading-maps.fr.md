@@ -2,214 +2,214 @@
 layout: assignment
 unit: digital-maps 
 lang: fr
-title: "Learning to read the stories maps tell"
+title: "Apprendre à lire les récits que racontent les cartes"
 cover:
 documents:
   - 
 tags:
 outcomes: 
-  -  Gaining map literacy to apply source criticism
+  -  Acquérir une culture cartographique permettant d’appliquer la critique des sources.
 order: 2 
 ---
 
-It is important to understand how the steps outlined in the [Methodology section](#c-methodology.en) apply to source criticism. When analysing maps as historical sources, we need to start with fundamental questions, such as: Who produced the map, and when? For what purpose, and for whom? What is the content of the map? How is the map content presented? Some of these questions can be answered with the help of the descriptive information provided alongside maps or information contained in other sources, or by closely studying the maps’ content. We should keep in mind that the creators, i.e. the authors, cartographers and editors, of maps have to make decisions in the course of map production to select particular features, objects or information to be represented in the map. They also need to follow conventions regarding map design, i.e. symbols and styles developed over centuries, especially since the 19th century. Maps therefore develop from a chain of decisions which result in a 2D or 3D rendering of specific elements of space. In this way maps are a medium for categorising, systematising, levelling, reducing and stereotyping spatial features and individual characteristics of the objects depicted in them. They are based on the visual equation of different manifestations of the same phenomenon, arbitrarily set as a standard or group of characteristics. The choice of the area that can be seen on a map and the allocation of centres and peripheral locations are thereby connected.
+Il est important de comprendre comment les étapes décrites dans la [section « Méthodologie »](#c-methodology.fr) s’appliquent à la critique des sources. Lors de l’analyse des cartes en tant que sources historiques, il convient de commencer par se poser des questions fondamentales, telles que : Qui a produit la carte et à quelle époque ? Dans quel but et pour qui ? Quel est le contenu de la carte ? Comment ce contenu est-il présenté ? Certaines de ces questions peuvent trouver une réponse dans les informations descriptives fournies avec les cartes, dans d’autres sources ou grâce à un examen attentif du contenu des cartes elles-mêmes. Il convient de garder à l’esprit que les créateurs des cartes, c’est-à-dire leurs auteurs, cartographes et éditeurs, doivent prendre des décisions lors de leur réalisation afin de sélectionner les caractéristiques, les objets ou les informations à représenter. Ils doivent également respecter des conventions en matière de conception cartographique, notamment les symboles et les styles élaborés au fil des siècles, en particulier depuis le XIXe siècle. Les cartes résultent donc d’une succession de décisions qui aboutissent à une représentation en deux ou trois dimensions d’éléments spécifiques de l’espace. Elles constituent ainsi un moyen de catégoriser, de systématiser, de mettre sur un même plan, de réduire et de stéréotyper les caractéristiques spatiales et les particularités des objets qu’elles représentent. Elles reposent sur une équivalence visuelle entre différentes manifestations d’un même phénomène, définies arbitrairement comme une norme ou un ensemble de caractéristiques. Le choix de la zone représentée sur une carte ainsi que la désignation de centres et de lieux périphériques sont donc étroitement liés.
 
-Please refer to the [Methodology section](#c-methodology.en) while working on the exercices that follow.  
+Veuillez vous reporter à la [section « Méthodologie »](#c-methodology.fr) pour réaliser les exercices suivants.
 
 <!-- more -->
 
 <!-- briefing-student -->
 
-### 2.a Playing with perspective and distortion | 20 mins
+### 2.a Jouer avec les projections et les déformations | 20 mins
 <!-- section-contents -->
 
-To understand what a map projection is and how distortion is inherent to it, please read [the introduction of the Wikipedia article](https://en.wikipedia.org/wiki/Map_projection).
+Pour comprendre ce qu’est une projection cartographique et en quoi les déformations lui sont inhérentes, veuillez lire [l’introduction de l’article de Wikipédia](https://fr.wikipedia.org/wiki/Projection_cartographique){:target="_blank"}.
 
-Then watch the 6-minute video [“Why all world maps are wrong”](https://youtu.be/kIID5FDi2JQ).
+Regardez ensuite la vidéo de six minutes intitulée [« Why All World Maps Are Wrong »](https://youtu.be/kIID5FDi2JQ){:target="_blank"} (Pourquoi toutes les cartes du monde sont fausses).
 
-Play with different map projections. Consult [Country Centered Map Projections](https://engaging-data.com/country-centered-map-projections/) and click on the country you are currently living in. Try different map projections to see how this changes the way the country is displayed. Think about why different map projections exist. What is their purpose?
+Testez différentes projections cartographiques. Consultez la page [Country Centered Map Projections](https://engaging-data.com/country-centered-map-projections/){:target="_blank"} (Projections cartographiques centrées sur un pays) et cliquez sur le pays dans lequel vous résidez actuellement. Essayez différentes projections cartographiques pour observer comment la représentation du pays change. Réfléchissez aux raisons pour lesquelles il existe différentes projections cartographiques. À quoi servent-elles ?
 
-To learn more about projections, you may continue reading the Wikipedia article. 
+Pour en savoir plus sur les projections, vous pouvez poursuivre la lecture de l’article de Wikipédia.
 
-You can also study the [list of projections](https://en.wikipedia.org/wiki/List_of_map_projections#) to familiarise yourself with the variety of existing projections.
+Vous pouvez également consulter la [liste des projections](https://fr.wikipedia.org/wiki/Liste_de_projections_cartographiques){:target="_blank"} cartographiques afin de vous familiariser avec la diversité des projections existantes.
 
 
 <!-- section -->
 
-### 2.b  Comparing perspectives | 30 mins
+### 2.b Comparer les perspectives | 30 mins
 <!-- section-contents -->
 
-There is a wide variety of methodological reflections concerning map analysis, usually referred to as “[critical cartography](https://en.wikipedia.org/wiki/Critical_cartography)”. The approach we should take to maps largely depends upon the specific type of cartographic material at hand and the research question. Despite the variety of analytical tools, many researchers prefer to apply comparative approaches.
+L’analyse des cartes fait l’objet de nombreuses réflexions méthodologiques, généralement réunies sous l’appellation de « [cartographie critique](https://en.wikipedia.org/wiki/Critical_cartography){:target="_blank"} ». L’approche à adopter dépend largement du type de documents cartographiques étudiés et de la question de recherche. Malgré la diversité des outils d’analyse disponibles, de nombreux chercheurs privilégient les approches comparatives.
 
-We can start with basic questions such as: why does a certain map show a feature in a particular way, and why is this feature shown differently on another map? Step by step, we can go deeper into the details of the map and explore possible explanations for these differences.
+Nous pouvons commencer par des questions simples : pourquoi une carte donnée représente-t-elle un élément d’une certaine manière, et pourquoi cet élément est-il représenté différemment sur une autre carte ? Progressivement, nous pouvons approfondir l’analyse de la carte et examiner les explications possibles de ces différences.
 
-Let us take world maps as an example. Observe the three maps shown in Figures 2, 3 and 4 below.
+Prenons les cartes du monde comme exemple. Observez les trois cartes présentées dans les figures 2, 3 et 4 ci-dessous.
 
 
-[[iiif kaiseikan-standard-atlas-of-japan-1925-map-24-routes-world "Map 24: Principal Routes of the World in Kaiseikwan's standard atlas of Japan, 1925, Tōkyō Kaiseikan (Kaiseikan mohan Nihon chizu: Monbushō kenteizumi : shihan gakkō, chūgakkō, kōtō jogakkō chirikayō). Public Domain"]]
+[[iiif kaiseikan-standard-atlas-of-japan-1925-map-24-routes-world "Carte 24 : Principales routes du monde, dans Kaiseikwan’s Standard Atlas of Japan, 1925, Tōkyō Kaiseikan (Kaiseikan mohan Nihon chizu : Monbushō kenteizumi: shihan gakkō, chūgakkō, kōtō jogakkō chirikayō). Domaine public"]]
 
-Figure 2. Map 24: Principal Routes of the World in Kaiseikwan’s Standard Atlas of Japan, 1925, Tōkyō Kaiseikan (Kaiseikan mohan Nihon chizu: Monbushō kenteizumi: shihan gakkō, chūgakkō, kōtō jogakkō chirikayō). Public Domain
+Figure 2. Carte 24 : Principales routes du monde, dans Kaiseikwan’s Standard Atlas of Japan, 1925, Tōkyō Kaiseikan (Kaiseikan mohan Nihon chizu : Monbushō kenteizumi: shihan gakkō, chūgakkō, kōtō jogakkō chirikayō). Domaine public
 
-[[iiif diercke-1932-schulatlas-s-17 "German School-Atlas, World Map, 1932. Lange, Henry und Carl Diercke, Schulatlas (mit Karte zur Heimatkunde), Braunschweig: Westermann, 1932"]]
+[[iiif diercke-1932-schulatlas-s-17 "Atlas scolaire allemand, Carte du monde, 1932. Lange, Henry et Carl Diercke, Schulatlas (mit Karte zur Heimatkunde), Braunschweig: Westermann, 1932"]]
 
-Figure 3. World Map in German School Atlas in Lange, Henry und Carl Diercke, Schulatlas (mit Karte zur Heimatkunde), Braunschweig [u.a.]: Westermann, [1932?]. Public Domain
+Figure 3. Carte du monde dans un atlas scolaire allemand : Lange, Henry et Carl Diercke, Schulatlas (mit Karte zur Heimatkunde), Braunschweig [et autres lieux], Westermann, [1932 ?]. Domaine public
 
-[[iiif india-national-atlas-welt "Government of India, Ministry of Education and Scientific Research (Hg.): National Atlas of India (preliminary Edition), ed. by. S. P. Chatterjee, Calcutta/ Dehradun 1957."]]
+[[iiif india-national-atlas-welt "Gouvernement de l’Inde, ministère de l’Éducation et de la Recherche scientifique (dir.),  National Atlas of India (édition préliminaire), sous la direction de S. P. Chatterjee, Calcutta/Dehradun, 1957."]]
 
-Figure 4. Official National Atlas of India. Government of India, Ministry of Education and Scientific Research (Hg.): National Atlas of India (preliminary Edition), ed. by. S. P. Chatterjee, Calcutta/ Dehradun 1957
+Figure 4. Official National Atlas of India (Atlas national officiel de l’Inde). Gouvernement de l’Inde, ministère de l’Éducation et de la Recherche scientifique (dir.),  National Atlas of India (édition préliminaire), sous la direction de S. P. Chatterjee, Calcutta/Dehradun, 1957.
 
-Apply source criticism to the maps with the help of the key questions introduced above: Who produced the map? When was it created? What is the content of the map? How is the map content presented? Why was the map created? Who was the map aimed at?
+Appliquez la méthode de critique des sources à ces cartes en vous appuyant sur les questions clés présentées précédemment : Qui a produit la carte ? Quand a-t-elle été réalisée ? Quel est le contenu de la carte ? Comment ce contenu est-il présenté ? Pourquoi la carte a-t-elle été réalisée ? À qui était-elle destinée ?
 
-After this first step, go deeper into cartographic details to analyse the particular purposes the map was meant to achieve, and examine possible intentions of the map creators. For the time being, you can focus on the questions below:
+Après cette première étape, approfondissez l’analyse des détails cartographiques afin de déterminer les objectifs spécifiques que la carte était censée atteindre et d’examiner les intentions possibles de ses créateurs. Pour l’instant, vous pouvez vous concentrer sur les questions suivantes :
 
-*  Which continent does each map depict at its centre? Did the cartographers choose different map projections, and if so, why?
+*  Quel continent est placé au centre de chacune des cartes ? Les cartographes ont-ils choisi des projections cartographiques différentes ? Si oui, pourquoi ?
 
-Focusing on the details of maps and tackling comparative questions may prove rather difficult as we do not necessarily have the relevant background material to give us an insight into the production process and the cartographer’s decisions. So we should proceed carefully when starting our interpretation and elaborating on explanations regarding the appearance and content of maps. When analysing a map, we should bear in mind that the authors, cartographers and editors of maps have to make many decisions in the course of map production, whether implicit or explicit, conscious or unconscious. Map makers select particular features from the wealth of spatial information available, and focus on a few features they want to visualise. Specific cartographic “languages” and styles (symbols, colours etc.) have developed over centuries. Since the 19th century, increasing international exchanges among cartographers and editors have led to various conventions regarding map design, such as placing the geographic north at the top of the map.
+L’examen détaillé des cartes et l’analyse comparative peuvent s’avérer assez difficiles, car nous ne disposons pas nécessairement des connaissances contextuelles nécessaires pour comprendre le processus de réalisation des cartes et les décisions prises par les cartographes. Il convient donc de procéder avec prudence lorsque nous commençons à interpréter les cartes et à formuler des hypothèses pour expliquer leur apparence et leur contenu. Lors de l’analyse d’une carte, il faut garder à l’esprit que ses auteurs, cartographes et éditeurs doivent prendre de nombreuses décisions au cours de sa réalisation, qu’elles soient implicites ou explicites, conscientes ou inconscientes. Les cartographes sélectionnent certains éléments parmi la multitude d’informations spatiales disponibles et se concentrent sur quelques-uns qu’ils souhaitent représenter visuellement. Des « langages » et des styles cartographiques spécifiques (symboles, couleurs, etc.) se sont développés au fil des siècles. Depuis le XIXe siècle, l’intensification des échanges internationaux entre cartographes et éditeurs a conduit à l’adoption de diverses conventions en matière de conception des cartes, notamment celle consistant à placer le nord géographique en haut de la carte.
 
-Now study two maps of the Mediterranean shown in Figures 5 and 6 below and note your observations on the basis of what you have learned above.
+Examinez maintenant deux cartes de la Méditerranée présentées dans les figures 5 et 6 ci-dessous et consignez vos observations à la lumière de ce que vous avez appris précédemment.
 
 [[iiif petite-carte-orient-mediterranee "Petite carte d'Orient et de la Méditerranée (Édition pittoresque à 100 000 exemplaires) / gravée par Ch. Avril ; lith. J. Simon"]]
 
-Figure 5. “Petite carte d'Orient et de la Méditerranée” (1840), held by: Bibliothèque nationale de France, département Cartes et plans, GE DL 1840-261. (The image is used courtesy of the holding institution)
+Figure 5. « Petite carte d’Orient et de la Méditerranée » (1840), conservée à la : Bibliothèque nationale de France, département Cartes et plans, GE DL 1840-261. (L’image est reproduite avec l’aimable autorisation de l’institution qui la conserve.)
 
 
-[[iiif mediterranean-without-borders "Sabine Réthoré, Mediterranean without Borders, Mucem, Marseille, France. Free Art Licence"]]
+[[iiif mediterranean-without-borders "Sabine Réthoré, Méditerranée Sans Frontières, Mucem, Marseille, France. Licence Art Libre"]]
 
-Figure 6. “Mediterranean without Borders” (2011) by the artist Sabine Réthoré, displayed in the [Musée des civilisations de l’Europe et de la Méditerranée](https://mucem.org/en/). The map is freely available on the website of the artist under Licence Art Libre. Source: [http://sabine-rethore.net/fr/cartes/mediterraneesans.html](http://sabine-rethore.net/fr/cartes/mediterraneesans.html)
+Figure 6. « Méditerranée Sans Frontières » (2011) par l’artiste Sabine Réthoré, exposée au [Musée des civilisations de l’Europe et de la Méditerranée](https://mucem.org/){:target="_blank"}. La carte est librement accessible sur le site web de l’artiste, sous Licence Art Libre. Source : <http://sabine-rethore.net/fr/cartes/mediterraneesans.html>{:target="_blank"}
 
-Reflect on how the production of maps is based on a chain of decisions and therefore filters spatial reality. It is likely that the cartographer has applied particular techniques to support a specific perception of their map and counter unwanted interpretations. Maps are a way of categorising, systematising, levelling and stereotyping spatial features and individual characteristics of the objects depicted in them. 
+Réfléchissez à la manière dont la production des cartes repose sur une succession de décisions et filtre, de ce fait, la réalité spatiale. Il est probable que le cartographe ait eu recours à des techniques particulières pour favoriser une interprétation spécifique de sa carte et prévenir les interprétations qu’il souhaitait éviter. Les cartes constituent un moyen de catégoriser, de systématiser, de mettre sur un même plan et de stéréotyper les caractéristiques spatiales et les particularités des objets qu’elles représentent.
 
 <!-- section -->
 
-### 2.c Elucidating choices, audience and purpose: imagining populations in maps | 45 mins
+### 2.c Mettre en lumière les choix, le public cible et les objectifs : imaginer les populations à travers les cartes | 45 mins
 <!-- section-contents -->
 
-*By Peter Haslinger*
+*Par Peter Haslinger*
 
-Since the 19th century, the rise of nationalism in Europe and worldwide has highlighted the importance of population: ethnicity, language and religion have been central to political tensions over perceived majorities and minorities and contested borders. Regular censuses conducted at national level have provided a statistical basis for measuring the use of language, demographic development, etc. over a longer period. Political debates have been reflected in cartographic production and census data have been used to depict both populations and national(istic) arguments.
+Depuis le XIXe siècle, l’essor du nationalisme en Europe et dans le monde a mis en évidence l’importance de la population : l’appartenance ethnique, la langue et la religion occupent une place centrale dans les tensions politiques liées à la perception des majorités et des minorités ainsi qu’aux frontières contestées. La réalisation régulière de recensements à l’échelle nationale a fourni une base statistique permettant de mesurer, sur de longues périodes, l’usage des langues, l’évolution démographique, etc. Les débats politiques se sont reflétés dans la production cartographique, et les données de recensement ont été utilisées pour représenter les populations ainsi que pour étayer des arguments nationaux ou nationalistes.
 
-You will work with two maps that were created in the context of [World War One](https://en.wikipedia.org/wiki/World_War_I) and used respectively by the Polish and Hungarian delegations during the [Paris Peace Conference](https://en.wikipedia.org/wiki/Paris_Peace_Conference_(1919%E2%80%931920)) in 1919-1920 to legitimise national territorial claims. These examples give an insight into aspects of cartographic debates about populations at the time. Both map authors were founding fathers of geography in their respective countries.
-
-
-#### Contextual information and maps
-
-Polish cartographer [Eugeniusz Romer](https://en.wikipedia.org/wiki/Eugeniusz_Romer) (1871-1954) produced maps during World War One. In the aftermath of the war, these maps served as cartographic templates for the Polish delegation’s maps at the Paris Peace Conference (published as Polski Atlas Kongresowy in 1921). Romer’s credibility among international geographers and his personal friendships with some experts on the side of the Allied Powers, especially the highly influential American expert [Isaiah Bowman](https://en.wikipedia.org/wiki/Isaiah_Bowman), increased the authoritative nature of the maps presented by the Polish delegation to the decision-makers. In a map entitled “The political and ethnographical territory of Poland (1772)”, Romer supports a maximalist approach to Polish territorial claims by combining the territory of the Polish–Lithuanian Commonwealth (“Poland” in its borders prior to the First Partition of 1772) with additional areas in the west containing some Polish populations. We can see the strategy of creating a normative connection between language use and political boundaries.
+Vous étudierez deux cartes réalisées dans le contexte de la [Première Guerre mondiale](https://fr.wikipedia.org/wiki/Premi%C3%A8re_Guerre_mondiale){:target="_blank"} et utilisées respectivement par les délégations polonaise et hongroise lors de la [Conférence de la paix de Paris](https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_la_paix_de_Paris){:target="_blank"}, en 1919-1920, afin de légitimer leurs revendications territoriales nationales. Ces exemples permettent de mieux comprendre certains aspects des débats cartographiques sur les populations à cette époque. Les deux auteurs des cartes comptaient parmi les fondateurs de la géographie dans leurs pays respectifs.
 
 
-[[iiif population-romer-1916-atlas-polski-nr-9-polacy-1922-A188 "Map of E. Romer representing the population of Poland, Atlas Polski, 1916. PAN Kórnik Library, Kórnik, Poland. Public Domain."]]
+#### Informations contextuelles et cartes
 
-Figure 7. Chodkiewicz, Bronisław, Bronisław Gubrynowicz, Adolf Holzhausen, Karol Nitsch, Jacek Nowak, Eugeniusz Romer, Jacek Rutkowski, Władysław Semkowicz, Władysław Szafer and Stanisław Wiktor Weigner, eds. 1916. Geograficzno-statystyczny atlas Polski [1-3]. (Geographical and Statistical Atlas of Poland). Gebethner i Wolff. PAN Kórnik Library, Kórnik, Poland. Public domain. [URL](https://www.wbc.poznan.pl/dlibra/publication/557330/edition/474699/content)
-
-
-Hungarian politician [Pál Teleki](https://en.wikipedia.org/wiki/P%C3%A1l_Teleki) (1879-1941), who served as Prime Minister on two occasions, became the leading geographer and academic mastermind of Hungarian cartography and geopolitics. Teleki’s extensive language skills had helped establish his international reputation before the war (he spoke German, French and English, as well as some Dutch, Italian and Romanian). During the peace negotiations between Hungary and the Allied Powers at Trianon, the official Hungarian delegation promoted the idea that Hungary was one of the most striking morphological units on the physical map of Europe, with the practically uninhabited belt of the Carpathians surrounding most of the country and creating a natural barrier. In preparation for the peace talks he drafted the famous “carte rouge” as early as December 1918. This map was now used alongside the Hungarian memoranda in order to retain as much territory as possible for Hungary, and was published in several editions even after the Treaty of Trianon was signed on 4 June 1920. Teleki’s method of not including areas that were less populated, and his choice of colours (red for Hungarian, pale pink for Romanian), over-emphasised the Hungarian-speaking minority population in Transylvania at the expense of the Romanian-speaking majority.
-
-[[iiif population-telecki-1920-ethnogr-map-hungary-03 "P. Teleki, Ethnographic map of Hungary based on population density, 1919, HM Military History Institute and Museum. Image reproduced courtesy of the content provider."]]
-
-Figure 8. Paul Teleki, Magyarorzság néprajzi térképe a népsűrűség alapján (Ethnographic map of Hungary based on population density), Den Haag: Lith. J. Smulders and Co., 1919. HM Military History Institute and Museum, Budapest, Hungary. Image reproduced courtesy of the content provider. [URL](https://maps.hungaricana.hu/en/HTITerkeptar/2751/)
+Le cartographe polonais [Eugeniusz Romer](https://en.wikipedia.org/wiki/Eugeniusz_Romer){:target="_blank"} (1871-1954) a réalisé des cartes pendant la Première Guerre mondiale. Après la guerre, ces cartes ont servi de modèles cartographiques pour celles présentées par la délégation polonaise à la Conférence de la paix de Paris (publiées en 1921 dans Polski Atlas Kongresowy). La crédibilité de Romer auprès des géographes internationaux, ainsi que ses liens d’amitié personnels avec certains experts du camp des puissances alliées, notamment l’influent expert américain [Isaiah Bowman](https://fr.wikipedia.org/wiki/Isaiah_Bowman){:target="_blank"}, ont renforcé l’autorité des cartes présentées par la délégation polonaise aux décideurs. Dans une carte intitulée « Le territoire politique et ethnographique de la Pologne (1772) », Romer défend une approche maximaliste des revendications territoriales polonaises. Pour ce faire, il combine le territoire de la République des Deux Nations (la « Pologne » dans ses frontières antérieures au premier partage de 1772) avec des zones supplémentaires à l’ouest comptant des populations polonaises. On voit ainsi se dessiner une stratégie visant à établir un lien normatif entre l’usage d’une langue et les frontières politiques.
 
 
-Check the maps and the contextual information provided above. If you feel you need further information, you can also conduct some research on the web. Then answer the following questions:
+[[iiif population-romer-1916-atlas-polski-nr-9-polacy-1922-A188 "Carte d’E. Romer représentant la population de la Pologne, Atlas Polski, 1916. PAN Kórnik Library, Kórnik, Poland. Domaine public."]]
 
-Perspective and context of creation
-* Who made the map? For whom? When?
+Figure 7. Chodkiewicz, Bronisław, Bronisław Gubrynowicz, Adolf Holzhausen, Karol Nitsch, Jacek Nowak, Eugeniusz Romer, Jacek Rutkowski, Władysław Semkowicz, Władysław Szafer et Stanisław Wiktor Weigner, eds. 1916. Geograficzno-statystyczny atlas Polski [1-3]. (Atlas géographique et statistique de la Pologne). Gebethner i Wolff. PAN Kórnik Library, Kórnik, Pologne. Domaine public. [URL](https://www.wbc.poznan.pl/dlibra/publication/557330/edition/474699/content){:target="_blank"}
 
-Choices
-* What exactly is shown on the map? 
-* What national perspectives are presented?
-* Representation strategies: 
-  * What kind of borders do you see? 
-  * What do the differently coloured territories stand for? 
-  * What is the statistical basis for this map? 
-  * What does the colour red stand for and what visual effect is it supposed to achieve? 
-  * How should the white areas on the map be interpreted?
 
-Audience and purpose 
-* What does the map tell us about the political intention of its author through the choice of map section and the drawn boundaries? 
+Le responsable politique hongrois [Pál Teleki](https://fr.wikipedia.org/wiki/P%C3%A1l_Teleki){:target="_blank"} (1879-1941), qui a exercé à deux reprises les fonctions de Premier ministre, est devenu le principal géographe hongrois et le maître d’œuvre intellectuel de la cartographie et de la géopolitique hongroises. Sa maîtrise de plusieurs langues lui avait permis d’acquérir une réputation internationale avant la guerre (il parlait allemand, français et anglais, ainsi qu’un peu de néerlandais, d’italien et de roumain). Lors des négociations de paix entre la Hongrie et les puissances alliées à Trianon, la délégation officielle hongroise a défendu l’idée que la Hongrie constituait l’une des unités morphologiques les plus remarquables de la carte physique de l’Europe. Elle a fait valoir que la chaîne des Carpates, pratiquement inhabitée, entourait la majeure partie du pays et formait une barrière naturelle. En préparation des négociations de paix, Teleki avait élaboré dès décembre 1918 la célèbre « carte rouge ». Cette carte a ensuite été utilisée conjointement avec les mémorandums hongrois afin de préserver le maximum de territoire possible pour la Hongrie. Elle a été publiée en plusieurs éditions, y compris après la signature du traité de Trianon, le 4 juin 1920. La méthode employée par Teleki, qui consistait à ne pas représenter les zones les moins peuplées, ainsi que son choix des couleurs (le rouge pour les populations hongrophones et le rose pâle pour les populations roumanophones), accentuaient de manière disproportionnée le poids de la minorité hongrophone en Transylvanie, au détriment de la majorité roumanophone.
 
-Now write a short paragraph to summarize your findings: 
-* What stories do the maps tell?
+[[iiif population-telecki-1920-ethnogr-map-hungary-03 "P. Teleki, Carte ethnographique de la Hongrie fondée sur la densité de population, 1919, Institut et musée d’histoire militaire. Image reproduite avec l’aimable autorisation du fournisseur du contenu."]]
 
-After their actual use, these maps were archived, and more recently they were digitised. Conduct your own research on the web about both maps, using the title of each as your search query.
-* Which libraries digitised the maps and made them available, in which countries? 
-* Based on your findings, what does this tell us on the cultural heritagisation of these maps? 
+Figure 8. Paul Teleki, Magyarorzság néprajzi térképe a népsűrűség alapján (Carte ethnographique de la Hongrie fondée sur la densité de population), La Haye : Imprimerie lithographique J. Smulders et Cie, 1919. Institut et musée d’histoire militaire, Budapest, Hongrie. (Image reproduite avec l’aimable autorisation du fournisseur du contenu.) [URL](https://maps.hungaricana.hu/en/HTITerkeptar/2751/){:target="_blank"}
+
+
+Examinez les cartes et les informations contextuelles présentées ci-dessus. Si vous estimez avoir besoin d’informations complémentaires, vous pouvez également effectuer des recherches sur le Web. Répondez ensuite aux questions suivantes.
+
+Perspective et contexte de création
+*	Qui a réalisé la carte ? Pour qui ? Quand ?
+
+Choix
+*	Que représente exactement la carte ?
+*	Quelles perspectives nationales sont mises en avant ?
+*	Stratégies de représentation
+  * Quels types de frontières observe-t-on ?
+  * Que représentent les territoires de différentes couleurs ?
+  * Sur quelles données statistiques cette carte repose-t-elle ?
+  * Que représente la couleur rouge et quel effet visuel cherche-t-elle à produire ?
+  * Comment faut-il interpréter les zones blanches de la carte ?
+
+Public cible et objectif
+* Que nous apprend la carte sur les intentions politiques de son auteur, compte tenu du choix de la zone représentée et des frontières tracées ?
+
+Rédigez ensuite un court paragraphe résumant vos observations :
+* Quels récits ces cartes racontent-elles ?
+
+Après avoir servi à l’usage auquel elles étaient destinées, ces cartes ont été archivées, puis numérisées plus récemment. Effectuez vos propres recherches sur le Web concernant les deux cartes, en utilisant le titre de chacune comme requête de recherche.
+* Quelles bibliothèques ont numérisé ces cartes et les ont mises à la disposition du public ? Dans quels pays sont-elles situées ?
+* À la lumière de vos recherches, que nous apprend la patrimonialisation culturelle de ces cartes ?
 
 <!-- section -->
 
-### 2.d Visualising power | 45 mins
+### 2.d Visualiser le pouvoir | 45 mins
 <!-- section-contents -->
 
-By Christian Lotz
+*Par Christian Lotz*
 
-*Learning outcome - initiation to maps as data visualisations*
+*Acquis d’apprentissage – Initiation aux cartes en tant que visualisations de données*
 
-Maps can be an impressive tool for visualising power. Political entities – kingdoms, nation states and empires – have used them to mark borders, outline territorial ambitions or demonstrate influence. Cartographers have combined data selection with visualisation techniques to highlight power and influence and to make arguments. The following example uses two maps of the world which show the influence of the British Empire during the 1920s and 1930s from different points of view.
+Les cartes peuvent constituer un outil particulièrement efficace pour visualiser le pouvoir. Les entités politiques — royaumes, États-nations et empires — les ont utilisées pour délimiter leurs frontières, faire apparaître leurs ambitions territoriales ou démontrer leur influence. Les cartographes ont associé la sélection des données à des techniques de visualisation afin de mettre en évidence le pouvoir et l’influence et d’étayer des arguments. L’exemple suivant s’appuie sur deux cartes du monde qui présentent, sous des angles différents, l’influence de l’Empire britannique dans les années 1920 et 1930.
 
-#### Contextual information and maps
+#### Informations contextuelles et cartes
 
-The map shown in Figure 9 below is part of the “Chambers of Commerce Atlas”, published in London in 1928. The [Chambers of Commerce](https://en.wikipedia.org/w/index.php?title=British_Chambers_of_Commerce&oldid=1270196576) are one of the main British institutions for facilitating worldwide trade. The Atlas was aimed at a British audience, and more broadly any English-speaking readers interested in trade routes, as well as the spatial distribution of natural resources and commercial capacities. The “General Reference Map” uses the colour pink to indicate territories that are linked to the British Empire and the Commonwealth. This is an obvious (and colourful) technique to highlight British influence across the world. However, the map also conveys dominant cultural representations of an imperial power, which is obvious in the use of place names – for example Bombay (in India) and Constantinople (in Turkey), rather than Mumbaī and İstanbul. Although the former were the place names commonly in use in the English language for these two cities, and therefore familiar to a British audience, their use also suggests a world in which the United Kingdom is culturally, financially and politically a dominant power.
+La carte présentée à la figure 9 ci-dessous est extraite du « Chambers of Commerce Atlas », publié à Londres en 1928. Les [chambres de commerce](https://en.wikipedia.org/w/index.php?title=British_Chambers_of_Commerce&oldid=1270196576){:target="_blank"} comptent parmi les principales institutions britanniques chargées de faciliter les échanges commerciaux à l’échelle mondiale. Cet atlas s’adressait à un public britannique et, plus largement, à tous les lecteurs anglophones qui s’intéressaient aux routes commerciales, ainsi qu’à la répartition géographique des ressources naturelles et des capacités commerciales. La « carte générale de référence » utilise la couleur rose pour désigner les territoires liés à l’Empire britannique et au Commonwealth. Il s’agit d’une technique évidente (et colorée) pour mettre en évidence l’influence britannique dans le monde entier. Toutefois, la carte véhicule également des représentations culturelles dominantes propres à une puissance impériale, comme en témoigne l’emploi de certains noms de lieux : Bombay (en Inde) et Constantinople (en Turquie), par exemple, plutôt que Mumbai et İstanbul. Bien que ces anciens noms soient couramment employés en anglais pour désigner ces deux villes et qu’ils soient donc familiers au public britannique, leur utilisation suggère également un monde dans lequel le Royaume-Uni occupe une position dominante sur les plans culturel, financier et politique.
 
-[[iiif chambers-of-commerce-1928-world-map "Chambers of Commerce Atlas, General Reference Map, 1928"]]
+[[iiif chambers-of-commerce-1928-world-map "Chambers of Commerce Atlas, Carte générale de référence, 1928"]]
 
-Figure 9. “World - General Reference Map Showing Political Divisions”. In *The Chambers of Commerce Atlas issued under the auspices of the association of British Chambers of Commerce: a systematic survey of the world's trade, economic resources & communications*. S.l.: George Philip & Son, ltd, 1928. Public Domain
+Figure 9. « World – General Reference Map Showing Political Divisions » (Monde – Carte générale de référence présentant les divisions politiques). Dans *The Chambers of Commerce Atlas*, publié sous les auspices de l’Association des chambres de commerce britanniques : étude systématique du commerce mondial, des ressources économiques et des communications S.l. : George Philip & Son, ltd, 1928. Domaine public
 
-The map shown in Figure 10 below, “International Movements of Capital”, is included in the “Atlas of To-day and To-morrow”, published by Alexander (Sándor) Radó, also in London, in 1938. The atlas outlines the cleavages caused by global conflicts in the early 20th century. Most of the maps in the atlas are in black and white, although some also include red. On the map, circles and arrows demonstrate the amount of capital flowing from major powers to other parts of the world. The visual strength of the map derives from the arrows and lines linking different parts of the world. Various interpretations are possible: Do the lines and arrows demonstrate the competition between the British Empire and the rising power of the United States of America? Or does the map allow for a visual comparison of investment strategies: British capital is invested overseas, while, for example, French capital mainly goes to Central and Eastern European countries? Or do these lines represent symbolic tentacles, reaching out to grab more and more parts of the world?
+La carte présentée à la figure 10 ci-dessous, intitulée « Mouvements internationaux de capitaux », figure dans « Atlas of To-day and To-morrow », publié à Londres en 1938 par Alexander (Sándor) Radó. Cet atlas met en évidence les clivages provoqués par les conflits mondiaux du début du XXe siècle. La plupart des cartes de l’atlas sont en noir et blanc, même si certaines comportent également du rouge. Sur cette carte, des cercles et des flèches illustrent les volumes de capitaux transférés des grandes puissances vers d’autres régions du monde. La force visuelle de la carte tient aux flèches et aux lignes qui relient différentes parties du monde. Plusieurs interprétations sont possibles : Les lignes et les flèches illustrent-elles la rivalité entre l’Empire britannique et la puissance montante des États-Unis d’Amérique ? Ou la carte permet-elle de comparer visuellement les stratégies d’investissement : les capitaux britanniques sont investis à l’étranger, tandis que les capitaux français, par exemple, sont principalement dirigés vers les pays d’Europe centrale et orientale ? Ou ces lignes représentent-elles des tentacules symboliques qui s’étendent pour s’emparer de portions toujours plus vastes du monde ?
 
-[[iiif international-movements-of-capital-1938 "A. Rado, International Movements of Capital, The Atlas of To-day and To-morrow, 1938. Public domain"]]
+[[iiif international-movements-of-capital-1938 "A. Radó, Mouvements internationaux de capitaux, The Atlas of To-day and To-morrow, 1938. Domaine public"]]
 
-Figure 10. Alexander Radó, “International Movements of Capital”. In *The Atlas of To-day and To-morrow*. London, UK: Victor Gollanz, 1938. Public Domain.  
+Figure 10. Alexander Radó, « International Movements of Capital » (Mouvements internationaux de capitaux). Dans *The Atlas of To-day and To-morrow*. Londres, Royaume-Uni : Victor Gollanz, 1938. Domaine public.
 
-Look at the maps, bearing in mind the contextual information provided above. If you need further information about the context of creation, you can also do your own research online. The Wikipedia articles on the map creators can be useful to answer the questions below:
+Examinez les cartes en tenant compte des informations contextuelles présentées ci-dessus. Si vous avez besoin de renseignements supplémentaires sur le contexte dans lequel elles ont été créées, vous pouvez également effectuer vos propres recherches en ligne. Les articles Wikipédia consacrés aux créateurs des cartes peuvent vous aider à répondre aux questions ci-dessous :
 
-Wikipedia contributors, “British Chambers of Commerce”, Wikipedia, The Free Encyclopedia, [https://en.wikipedia.org/w/index.php?title=British_Chambers_of_Commerce&oldid=1270196576](https://en.wikipedia.org/w/index.php?title=British_Chambers_of_Commerce&oldid=1270196576) (accessed 17 February 2025).
+Contributeurs de Wikipédia, « British Chambers of Commerce », Wikipédia, l’encyclopédie libre, <https://en.wikipedia.org/w/index.php?title=British_Chambers_of_Commerce&oldid=1270196576>{:target="_blank"} (consulté le 17 février 2025).
 
-Wikipedia contributors, “Alexander Radó”, Wikipedia, The Free Encyclopedia, [https://en.wikipedia.org/w/index.php?title=Alexander_Rad%C3%B3&oldid=1262810919](https://en.wikipedia.org/w/index.php?title=Alexander_Rad%C3%B3&oldid=1262810919) (accessed 17 February 2025).
+Contributeurs de Wikipédia, « Alexander Radó », Wikipédia, l’encyclopédie libre, <https://fr.wikipedia.org/wiki/Alexandre_Rad%C3%B3>{:target="_blank"} (consulté le 17 février 2025).
 
 
-Then answer the following questions for each map: 
+Répondez ensuite aux questions suivantes pour chaque carte :
 
-Perspective and context of creation
-* Who created the map? When? Where? 
+Perspective et contexte de création
+* Qui a réalisé la carte ? Quand ? Où ?
 
-Audience and purpose 
-* For what purpose was the map created? For whom?  
+Public cible et objectif
+* Dans quel but la carte a-t-elle été créée ? Pour qui ?
 
-Choices 
-* What is shown? What is missing?
-* Representation strategies
-  * Use of colours
-  * Use of symbols, if any: type, size... 
+Choix
+*	Que montre-t-elle ? Que manque-t-il ?
+*	Stratégies de représentation
+  *	Utilisation des couleurs
+  * Utilisation éventuelle de symboles : type, taille, etc.
 
 <!-- section -->
 
-### 2.e  Visualising data | 15 mins
+### 2.e Visualiser les données | 15 mins
 <!-- section-contents -->
-*By Sofia Papastamkou*
+*Par Sofia Papastamkou*
 
-The map by Radó presented in 2.d has a particular sense of movement which brings it closer to the contemporary dynamic of interactive visualisations based on the availability of digital data and dedicated software. However, we do not have direct access to the data the map creator used, as the technologies of his time did not make this possible – even presuming that he would have wanted to provide us with access to his dataset.
+La carte de Radó présentée dans la section 2.d se caractérise par une dynamique particulière qui la rapproche des visualisations interactives contemporaines, fondées sur la disponibilité de données numériques et de logiciels spécialisés. Toutefois, nous n’avons pas directement accès aux données utilisées par le créateur de la carte, car les technologies de l’époque ne le permettaient pas — à supposer même qu’il ait souhaité nous donner accès à son jeu de données.
 
-To further explore this dimension, take a look at the website [Our World In Data](https://ourworldindata.org/). Consult the “[About](https://ourworldindata.org/about)” page to find out about the aim of the initiative and the contributors.
+Pour approfondir cette question, consultez le site web [Our World in Data](https://ourworldindata.org/){:target="_blank"}. Consultez la page « [À propos](https://ourworldindata.org/about){:target="_blank"} » pour découvrir les objectifs de cette initiative et les personnes qui y contribuent.
 
-Pick a map of your choice. Here we use the world map that presents the gross domestic product (GDP) per capita for the current year: [GDP per capita](https://ourworldindata.org/grapher/gdp-per-capita-worldbank).
+Choisissez une carte de votre choix. Nous utiliserons ici la carte du monde présentant le produit intérieur brut (PIB) par habitant pour l’année en cours : [PIB par habitant](https://ourworldindata.org/grapher/gdp-per-capita-worldbank){:target="_blank"}.
 
-* What types of visualisation do you have access to besides the map? Tip: use the table provided at the top of the map to navigate the different visualisations.
-* Do you have access to the data the map creator(s) worked with?
-* Can you trace the origin of the data? Can you contextualise the visualisations by applying source criticism?
-* What other elements and information do you find interesting?
+* Quels types de visualisations sont accessibles en dehors de la carte ? Conseil : utilisez le tableau situé en haut de la carte pour accéder aux différentes visualisations.
+*	Avez-vous accès aux données utilisées par le ou les créateurs de la carte ?
+*	Pouvez-vous retracer l’origine des données ? Pouvez-vous contextualiser les visualisations en appliquant la critique des sources ?
+*	Quels autres éléments ou renseignements vous semblent intéressants ?
 
 
 <!-- section -->
 
-### Reading/viewing suggestions
+### Suggestions de lecture et de consultation
 <!-- section-contents --> 
 
-National Archives. “Analyze a Map”. 15 August 2016. https://www.archives.gov/education/lessons/worksheets/analyze-a-map-intermediate.
+Archves nationales. « Analyser une carte ». 15 août 2016. <https://www.archives.gov/education/lessons/worksheets/analyze-a-map-intermediate>{:target="_blank"}.
 
-Górny, Maciej. *Drawing fatherlands. Geographers and borders in inter-war Europe*. Leiden: Brill 2022
+Górny, Maciej. *Drawing fatherlands. Geographers and borders in inter-war Europe* (Dessiner les patries : géographes et frontières dans l’Europe de l’entre-deux-guerres). Leiden : Brill 2022
 
-Seegle, Steven. *Map men. Transnational lives and deaths of geographers in the making of Eastern Europe*. Chicago/London: University of Chicago Press 2018
+Seegle, Steven. *Map men. Transnational lives and deaths of geographers in the making of Eastern Europe* (Les hommes des cartes : vies et morts transnationales des géographes dans la construction de l’Europe de l’Est). Chicago/Londres : University of Chicago Press, 2018.
 
-Haslinger, Peter. National geopolitics in Habsburg Central Europe. Imperial and post-imperial perspectives on Hungary and Poland, 1890-1930. In: Jan Arend (ed.): *Science and Empire in Eastern Europe. Imperial Russia and the Habsburg Monarchy in the 19th Century*. Göttingen:  Vandenhoeck & Ruprecht, 2020: 205-236
+Haslinger, Peter. National Geopolitics in Habsburg Central Europe. Imperial and Post-Imperial Perspectives on Hungary and Poland, 1890-1930 (Géopolitique nationale en Europe centrale des Habsbourg : perspectives impériales et postimpériales sur la Hongrie et la Pologne,1890-1930). Dans Jan Arend (éds): *Science and Empire in Eastern Europe. Imperial Russia and the Habsburg Monarchy in the 19th Century* (Science et empire en Europe de l’Est : la Russie impériale et la monarchie des Habsbourg au XIXe siècle). Göttingen : Vandenhoeck & Ruprecht, 2020: 205-236
 
-Osowska, Anna, and Dariusz Przybytek. “Thematic maps in Eugeniusz Romer’s Geographical and Statistical Atlas of Poland from 1916 – the historical and methodological perspective (on the 100-year anniversary of the publication)”. *Polish Cartographical Review* Sciendo, 48, no. 2 (2016): 77-86. DOI: [https://doi.org/10.1515/pcr-2016-0007](https://doi.org/10.1515/pcr-2016-0007)
+Osowska, Anna, et Dariusz Przybytek. Cartes thématiques dans l’Atlas géographique et statistique de la Pologne d’Eugeniusz Romer (1916) : perspectives historique et méthodologique (à l’occasion du centenaire de sa publication). *Polish Cartographical Review*, vol. 48, nº 2, 2016, Sciendo. 77-86. DOI. <https://doi.org/10.1515/pcr-2016-0007>{:target="_blank"}
 
 <!-- briefing-teacher -->
