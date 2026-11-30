@@ -33,7 +33,7 @@ This is a page from the printed source code listing for the Apollo 11 Lunar Modu
 - Continuous-feed paper with perforated edges, typical of 1960s computer printouts
 - Monospace typeface produced by a line printer
 - Page numbers printed on the document itself (Page 731)
-- Assembly language notation as it appeared when the code was compiled on 14 July 1969
+- Assembly language notation as it appeared when the code was assembled on 14 July 1969
 
 The columns of abbreviated instructions may seem impenetrable at first – this is assembly language, the level of hierarchy introduced in section 1 that sits directly above machine code. But as you will see, much of what matters historically on this page requires no assembly knowledge to read.
 
@@ -66,7 +66,7 @@ The code alone does not reveal who produced it, in what conditions, or what that
 
 **Figure 7:** [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer), director of MIT’s Software Engineering Division, beside the Apollo program's source code listings, 1969. *Credit: Draper Laboratory, Public Domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg)*
 
-Margaret Hamilton directed the team at the MIT Instrumentation Laboratory that produced the Apollo software. She is also credited with coining the term “software engineering”. The stacks of printed code beside her – roughly her own height – illustrate the sheer physical scale of software projects in the 1960s, when code existed primarily as printed documentation.
+Margaret Hamilton directed the team at the MIT Instrumentation Laboratory that produced the Apollo on-board flight software. She is also credited with coining the term “software engineering”. The stacks of printed code beside her – roughly her own height – illustrate the sheer physical scale of software projects in the 1960s, when code existed primarily as printed documentation.
 
 **Exercise: Code and invisible labour**
 
@@ -208,10 +208,10 @@ The Apollo code’s journey from creation to online accessibility can be mapped 
 | Archival deposit | 1970s-2000s | Paper in MIT Museum | Physical artefact | Institutional context, tacit knowledge |
 | Digitisation | 2003-2009 | Scanned images | Visual record of pages | Some image quality, materiality |
 | Transcription | 2009 | Text files (.agc) | Searchable, executable (via emulator) text | Transcriber's interpretative decisions introduced |
-| Platform publication | 2009-present | GitHub repository | Version-controlled, publicly accessible code | Embedded in platform infrastructure |
+| Platform publication | 2016-present | GitHub repository | Version-controlled, publicly accessible code | Embedded in platform infrastructure |
 | Heritage archiving | 2016-present | Software Heritage | Persistent, citable archive | — |
 
-Transmission is never neutral. Each stage enabled certain forms of access – digitisation made the code viewable without visiting MIT; transcription made it searchable and executable via emulators – while also introducing changes. The modification history (“Corrected 3 typos”) shows that even careful transcription involves decisions that alter the artefact. What emerges from this process is what scholars call a “reborn-digital” object, an artefact that originated in a non-digital form, was lost or became inaccessible, and has been reconstituted through digitisation and reconstruction into a new digital existence ([Ernst 2013](https://www.upress.umn.edu/book-division/books/digital-memory-and-the-archive)). This Apollo case thus demonstrates both what code preservation makes possible and why historians must bring multiple source types to bear: the paper listing, oral history and digital reconstruction each reveal dimensions the others cannot.
+Transmission is never neutral. Each stage enabled certain forms of access – digitisation made the code viewable without visiting MIT; transcription made it searchable and executable via emulators – while also introducing changes. The modification history (“Corrected 3 typos”) shows that even careful transcription involves decisions that alter the artefact. What emerges from this process is what [scholars call a “reborn-digital” object](https://dhq-static.digitalhumanities.org/pdf/000256.pdf), an artefact that originated in a non-digital form, was lost or became inaccessible, and has been reconstituted through digitisation and reconstruction into a new digital existence ([Ernst 2013](https://www.upress.umn.edu/book-division/books/digital-memory-and-the-archive)). This Apollo case thus demonstrates both what code preservation makes possible and why historians must bring multiple source types to bear: the paper listing, oral history and digital reconstruction each reveal dimensions the others cannot.
 
 <!-- section -->
 
