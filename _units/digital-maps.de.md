@@ -2,7 +2,7 @@
 title: "Karten und historische Forschung: Kritische Ansätze in digitalen Kontexten"
 layout: unit
 date: 2026-04-08
-publication_date: 2026-11-26
+publication_date: 2026-12-01
 toc: on
 research-phase: hermeneutics
 activities: 
