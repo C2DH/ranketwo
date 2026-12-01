@@ -107,7 +107,7 @@ Guiding questions:
 
 #### Navigating Software Heritage
 
-This exercise guides you through the Software Heritage archive. Begin at the homepage: www.softwareheritage.org
+This exercise guides you through the Software Heritage archive. Begin at the [homepage](https://www.softwareheritage.org/){:target="_blank"}
 
 STEP 1 
 
@@ -119,7 +119,7 @@ Examine the website of Software Heritage, identify and take notes on how the pla
 
 STEP 2 
 
-Explore [the features of the archive](www.softwareheritage.org/software-heritage-features/). In your notes, categorise which features specifically address:
+Explore [the features of the archive](https://www.softwareheritage.org/software-heritage-features/){:target="_blank"}. In your notes, categorise which features specifically address:
 
 * Searchability and discovery (How do researchers find what they need?) 
 * Long-term preservation strategies (How does the archive ensure code remains accessible decades from now?)
@@ -133,14 +133,12 @@ After your exploration, reflect critically on these deeper questions:
 
 <!-- section -->
 
-### 4.d Comparing approaches across anstitutions | 10 mins
+### 4.d Comparing approaches across institutions | 10 mins
 <!-- section-contents -->
 
 Having examined all three initiatives – the GitHub Archive Program, Internet Archive and Software Heritage –, we can now situate them alongside one another. Each has unique strengths and limitations that reflect its specific preservation goals and institutional mission.
 
-**Comparing approaches**
-
-To understand the different approaches to software preservation, consider this analogy: If software were a book, these preservation strategies would focus on different aspects:
+To understand the different approaches to software preservation, consider this analogy: if software were a book, these preservation strategies would focus on different aspects:
 
 1. Source code preservation (Software Heritage): Preserves the “manuscript” (human-readable instructions and collaborative development processes)
 2. Archive storage (GitHub Arctic Vault): Creates secure “vaults” that protect against catastrophic loss
@@ -154,26 +152,27 @@ Each approach preserves a unique dimension of software as cultural heritage, and
 | **GitHub Archive Program** | Corporate/commercial | Platform legitimation, selective preservation, visibility | Source code as curated snapshots |
 | **Internet Archive** | Non-profit/pioneer | Universal access, experiential preservation | Software as experience |
 
-**Comparative reflection:** How do these three approaches – comprehensive source code archiving, secure long-term storage and executable preservation – address different aspects of code as heritage? Which aspects might still be missing from current preservation efforts? And consider what happens after preservation: even successfully archived code may need to be decoded, rebuilt or run again decades later, in a technical context very different from the one in which it was written. What further challenges might that raise?
+Comparative reflection: 
+* How do these three approaches – comprehensive source code archiving, secure long-term storage and executable preservation – address different aspects of code as heritage? 
+* Which aspects might still be missing from current preservation efforts? 
+* Consider what happens after preservation: even successfully archived code may need to be decoded, rebuilt or run again decades later, in a technical context very different from the one in which it was written. What further challenges might that raise?
 
 <!-- section -->
 
 ### Reading/viewing suggestions
 <!-- section-contents --> 
 
-Di Cosmo, Roberto, and Stefano Zacchiroli. 2017. . “Software Heritage: Why and How to Preserve Software Source Code”. *Proceedings of the 14th International Conference on Digital Preservation (iPRES 2017)*. https://www.softwareheritage.org/wp-content/uploads/2020/01/ipres-2017-swh.pdf
+Di Cosmo, Roberto, and Stefano Zacchiroli. 2017. . “Software Heritage: Why and How to Preserve Software Source Code”. *Proceedings of the 14th International Conference on Digital Preservation (iPRES 2017)*. [URL](https://www.softwareheritage.org/wp-content/uploads/2020/01/ipres-2017-swh.pdf){:target="_blank"}
 
-Matthews, Brian, Arif Shaon, Juan Bicarregui, and Catherine Jones. 2010. “A Framework for Software Preservation”. *International Journal of Digital Curation* 5 (1): 91–105. https://doi.org/10.2218/ijdc.v5i1.145
+Matthews, Brian, Arif Shaon, Juan Bicarregui, and Catherine Jones. 2010. “A Framework for Software Preservation”. *International Journal of Digital Curation* 5 (1): 91–105. [DOI](https://doi.org/10.2218/ijdc.v5i1.145){:target="_blank"}
 
-GitHub. 2020. *GitHub Arctic Code Vault*. YouTube video, 3:55. https://www.youtube.com/watch?v=0v9Rwqxa8eI
- 
-**Other Preservation Initiatives in the United States of America**
+GitHub. 2020. *GitHub Arctic Code Vault*. YouTube video, 3:55. [https://youtu.be/0v9Rwqxa8eI](https://youtu.be/0v9Rwqxa8eI){:target="_blank"}
 
-Computer History Museum. *Software Preservation Group*. https://softwarepreservation.computerhistory.org/
+Computer History Museum. *Software Preservation Group*. [URL](https://softwarepreservation.computerhistory.org/){:target="_blank"}
 
-Software Preservation Network. https://www.softwarepreservationnetwork.org/
+Software Preservation Network. [URL](https://www.softwarepreservationnetwork.org/){:target="_blank"}
 
-Yale University Library. *Software Preservation and Emulation*. Research Guide. https://guides.library.yale.edu/softwarepreservationandemulation
+Yale University Library. *Software Preservation and Emulation*. Research Guide. [URL](https://guides.library.yale.edu/softwarepreservationandemulation){:target="_blank"}
 
 
 <!-- briefing-teacher -->
