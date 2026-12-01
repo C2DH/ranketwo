@@ -154,7 +154,7 @@ Sehen Sie sich die Karten an und berücksichtigen Sie dabei die oben genannten H
 
 Wikipedia-Autoren, „British Chambers of Commerce“, Wikipedia, Die freie Enzyklopädie, <https://en.wikipedia.org/w/index.php?title=British_Chambers_of_Commerce&oldid=1270196576>{:target="_blank"} (abgerufen am 17. Februar 2025).
 
-Wikipedia-Autoren, „Sándor Radó”, Wikipedia, Die freie Enzyklopädie, <https://en.wikipedia.org/w/index.php?title=Alexander_Rad%C3%B3&oldid=1262810919>{:target="_blank"} (abgerufen am 17. Februar 2025).
+Wikipedia-Autoren, „Sándor Radó”, Wikipedia, Die freie Enzyklopädie, <https://de.wikipedia.org/wiki/S%C3%A1ndor_Rad%C3%B3>{:target="_blank"} (abgerufen am 17. Februar 2025).
 
 Beantworten Sie anschließend für jede Karte die folgenden Fragen:
 
