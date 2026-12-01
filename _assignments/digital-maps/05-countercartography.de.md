@@ -24,7 +24,7 @@ Die Kartenbeispiele aus den vorangegangenen Aufgaben zeigen, wie vielfältig Kar
 ### 5.a Karten kritisch hinterfragen | 15 Min.
 <!-- section-contents -->
 
-Schauen Sie sich die ersten 6 Minuten des folgenden Videos an: [This Is Not an Atlas - A Documentary on Counter-Cartographies](https://www.youtube.com/watch?v=T8-GKyy3j6I). 
+Schauen Sie sich die ersten 6 Minuten des folgenden Videos an: [This Is Not an Atlas - A Documentary on Counter-Cartographies](https://www.youtube.com/watch?v=T8-GKyy3j6I){:target="_blank"}. 
 
 Beantworten Sie anschließend die folgenden Fragen:
 
@@ -37,7 +37,7 @@ Beantworten Sie anschließend die folgenden Fragen:
 ### 5.b Erfahrungen aus Vergangenheit und Gegenwart kartografisch darstellen | 20 Min.
 <!-- section-contents -->
 
-Erkunden Sie die archivierte Version der Website [Remapping Zurich](https://web.archive.org/web/20250124071233/https://remappingzurich.ch/).
+Erkunden Sie die archivierte Version der Website [Remapping Zurich](https://web.archive.org/web/20250124071233/https://remappingzurich.ch/){:target="_blank"}.
 
 * Welche unterschiedlichen Formen des Kartografierens wurden in diesem Projekt getestet? Sind diese Karten immer noch “Karten” im herkömmlichen Sinne? Warum? Warum nicht?
 * Welche Vorteile kann es haben, wenn Karten nicht streng wissenschaftlichen Maßstäben folgen? Wie können wir mit verschiedenen Gestaltungsmöglichkeiten spielen?
@@ -60,9 +60,9 @@ Denken Sie darüber nach, wie Ihr persönlicher Hintergrund Ihre Wahrnehmung von
 ### Empfehlungen Lektüre/Videos
 <!-- section-contents --> 
 
-Zwer, Nepthys. „When Jacques Bertin anticipated radical cartography“. *imago mundi*, 31 October 2023. https://www.imagomundi.fr/article51.html
+Zwer, Nepthys. „When Jacques Bertin anticipated radical cartography“. *imago mundi*, 31 October 2023. <https://www.imagomundi.fr/article51.html>{:target="_blank"}
 
-kollektiv orangotango+, ed. 2018. *This Is Not an Atlas: A Global Collection of Counter-Cartographies*. Bielefeld: transcript-Verlag. [DOI](https://doi.org/10.14361/9783839445198).
+kollektiv orangotango+, ed. 2018. *This Is Not an Atlas: A Global Collection of Counter-Cartographies*. Bielefeld: transcript-Verlag. [DOI](https://doi.org/10.14361/9783839445198){:target="_blank"}.
 
 <!--https://www.visionscarto.net/des-cartes-pour-denoncer-l-imperialisme-->
 
