@@ -61,7 +61,7 @@ Beim Durcharbeiten dieser Lektion können Sie Ihre eigene Checkliste zusammenste
 
 ![How to interpret a historical map](/assets/images/digital-maps/kritische_perspektiven_kartenanalyse.jpg "How to interpret a historical map")
 
-Abb. 1: Wie historische Karten interpretiert werden. Erstellt vom Ranke.2-Team, basierend auf Michelle LeBlanc, Reading maps: How to analyze a map. 31. Oktober 2017 https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/  
+Abb. 1: Wie historische Karten interpretiert werden. Erstellt vom Ranke.2-Team, basierend auf Michelle LeBlanc, Reading maps: How to analyze a map. 31. Oktober 2017 <https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/>{:target="_blank"}
 
 
 {:.table.border.table-sm.text-sm.text-bold-highlight}
@@ -73,11 +73,11 @@ Abb. 1: Wie historische Karten interpretiert werden. Erstellt vom Ranke.2-Team, 
 
 
 ### Ein Beispiel
-Dieses Video zeigt am Beispiel einer Afrikakarte aus dem 17. Jahrhundert, wie sich die oben erläuterten Prinzipien bei der Analyse historischer Karten anwenden lassen: Burns Library: [„How to Read a Historical Map“](https://youtu.be/1jY_6mRIPag) (6 Min. und 6 Sek.).
+Dieses Video zeigt am Beispiel einer Afrikakarte aus dem 17. Jahrhundert, wie sich die oben erläuterten Prinzipien bei der Analyse historischer Karten anwenden lassen: Burns Library: [„How to Read a Historical Map“](https://youtu.be/1jY_6mRIPag){:target="_blank"} (6 Min. und 6 Sek.).
 
 *Redaktioneller Hinweis:*
 
-*Die Grundsätze des oben genannten Interpretationsrahmens wurden inspiriert von: Michelle LeBlanc, [Reading maps: How to analyze a map](https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map). 31.10.2017 Brown University, Choices Program Curriculum Unit, Lesson: Interpreting a Native Map.  [https://web.archive.org/web/20230611015533/https://www.choices.edu/video-playlist/?unit=402](https://web.archive.org/web/20230611015533/https://www.choices.edu/video-playlist/?unit=402).*
+*Die Grundsätze des oben genannten Interpretationsrahmens wurden inspiriert von: Michelle LeBlanc, [Reading maps: How to analyze a map](https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map){:target="_blank"}. 31.10.2017 Brown University, Choices Program Curriculum Unit, Lesson: Interpreting a Native Map.  [https://web.archive.org/web/20230611015533/https://www.choices.edu/video-playlist/?unit=402](https://web.archive.org/web/20230611015533/https://www.choices.edu/video-playlist/?unit=402){:target="_blank"}.*
 
 Diese Ressourcen sind seit dem 30. Juni 2025 nicht mehr verfügbar, da an diesem Tag die Finanzierung des „Choices Program“ endete. Mit der Einstellung des Programms wurden auch die Lizenzierung, Weitergabe und Pflege der Inhalte eingestellt. Damit stehen sie auch für die Nutzung im Unterricht nicht mehr zur Verfügung.
 
