@@ -74,7 +74,7 @@ Figure 3. Four women programmers – Patsy Simmers, Gail Taylor, Milly Beck and 
 
 The following subsections apply the framework for source code criticism to two artefacts from the same program lineage, illustrating how source code evolves over time and what that evolution can reveal historically.
 
-#### Artefact 1: The original source code of the Microsoft BASIC interpreter
+#### Artefact 1: the original source code of the Microsoft BASIC interpreter
 
 Examine the following digitised document carefully. 
 
@@ -101,7 +101,7 @@ The image above is a photograph of the original source code for the Microsoft BA
 
 BASIC itself predates this artefact by over a decade. The language was created in 1964 at Dartmouth College by John Kemeny and Thomas Kurtz as part of the Dartmouth Time-Sharing System, one of the first systems to let multiple users write and run programs interactively. A second date visible on the photograph, 6 September 1964, corresponds to this earlier moment: the launch of BASIC at Dartmouth, more than a decade before Gates and Allen wrote their own implementation for the Altair. Gates and Allen did not invent BASIC; they wrote their own implementation of it for a machine that had never run it before.
 
-#### Artefact 2: The snippet from the source code of GW-BASIC
+#### Artefact 2: the snippet from the source code of GW-BASIC
 
 Now examine this second artefact. This is a short excerpt – a snippet – from the source code of [GW-BASIC](https://en.wikipedia.org/wiki/GW-BASIC), a version of [Microsoft BASIC](https://en.wikipedia.org/wiki/Microsoft_BASIC), written in assembly language, developed for IBM PC compatibles, dated 1983.
 
@@ -139,7 +139,10 @@ MONTE DAVIDOFF WROTE THE MATH PACKAGE (F4I.MAC).
     .XLIST
 ```
 
+<!-- section -->
+
 ### 2.c Comparing historical code | 20 mins
+<!-- section-contents -->
 
 You now have two related documents in front of you: a photograph of a 1975 printout and a code file from 1983, published online in 2020 in a [GitHub](https://en.wikipedia.org/wiki/GitHub) repository – a platform for hosting and sharing code.
 
@@ -155,7 +158,10 @@ You now have two related documents in front of you: a photograph of a 1975 print
    
 What does each moment add or transform? Why might code need to evolve as technical environments change? How does the same program lineage exist in different material forms — paper printout, magnetic storage, digital repository, photographic image?
 
-### 2.d Further exploring the context of creation
+<!-- section -->
+
+### 2.d Further exploring the context of creation | 20 mins
+<!-- section-contents -->
 
 The examples you have examined belong to the lineage of Microsoft BASIC, the program that launched Microsoft as a company in 1975. Bill Gates and Paul Allen wrote the original interpreter for the Altair 8800, one of the first commercially successful personal computers. Over the following years, this code evolved and was adapted for multiple platforms, including the IBM PC and compatibles, where it became known as GW-BASIC.
 
@@ -191,7 +197,7 @@ PAUL ALLEN WROTE A LOT OF OTHER STUFF AND FAST CODE.
 MONTE DAVIDOFF WROTE THE MATH PACKAGE (F4I.MAC).
 ```
 
-The meaning is similar, but the wording has shifted. The specific technical terms (“RUNTIME”, “NON-RUNTIME”) have been replaced with vaguer language (“A LOT OF STUFF”, “A LOT OF OTHER STUFF”). This is a small but telling reminder: when code evolves across versions, even the comments, which represent the human-readable parts intended to document the work, can change. As discussed in Section 2.a, historians must be aware of any changes that occur when code passes through different hands and contexts.
+The meaning is similar, but the wording has shifted. The specific technical terms (“RUNTIME”, “NON-RUNTIME”) have been replaced with vaguer language (“A LOT OF STUFF”, “A LOT OF OTHER STUFF”). This is a small but telling reminder: when code evolves across versions, even the comments, which represent the human-readable parts intended to document the work, can change. Which is why historians must be aware of any changes that occur when code passes through different hands and contexts.
 
 **Visit the GitHub repository**
 Microsoft. 2020. [GW-BASIC Source Code Repository](https://github.com/microsoft/GW-BASIC){:target="_blank"}. Repository on GitHub, archived on 16 November 2023.
