@@ -48,7 +48,7 @@ Bitte folgen Sie den oben angegebenen Links. Wählen Sie mindestens drei Reposit
 
 3. Welche Arten von Karten bietet die Website an? Informieren Sie sich über den geografischen bzw. thematischen Umfang und die verfügbaren Sprachen.
 
-4. Wie werden die Karten dargestellt? Sie finden dort sowohl statische Bilder (Fotos von digitalisierten Karten) als auch interaktivere Elemente – sogenannte [geographische Informationssysteme](https://de.wikipedia.org/wiki/Geoinformationssystem) –, die mehrere Informationsebenen bereitstellen (mehr dazu in Aufgabe 4).
+4. Wie werden die Karten dargestellt? Sie finden dort sowohl statische Bilder (Fotos von digitalisierten Karten) als auch interaktivere Elemente – sogenannte [geographische Informationssysteme](https://de.wikipedia.org/wiki/Geoinformationssystem){:target="_blank"} –, die mehrere Informationsebenen bereitstellen (mehr dazu in Aufgabe 4).
 
 5. Können die Karten ohne urheberrechtliche Einschränkungen heruntergeladen und weiterverwendet (wiederveröffentlicht, neu zusammengestellt usw.) werden? Über welche ausdrücklichen Berechtigungen verfügen die NutzerInnen gegebenenfalls?
 10 Min.
@@ -59,7 +59,7 @@ Bitte folgen Sie den oben angegebenen Links. Wählen Sie mindestens drei Reposit
 ### 1.b Verstehen der Karten im Archiv  | 10 Min.
 <!-- section-contents -->
 
-Karten vermitteln sowohl explizite als auch implizite Informationen über die Zeit, den Ort und die wahrgenommenen Realitäten, die sie abbilden. Um Karten als historische Quellen in ihren Kontext einzuordnen und kritisch zu bewerten, sind systematische beschreibende Informationen, sogenannte [Metadaten](https://de.wikipedia.org/wiki/Metadaten), unerlässlich. Archive bieten Historikern einen wesentlichen Mehrwert, wenn solche Metadaten in hoher Qualität bereitgestellt werden. In der folgenden Übung erkunden Sie diese Dimension und ihre Bedeutung für die kritische Bewertung des Repositoriums und der Karte selbst.
+Karten vermitteln sowohl explizite als auch implizite Informationen über die Zeit, den Ort und die wahrgenommenen Realitäten, die sie abbilden. Um Karten als historische Quellen in ihren Kontext einzuordnen und kritisch zu bewerten, sind systematische beschreibende Informationen, sogenannte [Metadaten](https://de.wikipedia.org/wiki/Metadaten){:target="_blank"}, unerlässlich. Archive bieten Historikern einen wesentlichen Mehrwert, wenn solche Metadaten in hoher Qualität bereitgestellt werden. In der folgenden Übung erkunden Sie diese Dimension und ihre Bedeutung für die kritische Bewertung des Repositoriums und der Karte selbst.
 
 Vergleichen Sie topografische Karten, die im [Kartenforum](https://kartenforum.slub-dresden.de/){:target="_blank"} und auf dem [Arcanum-Portal](https://maps.arcanum.com/de/){:target="_blank"} verfügbar sind.
 
@@ -94,7 +94,7 @@ Schauen Sie sich die beiden Repositorien an und versuchen Sie dabei, die folgend
 
 5. Wie werden die Beiträge anerkannt? Werden die Mitwirkenden sichtbar gemacht und/oder honoriert?
 
-Denken Sie nun über folgende Frage nach: Wären diese Beiträge ohne die Existenz einer Website überhaupt möglich? Wenn es keine Website geben würde, hätten externe NutzerInnen dann einen anderen Weg gefunden, sich zu beteiligen und ihr Wissen einzubringen? Diese Überlegungen sollen Ihnen dabei helfen, besser zu verstehen, wie digitale Technologien und das Internet die Entstehung von [Communitys](https://de.wikipedia.org/wiki/Community_of_Practice) ermöglichen, deren Mitglieder sich durch ein gemeinsames Interesse an bestimmten Themen und Ressourcen verbunden fühlen. Solche „Bereiche“ können HistorikerInnen mit der sog. Citizen Science (Bürgerwissenschaft) und partizipativen Praktiken in Kontakt bringen.
+Denken Sie nun über folgende Frage nach: Wären diese Beiträge ohne die Existenz einer Website überhaupt möglich? Wenn es keine Website geben würde, hätten externe NutzerInnen dann einen anderen Weg gefunden, sich zu beteiligen und ihr Wissen einzubringen? Diese Überlegungen sollen Ihnen dabei helfen, besser zu verstehen, wie digitale Technologien und das Internet die Entstehung von [Communitys](https://de.wikipedia.org/wiki/Community_of_Practice){:target="_blank"} ermöglichen, deren Mitglieder sich durch ein gemeinsames Interesse an bestimmten Themen und Ressourcen verbunden fühlen. Solche „Bereiche“ können HistorikerInnen mit der sog. Citizen Science (Bürgerwissenschaft) und partizipativen Praktiken in Kontakt bringen.
 
 
 <!-- section -->
@@ -102,9 +102,9 @@ Denken Sie nun über folgende Frage nach: Wären diese Beiträge ohne die Existe
 ### Empfehlungen Lektüre/Videos
 <!-- section-contents --> 
 
-Volynskaya, Alina. „Chapter 1: Traditional Archive, Knowledge Repository and the Digital” In *Digital Archives of Science: Revisiting the Vestiges of Knowledge-Making*, 23-37. De Gruyter Oldenbourg, 2026. [DOI](https://doi.org/10.1515/9783111729664-003)
+Volynskaya, Alina. „Chapter 1: Traditional Archive, Knowledge Repository and the Digital” In *Digital Archives of Science: Revisiting the Vestiges of Knowledge-Making*, 23-37. De Gruyter Oldenbourg, 2026. [DOI](https://doi.org/10.1515/9783111729664-003){:target="_blank"}
 
-Salimi, Hamid, Somayeh Fadaei Nezhad Bahramjerdi und Rana Tootoonchi. 2025. „The Role of Geographic Information Systems (GIS) in Participatory Conservation of Heritage Areas“. *European Journal of Geography* 16 (1): Seiten s1 bis s11. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.h.sal.1.11)
+Salimi, Hamid, Somayeh Fadaei Nezhad Bahramjerdi und Rana Tootoonchi. 2025. „The Role of Geographic Information Systems (GIS) in Participatory Conservation of Heritage Areas“. *European Journal of Geography* 16 (1): Seiten s1 bis s11. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.h.sal.1.11){:target="_blank"}
 
 
 <!-- briefing-teacher -->
