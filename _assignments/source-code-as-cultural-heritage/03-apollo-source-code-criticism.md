@@ -121,29 +121,28 @@ In this exercise, the document above allows us to trace the code's journey from 
 
 Using the header above, answer the following questions:
 
-- Who digitised the original paper listings? Who transcribed them into text files?
-- What institution held the source material?
-- What changes were made to the files after initial transcription, and when?
-- How does the header distinguish between original 1969 content and later additions?
-- The routine is named BURN_BABY_BURN. Based on the `##` comments in the header, where does this name come from? What does this cultural reference suggest about the working environment of 1960s aerospace programmers? What does it reveal about the kinds of sources historians need to interpret code artefacts?
+* Who digitised the original paper listings? Who transcribed them into text files?
+* What institution held the source material?
+* What changes were made to the files after initial transcription, and when?
+* How does the header distinguish between original 1969 content and later additions?
+* The routine is named BURN_BABY_BURN. Based on the `##` comments in the header, where does this name come from? What does this cultural reference suggest about the working environment of 1960s aerospace programmers? What does it reveal about the kinds of sources historians need to interpret code artefacts?
 
-<details>
-<summary><strong>Understanding the Header Layers (click to expand)</strong></summary>
+**Do you need help to understand the header layers?**
 
-The header is a palimpsest – a document where different historical moments coexist, each requiring distinct analytical attention:
+The header is a palimpsest – a document section where different historical moments coexist, each requiring distinct analytical attention:
 
-**Original historical content (1969):**
+Original historical content (1969):
 - The routine name: `BURN, BABY, BURN -- MASTER IGNITION ROUTINE`
 - The assembly timestamp: `16:27 JULY 14, 1969`
 - The program identifier: `AGC program LMY99 by NASA`
 
-**Reconstruction and transcription metadata (2009):**
+Reconstruction and transcription metadata (2009):
 - Transcriber identification: `Ron Burkey <info@sandroid.org>`
 - Modification history: dates, initials (RSB), specific changes
 - Source documentation: “transcribed or otherwise adapted from digitized images of a hardcopy from the MIT Museum”
 - Provenance chain: Paul Fjeld (digitisation), Deborah Douglas (MIT Museum), ibiblio.org
 
-**Added historical context (2009, from oral history):**
+Added historical context (2009, from oral history):
 - The Magnificent Montague story, added July 2009
 - Attribution: “Onno’s notes... which he got from Don Eyles”
 - The 40th anniversary gathering as source
@@ -153,36 +152,7 @@ This transparency is itself a marker of careful heritagisation – the archive d
 The BURN_BABY_BURN routine name is not an anomaly. Software development has historically incorporated humour, wordplay and cultural references as part of its working culture. The name can be traced back to the phrase used by disc jockey Magnificent Montague on the Los Angeles radio station KGFJ, which became associated with the Watts uprising of August 1965. It is therefore a reference that carried multiple resonances: musical intensity, social upheaval and the literal burning of rocket fuel. Crucially, this meaning would be invisible without Don Eyles’ testimony at a 2009 reunion of AGC developers – it is an example of how oral history can unlock what code alone cannot reveal ([Tiwari et al. 2024](https://doi.org/10.1109/ICSE-SEIS.2024.12){:target="_blank"}; [Montague and Baker 2003](https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/){:target="_blank"}).
 
 
-</details>
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
+#### From paper to digital, a chain of transmission
 The Apollo code’s journey from creation to online accessibility can be mapped as a chain of transmission. Each stage enabled certain forms of access while introducing specific transformations:
 
 | Stage | Approximate date | Form | What was preserved | What was transformed |
