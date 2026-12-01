@@ -2,117 +2,71 @@
 layout: assignment
 unit: source-code-as-cultural-heritage 
 lang: en
-title: "The journey of the Apollo code: preservation, heritagisation and hidden histories"
+title: "The journey of the Apollo code"
 cover:
 documents:
   - 
 tags:
 outcomes:
-  - Engage with the materiality, technicality and embedded cultural references of code for the purposes of historical analysis
+  - Use code, archival records and oral testimony to reconstruct the history of a software artefact
 order: 3
 ---
+On 20 July 1969, [Apollo 11](https://en.wikipedia.org/wiki/Apollo_11){:target="_blank"} achieved the first human landing on the Moon. The mission depended on software developed at MIT's Instrumentation Laboratory. The [Apollo Guidance Computer](https://en.wikipedia.org/wiki/Apollo_Guidance_Computer){:target="_blank"} (AGC) autonomously managed navigation and critical flight systems, including responding to the 1201 and 1202 overload alarms during the lunar descent by prioritising essential tasks. One of the most advanced software systems of its era, the AGC was essential to the mission's success. Yet the survival of its source code was far from guaranteed. This case study examines how that code became accessible to historians and what a critical appraisal of the material can reveal. It provides an opportunity to apply the framework for source code criticism to a real-life case, considering three aspects: its survival as a paper artefact, the hidden histories it conceals and its journey from paper to digital.
 
+![The Apollo Guidance Computer (AGC) hardware module](/assets/images/code-as-heritage/Apollo_Guidance_Computer_AGC.jpg "Apollo Guidance Computer")
+
+Figure 5: The Apollo Guidance Computer (AGC), 1969. Rama. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_Guidance_Computer_(AGC).jpg) [CC BY-SA 2.0 FR](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en)
+
+The preservation of Apollo’s source code represents a rare exception in software history. Source code from the 1960s presents particular challenges: very little has survived, and what has often did so by accident. The Apollo Guidance Computer software survived because paper listings ended up in institutional collections, primarily the MIT Museum, and because dedicated individuals later undertook the task of digitisation and transcription. This case demonstrates that even when source code survives, it doesn’t carry everything with it. Paper listings document technical decisions but not the conditions in which they were made, the labour that produced them or the institutional dynamics that shaped the project.
 
 <!-- more -->
 
 <!-- briefing-student -->
 
-### 3.a The original artefact: reading the paper listing | 30 mins  
+### Instructions
 <!-- section-contents -->
- 
-The preservation of Apollo’s source code represents a rare exception in software history. Source code from the 1960s presents particular challenges: very little has survived, and what has often did so by accident. The Apollo Guidance Computer software survived because paper listings ended up in institutional collections, primarily the MIT Museum, and because dedicated individuals later undertook the task of digitisation and transcription. Yet even when source code survives, it doesn’t carry everything with it – paper listings document technical decisions but not the conditions in which they were made, the labour that produced them or the institutional dynamics that shaped the project.
+In this section you will work with a page from the printed source code listing for the Apollo 11 Lunar Module software. 
 
 ![Original source code page 731 of Luminary 099 from Apollo 11, showing the beginning of the BURN_BABY_BURN master ignition routine](/assets/images/source-code-as-cultural-heritage/apollo-11-luminary-099-page-731.jpg "Page 731 of Luminary 099: BURN_BABY_BURN--MASTER_IGNITION_ROUTINE")
 
-**Figure 6:** Page 731 of the Luminary 099 source code listing for Apollo 11's Lunar Module Guidance Computer, 14 July 1969. *Source: [ibiblio.org Apollo Archive](http://www.ibiblio.org/apollo/ScansForConversion/Luminary099/), digitised from MIT Museum collections.*
+Figure 6. Page 731 of the Luminary 099 source code listing for Apollo 11's Lunar Module Guidance Computer, 14 July 1969. Source: [ibiblio.org Apollo Archive](http://www.ibiblio.org/apollo/ScansForConversion/Luminary099/){:target="_blank"}, digitised from MIT Museum collections.
 
-This is a page from the printed source code listing for the Apollo 11 Lunar Module software. Before examining the digitised version, consider what the original paper document reveals:
+Before the exercises that follow below, consider what the original paper document reveals.
+1. Examine its physical characteristics:
+* Continuous-feed paper with perforated edges, typical of 1960s computer printouts
+* Monospace typeface produced by a line printer
+* Page numbers printed on the document itself (Page 731)
+* Assembly-language notation as it appeared when the code was assembled on 14 July 1969
 
-**Physical characteristics:**
+The columns of abbreviated instructions may seem impenetrable at first – this is assembly language – that sits directly above machine code. But as you will see, much of what matters historically on this page requires no assembly knowledge to read.
 
-- Continuous-feed paper with perforated edges, typical of 1960s computer printouts
-- Monospace typeface produced by a line printer
-- Page numbers printed on the document itself (Page 731)
-- Assembly language notation as it appeared when the code was assembled on 14 July 1969
+2. What is visible without technical expertise:
+* The routine name at the bottom: `BURN, BABY, BURN -- MASTER IGNITION ROUTINE`
+* A timestamp – a machine-generated record of the exact time the code was compiled (here: `16:27 JULY 14, 1969`) – and a program identifier in the header area
+* Columns of abbreviated instructions and numeric codes
 
-The columns of abbreviated instructions may seem impenetrable at first – this is assembly language, the level of hierarchy introduced in section 1 that sits directly above machine code. But as you will see, much of what matters historically on this page requires no assembly knowledge to read.
+<!-- section -->
 
-**What is visible without technical expertise:**
-
-- The routine name at the bottom: `BURN, BABY, BURN -- MASTER IGNITION ROUTINE`
-- A timestamp – a machine-generated record of the exact time the code was compiled (here: `16:27 JULY 14, 1969`) – and a program identifier in the header area
-- Columns of abbreviated instructions and numeric codes
-
-
-**Exercise part 1: First encounter with the artefact**
-
+### 3.a Reading the paper listing | 30 mins  
+<!-- section-contents -->
+ 
 Examine Figure 6 carefully. Without any programming knowledge, reflect on the following questions:
 
-- What types of information can you extract from this page? (Consider dates, names, structure, formatting)
-- What questions does the artefact raise that it cannot answer? (Consider authorship, purpose, context)
-- How does the physical format of continuous-feed paper shape what was preserved?
-- Now consider the limits of this page on its own. It tells you a great deal about who made it, when, and how it was produced, but not everything you would need to know if you wanted to understand exactly how the code made the computer behave. What kind of additional information about the machine itself would you need for that deeper level of understanding?
+* What types of information can you extract from this page? Consider dates, names, structure, formatting
+* What questions does the artefact raise that it cannot answer? Consider authorship, purpose, context
+* How does the physical format of continuous-feed paper shape what was preserved?
+* Now consider the limits of this page on its own. It tells you a great deal about who made it, when, and how it was produced, but not everything you would need to know if you wanted to understand exactly how the code made the computer behave. What kind of additional information about the machine itself would you need for that deeper level of understanding?
 
 This exercise demonstrates a key principle and the limitations of that principle. Without technical expertise, historians can still extract real information from a piece of code: dates, names, structure and the material conditions in which it was produced. But extracting this information is not the same as fully understanding what the code did once it ran. That deeper level of interpretation would require knowledge of the machine itself, something this page alone cannot supply.
 
 <!-- section -->
 
-### 3.b Hidden Histories: Gender and Invisible Labour | 30 mins
-<!-- section-contents -->
-
-The code alone does not reveal who produced it, in what conditions, or what that labour cost. To learn about those aspects, historians need other sources, such as oral history.
-
-![Margaret Hamilton standing beside software code listings for the Apollo program](/assets/images/source-code-as-cultural-heritage/margaret-hamilton-restoration.jpg "Margaret Hamilton with Apollo source code, 1969")
-
-**Figure 7:** [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer), director of MIT’s Software Engineering Division, beside the Apollo program's source code listings, 1969. *Credit: Draper Laboratory, Public Domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg)*
-
-Margaret Hamilton directed the team at the MIT Instrumentation Laboratory that produced the Apollo on-board flight software. She is also credited with coining the term “software engineering”. The stacks of printed code beside her – roughly her own height – illustrate the sheer physical scale of software projects in the 1960s, when code existed primarily as printed documentation.
-
-**Exercise: Code and invisible labour**
-
-In 2004, the Computer History Museum conducted an oral history interview with Hamilton. The following excerpts are drawn directly from that transcript. Read them, then watch the interview ([Margaret Hamilton oral history, Computer History Museum, 2004](https://www.youtube.com/watch?v=6bVRytYSTEk)) to explore further.
-
-On working in exclusively male environments:
-
-> *“It was all men. All men and me.”*
-
-On bringing her daughter to the laboratory to work nights and weekends, and a colleague’s reaction:
-
-> *“He said how can you work here when you have a baby at home [...]. He wasn’t used to having a woman there number one, and number two with a child.”*
-
-On coining the term “software engineering” and how it was received:
-
-> *“The engineers thought it was funny. There’s margaret again, with her software engineering. You know it was funny.”*
-
-On the gender pay gap:
-
-> *“I found out that some men were making twice as much as women, for no reason, but excuses were given out, like, well because women get married, their husband will support them so they don’t need us.”*
-
-Her own framing of these experiences:
-
-> *“I didn’t think of it as men and women. It wasn’t fair”*
-
-Considering the excerpts above, reflect on:
-
-- What aspects of Hamilton’s experience and contribution do not appear anywhere in the code itself.
-- How her testimony complements what the paper listing (Figure 6) can tell us about the Apollo project.
-- What this suggests about the types of sources historians need to use alongside code artefacts.
-
-These details about gender dynamics, professional recognition and the practical conditions of technical labour do not appear in the code itself. The programming profession became increasingly masculinised during the 1960s and 1970s: although women had played a significant role in the early days of programming, the professionalisation of the field involved constructing a gendered professional identity that marginalised women’s contributions ([Ensmenger 2010](https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/)). 
-
-Hamilton’s testimony provides a first-person account of navigating these dynamics during one of the period’s most prominent software projects. Her account shows how oral history interviews with software pioneers can serve as essential sources for computing history, capturing dimensions of experience that no other source, however well preserved, can supply on its own. The [Computer History Museum](https://computerhistory.org/) and [NASA History Office](https://www.nasa.gov/history/history-office/) hold collections of such interviews that provide indispensable context for interpreting archival materials.
-
-
-<!-- section -->
-
-### 3.c From paper to digital: questions of reconstruction | 30 mins
+### 3.b From paper to digital: questions of reconstruction | 30 mins
 <!-- section-contents -->
 
 The paper listings held at the MIT Museum are not what most people encounter today when they access the Apollo code. The version available online is a digital reconstruction that has been transcribed, formatted and hosted on platforms that did not exist in 1969. For historians, this raises a familiar methodological concern: when we work with a copy or transcription rather than an original, we need to understand the chain of transmission. Who produced the version we are consulting? Under what circumstances? What transformations occurred along the way?
 
-Today, the Apollo 11 source code is accessible on [GitHub](https://en.wikipedia.org/wiki/GitHub), a platform used for hosting and sharing code. Examine the header of the file `BURN_BABY_BURN--MASTER_IGNITION_ROUTINE.agc`:
-
-**Source:** https://github.com/chrislgarry/Apollo-11/blob/master/Luminary099/BURN_BABY_BURN--MASTER_IGNITION_ROUTINE.agc
+Today, the Apollo 11 source code is accessible on GitHub repository, a platform used for hosting and sharing code. Examine the header of the file `BURN_BABY_BURN--MASTER_IGNITION_ROUTINE.agc`:
 
 ```
 # Copyright:  Public domain.
@@ -161,7 +115,9 @@ Today, the Apollo 11 source code is accessible on [GitHub](https://en.wikipedia.
 # BURN, BABY, BURN -- MASTER IGNITION ROUTINE
 ```
 
-**Exercise: Tracing the code’s journey**
+[Document source](https://github.com/chrislgarry/Apollo-11/blob/master/Luminary099/BURN_BABY_BURN--MASTER_IGNITION_ROUTINE.agc){:target="_blank"} 
+
+In this exercise, the document above allows us to trace the code's journey from its original paper form to its digital reconstruction. 
 
 Using the header above, answer the following questions:
 
@@ -169,7 +125,7 @@ Using the header above, answer the following questions:
 - What institution held the source material?
 - What changes were made to the files after initial transcription, and when?
 - How does the header distinguish between original 1969 content and later additions?
-- The routine is named BURN_BABY_BURN. Based on the `##` comments in the header, where does this name come from? What does the presence of this cultural reference in mission-critical code suggest about the working environment of 1960s aerospace programming? What does it reveal about the types of sources historians need to interpret code artefacts?
+- The routine is named BURN_BABY_BURN. Based on the `##` comments in the header, where does this name come from? What does this cultural reference suggest about the working environment of 1960s aerospace programmers? What does it reveal about the kinds of sources historians need to interpret code artefacts?
 
 <details>
 <summary><strong>Understanding the Header Layers (click to expand)</strong></summary>
@@ -194,10 +150,16 @@ The header is a palimpsest – a document where different historical moments coe
 
 This transparency is itself a marker of careful heritagisation – the archive documents its own construction. *Editor’s note: the markers for inserting comments may vary depending on the file format and the programming or markup language, but this is beyond the scope of the current lesson.*
 
-The BURN_BABY_BURN routine name is not an anomaly. Software development has historically incorporated humour, wordplay and cultural references as part of its working culture. The name can be traced back to the phrase used by disc jockey Magnificent Montague on the Los Angeles radio station KGFJ, which became associated with the Watts uprising of August 1965. It is therefore a reference that carried multiple resonances: musical intensity, social upheaval and the literal burning of rocket fuel. Crucially, this meaning would be invisible without Don Eyles’ testimony at a 2009 reunion of AGC developers – it is an example of how oral history can unlock what code alone cannot reveal ([Tiwari et al. 2024](https://doi.org/10.1109/ICSE-SEIS.2024.12); [Montague and Baker 2003](https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/)).
+The BURN_BABY_BURN routine name is not an anomaly. Software development has historically incorporated humour, wordplay and cultural references as part of its working culture. The name can be traced back to the phrase used by disc jockey Magnificent Montague on the Los Angeles radio station KGFJ, which became associated with the Watts uprising of August 1965. It is therefore a reference that carried multiple resonances: musical intensity, social upheaval and the literal burning of rocket fuel. Crucially, this meaning would be invisible without Don Eyles’ testimony at a 2009 reunion of AGC developers – it is an example of how oral history can unlock what code alone cannot reveal ([Tiwari et al. 2024](https://doi.org/10.1109/ICSE-SEIS.2024.12){:target="_blank"}; [Montague and Baker 2003](https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/){:target="_blank"}).
 
 
 </details>
+
+<br>
+<br>
+<br>
+<br>
+<br>
 
 The Apollo code’s journey from creation to online accessibility can be mapped as a chain of transmission. Each stage enabled certain forms of access while introducing specific transformations:
 
@@ -211,13 +173,46 @@ The Apollo code’s journey from creation to online accessibility can be mapped 
 | Platform publication | 2016-present | GitHub repository | Version-controlled, publicly accessible code | Embedded in platform infrastructure |
 | Heritage archiving | 2016-present | Software Heritage | Persistent, citable archive | — |
 
-Transmission is never neutral. Each stage enabled certain forms of access – digitisation made the code viewable without visiting MIT; transcription made it searchable and executable via emulators – while also introducing changes. The modification history (“Corrected 3 typos”) shows that even careful transcription involves decisions that alter the artefact. What emerges from this process is what [scholars call a “reborn-digital” object](https://dhq-static.digitalhumanities.org/pdf/000256.pdf), an artefact that originated in a non-digital form, was lost or became inaccessible, and has been reconstituted through digitisation and reconstruction into a new digital existence ([Ernst 2013](https://www.upress.umn.edu/book-division/books/digital-memory-and-the-archive)). This Apollo case thus demonstrates both what code preservation makes possible and why historians must bring multiple source types to bear: the paper listing, oral history and digital reconstruction each reveal dimensions the others cannot.
+Transmission is never neutral. Each stage enabled certain forms of access – digitisation made the code viewable without visiting MIT; transcription made it searchable and executable via emulators – while also introducing changes. The modification history (“Corrected 3 typos”) shows that even careful transcription involves decisions that alter the artefact. What emerges from this process is what [scholars call a “reborn-digital” object](https://dhq-static.digitalhumanities.org/pdf/000256.pdf){:target="_blank"}, an artefact that originated in a non-digital form, was lost or became inaccessible, and has been reconstituted through digitisation and reconstruction into a new digital existence ([Ernst 2013](https://www.upress.umn.edu/book-division/books/digital-memory-and-the-archive){:target="_blank"}). This Apollo case thus demonstrates both what code preservation makes possible and why historians must bring multiple source types to bear: the paper listing, oral history and digital reconstruction each reveal dimensions the others cannot.
+
+<!-- section -->
+
+### 3.c Hidden histories: gender and invisible labour | 30 mins
+<!-- section-contents -->
+
+The code alone does not reveal who produced it, in what conditions, or what that labour cost. To learn about those aspects, historians need other sources, such as oral history.
+
+Watch the video animation of the lesson from 00:01:34 to 00:01:57. The excerpts shown describe Margaret Hamilton’s experience on working in exclusively male environments. 
+
+[Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer) directed the team at the MIT Instrumentation Laboratory that produced the Apollo on-board flight software. She is also credited with coining the term “[software engineering](https://en.wikipedia.org/wiki/Software_engineering){:target="_blank"}”. The stacks of printed code beside her – roughly her own height – illustrate the sheer physical scale of software projects in the 1960s, when code existed primarily as printed documentation. 
+
+![Margaret Hamilton standing beside software code listings for the Apollo program](/assets/images/source-code-as-cultural-heritage/margaret-hamilton-restoration.jpg "Margaret Hamilton with Apollo source code, 1969")
+
+Figure 7. Margaret Hamilton, director of MIT’s Software Engineering Division, beside the Apollo program’s source code listings, 1969. Draper Laboratory. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg). Public Domain
+
+Considering Margaret Hamilton’s experience, reflect on:
+
+* What aspects of Hamilton’s experience and contribution do not appear anywhere in the code itself.
+* How her testimony complements what the paper listing (Figure 6) can tell us about the Apollo project.
+* What this suggests about the types of sources historians need to use alongside code artefacts.
+
+You can also watch the whole [interview of Margaret Hamilton](https://www.youtube.com/watch?v=6bVRytYSTEk){:target="_blank"} to explore further.
+
+These details about gender dynamics, professional recognition and the practical conditions of technical labour do not appear in the code itself. The programming profession became increasingly masculinised during the 1960s and 1970s: although women had played a significant role in the early days of programming, the professionalisation of the field involved constructing a gendered professional identity that marginalised women’s contributions ([Ensmenger 2010](https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/){:target="_blank"}). 
+
+Hamilton’s testimony provides a first-person account of navigating these dynamics during one of the period’s most prominent software projects. Her account shows how oral history interviews with software pioneers can serve as essential sources for computing history, capturing dimensions of experience that no other source, however well preserved, can supply on its own. The [Computer History Museum](https://computerhistory.org/) and [NASA History Office](https://www.nasa.gov/history/history-office/){:target="_blank"} hold collections of such interviews that provide indispensable context for interpreting archival materials.
 
 <!-- section -->
 
 ### Reading/viewing suggestions
 <!-- section-contents --> 
+Burkey, Ron. Virtual AGC Project. [URL](http://www.ibiblio.org/apollo/){:target="_blank"}
 
+Coding with Dee. 2024. “This Is the Code That Sent Apollo 11 to the Moon (and It's Awesome)”. 18 October 2024. YouTube video. 19:08. [https://www.youtube.com/watch?v=XHN6LV_1dWk](https://www.youtube.com/watch?v=XHN6LV_1dWk){:target="_blank"}
+
+Di Cosmo, Roberto. “Archiving and Referencing the Apollo Source Code”. *Software Heritage*. 2019. [URL](https://www.softwareheritage.org/2019/07/20/archiving-and-referencing-the-apollo-source-code/){:target="_blank"}
+
+Computer History Museum. “Oral history of Margaret Hamilton”. 9 March 2022. YouTube video. [https://youtu.be/6bVRytYSTEk](https://youtu.be/6bVRytYSTEk){:target="_blank"}
 
 
 <!-- briefing-teacher -->

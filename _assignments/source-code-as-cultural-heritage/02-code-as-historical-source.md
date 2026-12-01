@@ -103,7 +103,7 @@ BASIC itself predates this artefact by over a decade. The language was created i
 
 #### Artefact 2: the snippet from the source code of GW-BASIC
 
-Now examine this second artefact. This is a short excerpt – a snippet – from the source code of [GW-BASIC](https://en.wikipedia.org/wiki/GW-BASIC), a version of [Microsoft BASIC](https://en.wikipedia.org/wiki/Microsoft_BASIC), written in assembly language, developed for IBM PC compatibles, dated 1983.
+Now examine this second artefact. This is a short excerpt – a snippet – from the source code of [GW-BASIC](https://en.wikipedia.org/wiki/GW-BASIC){:target="_blank"}, a version of [Microsoft BASIC](https://en.wikipedia.org/wiki/Microsoft_BASIC){:target="_blank"}, written in assembly language, developed for IBM PC compatibles, dated 1983.
 
 Check the comments to see how this code carries the memory of its descendance from the 1975 program.
 
@@ -144,7 +144,7 @@ MONTE DAVIDOFF WROTE THE MATH PACKAGE (F4I.MAC).
 ### 2.c Comparing historical code | 20 mins
 <!-- section-contents -->
 
-You now have two related documents in front of you: a photograph of a 1975 printout and a code file from 1983, published online in 2020 in a [GitHub](https://en.wikipedia.org/wiki/GitHub) repository – a platform for hosting and sharing code.
+You now have two related documents in front of you: a photograph of a 1975 printout and a code file from 1983, published online in 2020 in a [GitHub](https://en.wikipedia.org/wiki/GitHub){:target="_blank"} repository – a platform for hosting and sharing code.
 
 1. Compare the two documents. Establish what changed and what stayed the same. 
    * What elements appear in both? 
