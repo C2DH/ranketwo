@@ -11,7 +11,7 @@ outcomes:
   - Use code, archival records and oral testimony to reconstruct the history of a software artefact
 order: 3
 ---
-On 20 July 1969, [Apollo 11](https://en.wikipedia.org/wiki/Apollo_11){:target="_blank"} achieved the first human landing on the Moon. The mission depended on software developed at MIT's Instrumentation Laboratory. The [Apollo Guidance Computer](https://en.wikipedia.org/wiki/Apollo_Guidance_Computer){:target="_blank"} (AGC) autonomously managed navigation and critical flight systems, including responding to the 1201 and 1202 overload alarms during the lunar descent by prioritising essential tasks. One of the most advanced software systems of its era, the AGC was essential to the mission's success. Yet the survival of its source code was far from guaranteed. This case study examines how that code became accessible to historians and what a critical appraisal of the material can reveal. It provides an opportunity to apply the framework for source code criticism to a real-life case, considering three aspects: its survival as a paper artefact, the hidden histories it conceals and its journey from paper to digital.
+On 20 July 1969, [Apollo 11](https://en.wikipedia.org/wiki/Apollo_11){:target="_blank"} achieved the first human landing on the Moon. The mission depended on software developed at MIT's Instrumentation Laboratory. The [Apollo Guidance Computer](https://en.wikipedia.org/wiki/Apollo_Guidance_Computer){:target="_blank"} (AGC) autonomously managed navigation and critical flight systems, including responding to the 1201 and 1202 overload alarms during the lunar descent by prioritising essential tasks. One of the most advanced software systems of its era, the AGC was essential to the mission's success. Yet the survival of its source code was far from guaranteed. This case study examines how that code became accessible to historians and what a critical appraisal of the material can reveal. It provides an opportunity to apply the framework for source code criticism to a real-life case, considering three aspects: its survival as a paper artefact, its journey from paper to digital and the hidden histories it conceals.
 
 ![The Apollo Guidance Computer (AGC) hardware module](/assets/images/source-code-as-cultural-heritage/apollo-guidance-computer-agc.jpg "Apollo Guidance Computer")
 
@@ -31,7 +31,7 @@ In this section you will work with a page from the printed source code listing f
 
 Figure 6. Page 731 of the Luminary 099 source code listing for Apollo 11's Lunar Module Guidance Computer, 14 July 1969. Source: [ibiblio.org Apollo Archive](http://www.ibiblio.org/apollo/ScansForConversion/Luminary099/){:target="_blank"}, digitised from MIT Museum collections.
 
-Before the exercises that follow below, consider what the original paper document reveals.
+Before moving on to the exercises, consider what the original paper document reveals.
 1. Examine its physical characteristics:
 * Continuous-feed paper with perforated edges, typical of 1960s computer printouts
 * Monospace typeface produced by a line printer
@@ -155,6 +155,28 @@ The BURN_BABY_BURN routine name is not an anomaly. Software development has hist
 
 </details>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
