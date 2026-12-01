@@ -22,6 +22,7 @@ What changes is where we find answers and what new questions the source itself r
 <!-- briefing-student -->
 
 ### Instructions 
+<!-- section-contents -->
 
 Use the following table as a quick reference for the analysis you are invited to do in the exercises of this section. The table summarizes the framework presented in 2a. 
 
@@ -36,6 +37,7 @@ Use the following table as a quick reference for the analysis you are invited to
 | Political dimensions | Access conditions, embedded assumptions, power relations |
 | What is absent | Missing features, gaps in the historical record | 
 
+<!-- section -->
 
 ### 2.a A framework for source code criticism | 10 mins
 <!-- section-contents -->
