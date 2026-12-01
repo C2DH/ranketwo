@@ -13,7 +13,7 @@ order: 3
 ---
 On 20 July 1969, [Apollo 11](https://en.wikipedia.org/wiki/Apollo_11){:target="_blank"} achieved the first human landing on the Moon. The mission depended on software developed at MIT's Instrumentation Laboratory. The [Apollo Guidance Computer](https://en.wikipedia.org/wiki/Apollo_Guidance_Computer){:target="_blank"} (AGC) autonomously managed navigation and critical flight systems, including responding to the 1201 and 1202 overload alarms during the lunar descent by prioritising essential tasks. One of the most advanced software systems of its era, the AGC was essential to the mission's success. Yet the survival of its source code was far from guaranteed. This case study examines how that code became accessible to historians and what a critical appraisal of the material can reveal. It provides an opportunity to apply the framework for source code criticism to a real-life case, considering three aspects: its survival as a paper artefact, the hidden histories it conceals and its journey from paper to digital.
 
-![The Apollo Guidance Computer (AGC) hardware module](/assets/images/code-as-heritage/Apollo_Guidance_Computer_AGC.jpg "Apollo Guidance Computer")
+![The Apollo Guidance Computer (AGC) hardware module](/assets/images/source-code-as-cultural-heritage/apollo-guidance-computer-agc.jpg "Apollo Guidance Computer")
 
 Figure 5: The Apollo Guidance Computer (AGC), 1969. Rama. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_Guidance_Computer_(AGC).jpg) [CC BY-SA 2.0 FR](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en)
 
@@ -184,7 +184,7 @@ The code alone does not reveal who produced it, in what conditions, or what that
 
 Watch the video animation of the lesson from 00:01:34 to 00:01:57. The excerpts shown describe Margaret Hamilton’s experience on working in exclusively male environments. 
 
-[Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer) directed the team at the MIT Instrumentation Laboratory that produced the Apollo on-board flight software. She is also credited with coining the term “[software engineering](https://en.wikipedia.org/wiki/Software_engineering){:target="_blank"}”. The stacks of printed code beside her – roughly her own height – illustrate the sheer physical scale of software projects in the 1960s, when code existed primarily as printed documentation. 
+[Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)) directed the team at the MIT Instrumentation Laboratory that produced the Apollo on-board flight software. She is also credited with coining the term “[software engineering](https://en.wikipedia.org/wiki/Software_engineering){:target="_blank"}”. The stacks of printed code beside her – roughly her own height – illustrate the sheer physical scale of software projects in the 1960s, when code existed primarily as printed documentation. 
 
 ![Margaret Hamilton standing beside software code listings for the Apollo program](/assets/images/source-code-as-cultural-heritage/margaret-hamilton-restoration.jpg "Margaret Hamilton with Apollo source code, 1969")
 
