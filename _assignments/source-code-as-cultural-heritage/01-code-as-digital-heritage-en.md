@@ -99,6 +99,16 @@ Questions for reflection:
 Like games, early web applications, mobile apps and desktop software that fundamentally shaped our computer interactions have also disappeared, taking with them vital evidence of the evolution of digital culture (Kirschenbaum, Ovenden, Redwine 2010). This loss goes far beyond individual programs, affecting entire development ecosystems. As programming languages become obsolete and development tools disappear, specialised knowledge about how to work with these particular systems is gradually scattered as communities evolve and move on to newer technologies (Shustek 2006). The resulting impact is both technical and cultural: we lose valuable access to the creative processes that developers used, the collaborative practices they established, the innovative solutions they created, and even the humour embedded by programming teams. All these aspects reflect significant periods in computing history and provide unique insights into computing culture that descriptive historical sources alone could never capture.
 </div>
 </details>
+<br> </br>
+<br> </br>
+<br> </br>
+<br> </br>
+<br> </br>
+<br> </br>
+<br> </br>
+<br> </br>
+
+
 
 <!-- section -->
 

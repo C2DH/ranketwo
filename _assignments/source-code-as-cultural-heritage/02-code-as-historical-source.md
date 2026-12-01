@@ -11,46 +11,19 @@ outcomes:
   - Apply source criticism to code, considering its technical function, textual content, historical context and archival transmission
 order: 2
 ---
+Source code has emerged as a valuable resource for humanities research, particularly in critical code studies, digital history and science and technology studies, since the early 2000s (see reading suggestions section). The focus is often on the “extra-functional significance of computer source code” (Marino 2020), in other words what code can tell us beyond what it actually does. Current research treats programming languages as forms of creative writing, examines the cultural assumptions embedded in algorithms, and investigates how software development practices reflect broader social and political contexts. These approaches reveal how seemingly neutral technical decisions can embody cultural biases, political assumptions and aesthetic preferences, making source code an important object of historical inquiry.
 
+Every type of historical source requires methods of analysis adapted to its material and communicative properties, and source code is no different. The historian’s fundamental questions remain the same: Who created this? When? For what purpose? Has it been altered? Can we trust it? How did it reach us? These questions are just as relevant for source code as they are for manuscripts, photographs or oral testimonies.
+
+What changes is where we find answers and what new questions the source itself raises. Yet this challenge is not unique to code. As with other historical sources that require contextual interpretation, historians must combine close examination of the source with external evidence to recover dimensions that the artefact itself cannot reveal.
 
 <!-- more -->
 
 <!-- briefing-student -->
 
-### 2.a A framework for source code criticism | 30 mins
-<!-- section-contents -->
+### Instructions 
 
-Source code has emerged as a valuable resource for humanities research, particularly in critical code studies, digital history and science and technology studies, since the early 2000s (see relevant references below). The focus is currently on the “extra-functional significance of computer source code” (Marino 2020), in other words what code can tell us beyond what it actually does. Current research treats programming languages as forms of creative writing, examining the cultural assumptions embedded in algorithms and investigating how software development practices reflect broader social and political contexts. This research reveals how seemingly neutral technical decisions actually reflect cultural biases, political assumptions and aesthetic preferences. By examining code as a form of cultural expression, scholars can explore questions about power, identity and creativity in digital environments.
-
-Every type of historical source requires specific methods of analysis depending on its material and communicative properties. Source code is no different – the approach needs to be tailored to its particular characteristics. The historian’s fundamental questions remain the same: Who created this? When? For what purpose? Has it been altered? Can we trust it? How did it reach us? These questions remain essential when working with code, just as they are for manuscripts, photographs or oral testimonies.
-
-What changes is where we find answers and what new questions the source itself raises. One such question concerns the abstraction level of the code being examined. As introduced in section 1, source code that is closer to the hardware, like assembly language, is less immediately legible than high-level languages, making certain authorial choices and cultural markers harder to read directly from the source. But this is not unlike other historical sources that require contextual mediation to yield their meaning. The historian’s response should be to bring the full range of historical methods to bear, comparing the code itself with whatever external sources are available to recover dimensions the artefact itself cannot supply.
-
-#### Key Analytical Questions for Source Code as Historical Evidence
-
-When approaching any piece of code, the following questions can guide your analysis. These are not sequential steps but concurrent concerns – a single element of code may illuminate several at once. This is not an exhaustive methodology but a starting point; the field of digital source criticism remains open, and specific sources may raise questions not anticipated here.
-
-**Establishing provenance and authenticity:** Who wrote the code? When was it created? Where did it originate, and how did it reach us? Proprietary source code sometimes becomes available through unauthorised leaks. For example, in 2023, portions of Twitter’s source code were [leaked on GitHub](https://www.wowebsites.com/blog/2023/04/twitter-algorithm-code-leaked-and-released-an-explanation/), shortly before the company officially published its recommendation algorithm.
-
-**Questioning the broader context:** When and why was this code written? What problem did it address, and for what audience? Understanding the broader purpose – whether the system is a game, a scientific calculation or a business application – is essential in guiding analysis. It is also worth considering what technological constraints existed at the time: memory limitations, processing speed and available hardware all influenced how programmers worked.
-
-**Dependencies and networks:** What external code does a program rely on? Like citations in academic papers, dependencies reveal how programmers built upon existing work and participated in broader development communities. In 2016, a single developer removing 11 lines of code temporarily disrupted much of the Internet, revealing hidden dependencies in the software ecosystem ([Collins 2016](https://qz.com/646467/how-one-programmer-broke-the-internet-by-deleting-a-tiny-piece-of-code)).
-
-**Linguistic and cultural markers:** Source code carries cultural fingerprints that reveal much about its creators and their context, though these markers are not neutral – they reflect broader power structures. Most programming languages use English-based syntax, even when created by non-English speakers ([Python](https://en.wikipedia.org/wiki/Python_(programming_language)) was initially developed in the Netherlands, [Ruby](https://en.wikipedia.org/wiki/Ruby_(programming_language)) in Japan). Programming language choices are fundamentally social decisions, shaped by personal networks and team familiarity rather than purely technical considerations ([Meyerovich and Rabkin 2013](https://dl.acm.org/doi/10.1145/2509136.2509515)). To explore these dynamics further, watch Gabrielle Hayden’s talk [“Language Hierarchies in Programming”](https://www.youtube.com/watch?v=kCZRauYfqvg) (approximately 20 minutes), which draws on feminist and post-colonial theory to analyse how biases about human languages appear in discussions of programming languages.
-
-**Code structure and style:** Code has its own “writing style”. Well-structured, consistently formatted code often indicates professional settings with established coding standards; code that appears hastily written might reveal academic prototypes, emergency fixes or situations where speed was prioritised over elegance. The programmer’s background and training also leave traces – see the [MIT Coding and Comment Style guide](https://mitcommlab.mit.edu/broad/commkit/coding-and-comment-style/) for an example of professional conventions.
-
-**Comments and documentation:** Comments are portions of text embedded within source code that the compiler or interpreter ignores during execution – the programmer’s personal notes and explanations. They can document team decisions, clarify complex logic, and sometimes include personal reflections or humour. They also signal the intended audience: sparse, technical comments assume expertise, while detailed explanations target beginners ([Emadamerho-Atori 2024](https://www.altexsoft.com/blog/how-to-write-code-documentation/)).
-
-**Political dimensions and power structures:** Code never exists in a political vacuum – it reflects and shapes power relationships. Who has access to the code? What assumptions about users are embedded in its design? How does it distribute agency between users and systems? The ongoing dispute between France and India over Rafale fighter jet source code exemplifies how code embodies political power structures in defence technology ([Dasgupta 2025](https://www.india.com/business/what-is-source-code-why-is-it-crucial-for-fighter-planes-know-its-role-in-missile-integration-and-upgrades-7849472/)).
-
-**What is absent or missing:** Sometimes what code doesn’t include reveals as much about historical context as what it does. What programming practices, security measures or accessibility features that we might expect today are missing? It is also important to identify any absences in the historical record itself. The systematic exclusion of the six women who programmed [ENIAC](https://en.wikipedia.org/wiki/ENIAC) from historical documentation for decades demonstrates how what is missing reveals as much as what is included ([Light 1999](https://rybn.org/human_computers/articles/when_computers_were_women.pdf)).
-
-![Women programmers holding parts of early Army computers including ENIAC, EDVAC, ORDVAC, and BRLESC-I boards](/assets/images/source-code-as-cultural-heritage/women-holding-parts-of-the-first-four-army-computers.jpg "Women holding parts of the first four Army computers")
-
-**Figure 3:** Four women programmers – Patsy Simmers, Gail Taylor, Milly Beck and Norma Stec – holding boards from early US Army computers (1962). *Credit: U.S. Army Photo 163-12-62, Public Domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Women_holding_parts_of_the_first_four_Army_computers.jpg)*
-
-The following table summarizes these questions as a quick reference:
+Use the following table as a quick reference for the analysis you are invited to do in the exercises of this section. The table summarizes the framework presented in 2a. 
 
 | Question | What to look for |
 |---|---|
@@ -64,19 +37,42 @@ The following table summarizes these questions as a quick reference:
 | What is absent | Missing features, gaps in the historical record | 
 
 
+### 2.a A framework for source code criticism | 10 mins
+<!-- section-contents -->
+
+When approaching source code as historical evidence, a set of key analytical questions can guide the analysis. These are not sequential steps but interconnected concerns, and a single element of code may illuminate several at once. The framework presented here is intended as a starting point rather than a comprehensive methodology. As digital source criticism continues to evolve, individual sources may raise questions not covered in this section.
+
+**Establishing provenance and authenticity:** Who wrote the code? When was it created? Where did it originate, and how did it reach us? Proprietary source code sometimes becomes available through unauthorised leaks. For example, in 2023, portions of Twitter’s source code were [leaked on GitHub](https://www.wowebsites.com/blog/2023/04/twitter-algorithm-code-leaked-and-released-an-explanation/){:target="_blank"}, shortly before the company officially published its recommendation algorithm.
+
+**Understanding purpose and function:** Why was the code written? What problem did it address, and for what audience? Understanding the broader purpose – whether the system is a game, a scientific calculation or a business application – is essential in guiding analysis. It is also worth considering what technological constraints existed at the time: memory limitations, processing speed and available hardware all influenced how programmers worked.
+
+**Dependencies and networks:** What external code does a program rely on? Like citations in academic papers, dependencies reveal how programmers built upon existing work and participated in broader development communities. In 2016, deleting eleven lines of code temporarily disrupted much of the Internet, exposing hidden dependencies in the software ecosystem ([Collins 2016](https://qz.com/646467/how-one-programmer-broke-the-internet-by-deleting-a-tiny-piece-of-code){:target="_blank"}).
+
+**Linguistic and cultural markers:** Source code carries cultural fingerprints that reveal much about its creators and their context, though these markers are not neutral – they reflect broader power structures. Most programming languages use English-based syntax, even when created by non-English speakers ([Python](https://en.wikipedia.org/wiki/Python_(programming_language)){:target="_blank"} was initially developed in the Netherlands, [Ruby](https://en.wikipedia.org/wiki/Ruby_(programming_language)){:target="_blank"} in Japan). Programming language choices reflect social factors as much as technical ones ([Meyerovich and Rabkin 2013](https://dl.acm.org/doi/10.1145/2509136.2509515){:target="_blank"}). 
+
+**Code structure and style:** Code has its own “writing style”. Well-structured, consistently formatted code often indicates professional settings with established coding standards; code that appears hastily written might reveal academic prototypes, emergency fixes or situations where speed was prioritised over elegance. The programmer’s background and training also leave traces – see the [MIT Coding and Comment Style guide](https://mitcommlab.mit.edu/broad/commkit/coding-and-comment-style/){:target="_blank"} for an example of professional conventions.
+
+**Comments and documentation:** Comments are portions of text embedded within source code that the compiler or interpreter ignores during execution – the programmer’s personal notes and explanations. They can document team decisions, clarify complex logic, and sometimes include personal reflections or humour. They also signal the intended audience: sparse, technical comments assume expertise, while detailed explanations target beginners ([Emadamerho-Atori 2024](https://www.altexsoft.com/blog/how-to-write-code-documentation/){:target="_blank"}).
+
+**Political dimensions and power structures:** Code never exists in a political vacuum – it reflects and shapes power relationships. Who has access to the code? What assumptions about users are embedded in its design? How does it distribute agency between users and systems? The ongoing dispute between France and India over Rafale fighter jet source code exemplifies how code embodies political power structures in defence technology ([Dasgupta 2025](https://www.india.com/business/what-is-source-code-why-is-it-crucial-for-fighter-planes-know-its-role-in-missile-integration-and-upgrades-7849472/){:target="_blank"}).
+
+**What is absent or missing:** Sometimes what code doesn’t include reveals as much about historical context as what it does. What programming practices, security measures or accessibility features that we might expect today are missing? It is also important to identify any absences in the historical record itself. The systematic exclusion of the six women who programmed [ENIAC](https://en.wikipedia.org/wiki/ENIAC){:target="_blank"} from historical documentation for decades demonstrates how what is missing reveals as much as what is included ([Light 1999](https://rybn.org/human_computers/articles/when_computers_were_women.pdf){:target="_blank"}).
+
+![Women programmers holding parts of early Army computers including ENIAC, EDVAC, ORDVAC, and BRLESC-I boards](/assets/images/source-code-as-cultural-heritage/women-holding-parts-of-the-first-four-army-computers.jpg "Women holding parts of the first four Army computers")
+
+**Figure 3:** Four women programmers – Patsy Simmers, Gail Taylor, Milly Beck and Norma Stec – holding boards from early US Army computers (1962). *Credit: U.S. Army Photo 163-12-62, Public Domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Women_holding_parts_of_the_first_four_Army_computers.jpg)*
+
 <!-- section -->
 
-### 2.b Applying source code criticism | 35 mins
+### 2.a Analysing the document | 
 
 <!-- section-contents -->
 
-This section puts into practice the analytical framework introduced in 2.a. You will examine two related code artefacts from the history of personal computing, applying the key analytical questions to real historical sources. The two artefacts are deliberately connected – they belong to the same program lineage –, so that you can observe how code evolves over time and what that evolution reveals historically.
+This subsection applies the framework for source code criticism to two artefacts from the history of personal computing. As the artefacts belong to the same program lineage, they provide an opportunity to observe how code evolves over time and what that evolution can reveal historically.
 
-Previously, we introduced some key analytical aspects that historians can consider when examining code: establishing provenance, understanding context, reading linguistic and cultural markers, analysing comments and identifying what is absent. Now we apply these questions to a specific artefact.
+Consulting external sources on the web to identify the artefacts and verify hypotheses is encouraged. Researching names, dates and technical terms encountered in the documents is an integral part of the analytical process, much as historians consult reference works when examining unfamiliar sources.
 
-> **A note before you begin:** We would encourage you to search the web at any point during this exercise to help identify the artefact and verify your hypotheses. Researching names, dates and technical terms you observe in the document is part of the analytical process, just as a historian might consult reference works while examining an unfamiliar source.
-
-#### Artefact 1: The document
+Artefact 1: The document
 
 Examine the following digitised document carefully. Before reading further, spend five minutes observing the document. What clues can you identify about its origins, authors, purpose, and historical context?
 
