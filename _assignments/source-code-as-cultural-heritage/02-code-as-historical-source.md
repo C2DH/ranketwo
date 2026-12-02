@@ -24,7 +24,9 @@ What changes is where we find answers and what new questions the source itself r
 ### Instructions 
 <!-- section-contents -->
 
-Use the following table as a quick reference for the analysis you are invited to do in the exercises of the following subsections. The table summarizes the framework presented in 2a. 
+The following table summarizes the framework for source code criticism presented in 2.a.
+
+Use it as a quick reference for the analysis you are invited to do in the exercises of the following subsections. 
 
 | Question | What to look for |
 |---|---|
@@ -41,7 +43,7 @@ Consulting external sources on the web to identify the artefacts and verify hypo
 
 <!-- section -->
 
-### 2.a A framework for source code criticism | 10 mins
+### 2.a A framework for source code criticism | 20 mins
 <!-- section-contents -->
 
 When examining source code as historical evidence, several key analytical questions can guide its interpretation. These are not sequential steps but interconnected concerns, and a single element of code may illuminate several at once. The framework presented here is intended as a starting point rather than a comprehensive methodology. As digital source criticism continues to evolve, individual sources may raise questions not covered in this section.
@@ -68,7 +70,7 @@ Figure 3. Four women programmers – Patsy Simmers, Gail Taylor, Milly Beck and 
 
 <!-- section -->
 
-### 2.b Critically reading historical code | 25 mins
+### 2.b Critically reading historical code | 35 mins
 
 <!-- section-contents -->
 
@@ -141,7 +143,7 @@ MONTE DAVIDOFF WROTE THE MATH PACKAGE (F4I.MAC).
 
 <!-- section -->
 
-### 2.c Comparing historical code | 20 mins
+### 2.c Comparing historical code | 35 mins
 <!-- section-contents -->
 
 You now have two related documents in front of you: a photograph of a 1975 printout and a code file from 1983, published online in 2020 in a [GitHub](https://en.wikipedia.org/wiki/GitHub){:target="_blank"} repository – a platform for hosting and sharing code.
