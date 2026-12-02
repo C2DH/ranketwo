@@ -18,7 +18,7 @@ Every app, website and digital service we use today is built on layers of source
 
 <!-- briefing-student -->
 
-### 1.a From technical function to cultural expression | 25 mins  
+### 1.a From technical function to cultural expression | 10 mins  
 <!-- section-contents -->
  
 Look at the image below. It is a piece of paper, containing a short handwritten text by computer scientist [Brian Kernighan](https://en.wikipedia.org/wiki/Brian_Kernighan){:target="_blank"}, reproduced on dot-matrix computer paper. Before reading on, take a moment to consider: what do you think this document does? Who was it written for, a human or a machine?
@@ -37,7 +37,7 @@ But where did this tradition come from? It can be traced back to Brian Kernighan
 
 <!-- section -->
 
-### 1.b Defining source code | 35 mins 
+### 1.b Defining source code | 40 mins 
 <!-- section-contents --> 
 
 The exercise above points to a specificity at the heart of source code as a historical source: the text you just ran was written for humans to read. Machines read it too: compilers and interpreters parse the source text before any processor can execute it. 
@@ -111,7 +111,7 @@ This vulnerability is not merely abstract. Source code is vulnerable to what Sil
 
 <!-- section -->
 
-### 1.d The fragility of source code and the preservation challenge | 30 mins
+### 1.d The fragility of source code and the preservation challenge | 35 mins
 <!-- section-contents -->
 
 This section uses the history of video game preservation to illustrate the risks of technological obsolescence, platform change and storage fragility.
@@ -147,7 +147,7 @@ Like games, early web applications, mobile apps and desktop software that fundam
 
 <!-- section -->
 
-### 1.d How source code became cultural heritage | 20 mins  
+### 1.e How source code became cultural heritage | 25 mins  
 <!-- section-contents -->
 
 The institutional recognition of source code as cultural heritage began with the [2003 UNESCO Charter on the Preservation of Digital Heritage](https://unesdoc.unesco.org/ark:/48223/pf0000179529){:target="_blank"}, which represented a significant milestone. The Charter formally acknowledged that born-digital materials – content that originates in digital form – constitute an important part of our cultural legacy. These materials include databases, websites, software and other digital content that have never existed in physical form.
