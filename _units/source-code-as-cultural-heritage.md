@@ -10,7 +10,7 @@ activities:
 mediatypes:
   - code
 authors: 
-  - titayna-kauffmann
+  - titayna-kauffmann-will
 editors: 
   - sofia-papastamkou
   - valerie-schafer
@@ -31,7 +31,7 @@ components:
 cover:
   url: /assets/images/source-code-as-cultural-heritage/avatar.png
   position: center
-  caption: "[Monitor Commodore CBM 3016 with BASIC program-0309](https://commons.wikimedia.org/wiki/File:Monitor_Commodore_CBM_3016_with_BASIC_program-0309.jpg). Raimond Spekking. Via Wikimedia Commons. [CC BY-SA 4.0.](https://creativecommons.org/licenses/by-sa/4.0/legalcode)."
+  caption: "[Monitor Commodore CBM 3016 with BASIC program-0309](https://commons.wikimedia.org/wiki/File:Monitor_Commodore_CBM_3016_with_BASIC_program-0309.jpg){:target='_blank'}. Raimond Spekking. Via Wikimedia Commons. [CC BY-SA 4.0.](https://creativecommons.org/licenses/by-sa/4.0/legalcode){:target='_blank'}."
 order: -5  
 og:
   description: "Learn how to apply source criticism to source code and examine its technical and cultural dimensions. The lesson focuses on critical interpretation and contextual analysis rather than programming skills."
