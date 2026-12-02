@@ -73,7 +73,8 @@
   </head>
   <body data-pagefind-filter="layout[class]" class="{{page.layout}}" lang="{{page.lang}}" 
     {% if add_to_search_index == "yes"%} data-pagefind-body {% endif %}>
-    {% include nav.html %} {% include nav.mobile.html %} {{content}} 
+    {% include nav.html %} {% include nav.mobile.html %} 
+    {% if page.lang == 'fr' %}{{ content | nbsp_fr }}{% else %}{{ content }}{% endif %} 
     
     {% assign documents = page.documents %} 
     {% assign namespace = 'page' %} 
