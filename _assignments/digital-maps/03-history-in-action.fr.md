@@ -2,7 +2,7 @@
 layout: assignment
 unit: digital-maps 
 lang: fr
-title: "History in action: maps as real-time data"
+title: "L’histoire en action : les cartes comme données en temps réel"
 cover:
 documents:
   - 
@@ -11,121 +11,120 @@ outcomes:
   -  
 order: 3 
 ---
-In the previous assignments we worked mainly with flat two-dimensional maps. Throughout history, different technologies have transformed how space is represented: from aerial photography to today's interactive web maps based on networked digital data, each technology offers new possibilities while also introducing new limitations and biases.
+Dans les exercices précédents, nous avons principalement travaillé sur des cartes planes à deux dimensions. Au fil de l’histoire, différentes technologies ont transformé la représentation de l’espace : de la photographie aérienne aux cartes web interactives actuelles fondées sur des données numériques en réseau, chaque technologie offre de nouvelles possibilités, tout en introduisant de nouvelles limites et de nouveaux biais.
 
-In this assignment, you will compare different forms of spatial representation and examine how the technologies behind them influence what becomes visible, what remains hidden, and how information is interpreted. By confronting historical maps, aerial photographs and contemporary digital mapping platforms, you will develop a critical understanding of how maps are produced, how they communicate information, and how digital data is reshaping cartographic practices.
+Dans cet exercice, vous comparerez différentes formes de représentation spatiale et examinerez comment les technologies sur lesquelles elles reposent influencent ce qui devient visible, ce qui demeure caché et la manière dont les informations sont interprétées. En confrontant des cartes historiques, des photographies aériennes et des plateformes cartographiques numériques contemporaines, vous développerez une compréhension critique de la manière dont les cartes sont produites, dont elles transmettent des informations et dont les données numériques transforment les pratiques cartographiques.
 
 <!-- more -->
 
 <!-- briefing-student -->
 
-### 3.a Comparing maps and aerial photography | 30 mins
+### 3.a Comparer les cartes et les photographies aériennes | 30 mins
 <!-- section-contents -->
 
-*By Tabitha Redepenning*
+*Par Tabitha Redepenning*
 
-Mapping has always been particularly important in warfare because of the need to identify weak points and crucial targets and to secure one’s own assets. On maps for public use, information of military interest such as fortifications, garrisons and armament factories often remains invisible, at best only outlined in vague shapes or blank spaces. This is yet another demonstration of the potentially deceptive selection process in representations on maps. With World War Two, a new and powerful tool for surveying became widespread: aerial photography. Military technology enabled new ways of scouting the Earth’s surface. During World War Two, all major belligerent powers pursued aerial reconnaissance, including Germany, Japan, the United Kingdom, the United States of America and the Soviet Union. Today, archives and libraries in many countries hold aerial photography, such as the [National Collection of Aerial Photography](https://ncap.org.uk/) (NCAP) in the UK, the [National Archives](https://www.archives.gov/research/cartographic/aerial-photography) in the USA and the [Bundesarchiv](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/luftbilder-aus-der-zeit-des-zweiten-weltkrieges/) in Germany.
+La cartographie a toujours joué un rôle particulièrement important dans la guerre, car il est nécessaire de repérer les points faibles et les cibles stratégiques, ainsi que de protéger ses propres ressources. Sur les cartes destinées au grand public, les informations présentant un intérêt militaire, telles que les fortifications, les garnisons et les usines d’armement, restent souvent invisibles. Tout au plus sont-elles indiquées par des formes imprécises ou remplacées par des espaces vierges. Il s’agit, là encore, du caractère potentiellement trompeur du processus de sélection des informations représentées sur les cartes. Avec la Seconde Guerre mondiale, un nouvel outil de reconnaissance puissant s’est largement répandu : la photographie aérienne. Les progrès de la technologie militaire ont ouvert de nouvelles possibilités de reconnaissance de la surface terrestre. Pendant la Seconde Guerre mondiale, toutes les grandes puissances belligérantes ont mené des opérations de reconnaissance aérienne, notamment l’Allemagne, le Japon, le Royaume-Uni, les États-Unis d’Amérique et l’Union soviétique. Aujourd’hui, les archives et les bibliothèques de nombreux pays conservent des photographies aériennes, notamment celles de la [National Collection of Aerial Photography](https://ncap.org.uk/){:target="_blank"} (NCAP) au Royaume-Uni, des [National Archives](https://www.archives.gov/research/cartographic/aerial-photography){:target="_blank"} des États-Unis et du [Bundesarchiv](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/luftbilder-aus-der-zeit-des-zweiten-weltkrieges/){:target="_blank"} en Allemagne.
 
-[[iiif topografische-karte-naedlingen-1942-01 "Detail of Topografische Karte 1:25000, ed. by Reichsamt für Landesaufnahme, sheet No. 4969 Nädlingen, 1942"]]
+[[iiif topografische-karte-naedlingen-1942-01 "Détail de la Topografische Karte au 1:25&#x202F;000, publiée par le Reichsamt für Landesaufnahme, feuille nº 4969, Nädlingen, 1942"]]
 
-Figure 11. Detail of Topografische Karte 1:25000, ed. by Reichsamt für Landesaufnahme, sheet No. 4969 Nädlingen, 1942. Source: Herder Institute
+Figure 11. Détail de la Topografische Karte au 1:25&#x202F;000, publiée par le Reichsamt für Landesaufnahme, feuille nº 4969, Nädlingen, 1942. Source : Institut Herder
 
-The first illustration is a detail of the standard German topographic map (1:25000) showing the surroundings of Markstädt and Fünfteichen in Silesia, about 20km East of Breslau/Wrocław, dated 1942. Over the following years of the war, this map was not updated, although smaller-scale maps were published, such as the Karte des Deutschen Reiches (1:100000), map no. 104, in 1944.
+La première illustration est un détail de la carte topographique allemande standard au 1:25&#x202F;000. Elle représente les environs de Markstädt et de Fünfteichen, en Silésie, à environ 20 km à l’est de Breslau/Wrocław, et date de 1942. Au cours des années suivantes de la guerre, cette carte n’a pas été mise à jour, bien que des cartes à plus petite échelle aient été publiées, comme la Karte des Deutschen Reiches au 1:100&#x202F;000, feuille nº 104, en 1944.
 
-[[iiif topagrafische-karte-breslau-schweidnitz-1944-01 "Detail of Topografische Karte 1:100000, ed by Reichsamt für Landesaufnahme, sheet No. 104 Breslau, 1944"]]
+[[iiif topagrafische-karte-breslau-schweidnitz-1944-01 "Détail de la Topografische Karte au 1:100&#x202F;000, publiée par le Reichsamt für Landesaufnahme, feuille nº 104, Breslau, 1944"]]
 
-Figure 12. Detail of Topografische Karte 1:100000, ed by Reichsamt für Landesaufnahme, sheet No. 104 Breslau, 1944. Source: Herder Institute
+Figure 12. Détail de la Topografische Karte au 1:100&#x202F;000, publiée par le Reichsamt für Landesaufnahme, feuille nº 104, Breslau, 1944. Source : Institut Herder
 
-By the end of the war, when the Soviet Army approached German borders, the Deutsche Luftwaffe (German air force) had stepped up its reconnaissance flights to prepare its defence. The following aerial image was taken during flight 1308 on 18 September 1944.
+Vers la fin de la guerre, alors que l’Armée rouge approchait des frontières allemandes, la Deutsche Luftwaffe (armée de l’air allemande) a intensifié ses vols de reconnaissance afin de préparer la défense du territoire. La photographie aérienne ci-dessous a été prise lors du vol nº 1308, le 18 septembre 1944.
 
-[[iiif deutsche-luftwaffe-flight-1308-689-1944 "Deutsche Luftwaffe (German air force) flight No. 1308, image No. 689, 18 September 1944"]]
+[[iiif deutsche-luftwaffe-flight-1308-689-1944 "Deutsche Luftwaffe (armée de l’air allemande), vol nº 1308, photographie nº 689, 18 septembre 1944"]]
 
+Figure 13 : Deutsche Luftwaffe (armée de l’air allemande), vol nº 1308, photographie nº 689, 18 septembre 1944. [Source :Institut Herder](https://dbs.herder-institut.de/maps/id/K01_1308){:target="_blank"}
 
-Figure 13: Deutsche Luftwaffe (German air force) flight No. 1308, image No. 689, 18 September 1944. [Source: Herder Institute](https://dbs.herder-institut.de/karten/id/K01_1308)
+Nous pouvons comparer ces différentes formes de représentation spatiale et évaluer le contenu des cartes et de la photographie aérienne. Pour faciliter la comparaison, il convient de faire pivoter la photographie aérienne afin que le nord soit orienté vers le haut, et d’ajuster les cartes pour qu’elles présentent une échelle similaire.
 
-We can compare these different kinds of spatial representation and evaluate the content of the maps and the aerial image. To facilitate comparison, the aerial image should be rotated northwards and the maps should be adjusted so that they are on a similar scale.
+[[iiif montage-fuenfteichen-05 "Montage de la photographie aérienne et de la carte"]]
 
-[[iiif montage-fuenfteichen-05 "Montage of aerial image and maps"]]
+Figure 14 : Montage de la photographie aérienne (orientée vers le nord), de la carte au 1:25&#x202F;000 et de la carte au 1:100&#x202F;000
 
+L’analyse de la photographie et sa comparaison avec les cartes topographiques permettent de reconnaître les mêmes localités ainsi que les mêmes voies ferrées convergentes. Mais ce n’est pas tout : la photographie aérienne fait apparaître de très grands bâtiments (A), ainsi qu’un ensemble régulier de petits bâtiments (B).
 
-Figure 14: Montage of aerial image (rotated Northwards) and 1:25000 map and 1:100000 map
+La comparaison des cartes topographiques et de la photographie aérienne met en évidence certaines différences, mais aussi les différences entre les connaissances dont disposaient les divers acteurs à un moment donné. Elle montre tout l’éventail des utilisations possibles de la photographie aérienne, qui constitue un complément précieux à la cartographie topographique. Les connaissances spécialisées des historiens sont souvent essentielles pour intégrer et mettre en relation tous ces éléments dans la visualisation et la représentation d’un lieu à une époque donnée.
 
-Analysing the picture and comparing it with the topographic maps, the same settlements and the same converging train rails are recognisable. But there is more: the aerial image shows some huge buildings (A) as well as a regular structure of small buildings (B).
+Pour obtenir davantage d’informations sur les bâtiments et les infrastructures, vous pouvez consulter l’[article de Wikipédia consacré à l’histoire de Fünfteichen et de Markstädt](https://en.wikipedia.org/wiki/Mi%C5%82oszyce){:target="_blank"}.
 
-Comparing the topographic maps with the aerial photograph reveals some differences, while also showing the different states of knowledge of the various actors at a specific moment in time. It demonstrates the wide range of applications for aerial photography as a valuable supplement to topographic mapping. The subject-specific knowledge of historians is often crucial in integrating and assimilating all these different elements into the visualisation and representation of a place in time.
+Vous trouverez également des informations sur l’usine d’armement située près de Jeltsch/Jelcz et sur les vestiges aujourd’hui presque invisibles de celle-ci dans [cet article en polonais](https://wposzukiwaniu.pl/bertha-werk-krupp-fabryka/){:target="_blank"}.
 
-To collect more information about buildings and infrastructure, we can use the [Wikipedia article on the history of Fünfteichen and Markstädt](https://en.wikipedia.org/wiki/Mi%C5%82oszyce).
-
-More information about the armaments factory near Jeltsch/Jelcz and its almost invisible remnants today is available in [this article in Polish](https://wposzukiwaniu.pl/bertha-werk-krupp-fabryka/).
-
-Now reflect on the following: What advantage does the topographic map still hold compared to an aerial photograph? Consider also the circumstances of aerial photography as a new technology from this period. Comparing different photographs with regard to their quality, the image section and their informative value as a standalone document will give you more insight. Additionally, consider the conditions in which these photographs were taken during wartime, as well as the different strategies used by each side to hide important information. You may use the further reading suggestions provided below.
+Réfléchissez ensuite aux questions suivantes : Quel avantage la carte topographique présente-t-elle encore par rapport à une photographie aérienne ? Tenez également compte des circonstances dans lesquelles la photographie aérienne, nouvelle technologie de l’époque, était utilisée. La comparaison de différentes photographies, en ce qui concerne leur qualité, le cadrage et leur valeur informative en tant que documents autonomes, vous permettra d’approfondir votre réflexion. Examinez également les conditions dans lesquelles ces photographies ont été prises en temps de guerre, ainsi que les différentes stratégies employées par chaque camp pour dissimuler des informations importantes. Vous pouvez vous appuyer sur les suggestions de lectures complémentaires proposées ci-dessous.
 
 <!-- section -->
 
-### 3.b Reporting war: 1914 and 2024 | 40 mins
+### 3.b Rendre compte de la guerre : 1914 et 2024 | 40 mins
 <!-- section-contents -->
 
-*By Christian Lotz*
+*Par Christian Lotz*
 
-Huge numbers of maps are produced in times of war. While military maps are kept secret because they depict points of strategic interest, many maps are also produced for public use to inform about the war (advancement of troops, loss of territory, etc.) or as means of propaganda to promote one particular view of the war over another. Public maps about warfare are a highly sensitive source for historiography, since wars are fought not only with weapons but also with images. So we should pay particular attention to questions like who provided information and data to be shown on the maps, and what was the particular purpose in producing such maps for the public.
+En temps de guerre, un très grand nombre de cartes sont produites. Les cartes militaires restent secrètes parce qu’elles représentent des points présentant un intérêt stratégique. Cependant, de nombreuses cartes sont également destinées au grand public, afin de l’informer sur la guerre (progression des troupes, pertes territoriales, etc.) ou servent d’outils de propagande pour promouvoir une interprétation de la guerre plutôt qu’une autre. Les cartes de guerre destinées au grand public constituent des sources particulièrement sensibles pour l’historiographie, car les guerres se mènent non seulement avec des armes, mais aussi avec des images. Il convient donc d’accorder une attention particulière à des questions telles que l’identité des personnes qui ont fourni les informations et les données représentées sur les cartes, ainsi que l’objectif précis poursuivi lors de la production de ces cartes destinées au public.
 
-In this part of the lesson, we compare maps from World War One and maps of the Russia-Ukraine war since 2022. During World War One, public maps about the war were mainly published in newspapers and periodicals. Most of these maps had a relatively small scale, often showing a rough sketch of the front line between two countries at a scale between 1:1 million and 1:5 million. If a part of the front line was of particular interest, some publishers added medium-scale maps, for example showing Verdun and its surroundings on the French-German front.
+Dans cette partie de la leçon, nous comparerons des cartes de la Première Guerre mondiale à des cartes de la guerre entre la Russie et l’Ukraine, qui dure depuis 2022. Pendant la Première Guerre mondiale, les cartes de guerre destinées au grand public étaient principalement publiées dans les journaux et les périodiques. La plupart étaient à petite échelle et représentaient souvent de manière schématique la ligne de front entre deux pays, à une échelle comprise entre le 1:1&#x202F;000&#x202F;000 et le 1:5&#x202F;000&#x202F;000. Lorsqu’un secteur du front présentait un intérêt particulier, certains éditeurs ajoutaient des cartes à moyenne échelle, représentant par exemple Verdun et ses environs sur le front franco-allemand.
 
-[[iiif reporting-war-1915-kriegshilfe-muenchen-voelkerkrieg-01 "Die militärischen Ereignisse im Völkerkrieg 1914-15. Ed. by Verein für Kriegshilfe. Östlicher Kriegsschauplatz (The Eastern Theater of War). 30 August to 6 September 1915"]]
+[[iiif reporting-war-1915-kriegshilfe-muenchen-voelkerkrieg-01 "Die militärischen Ereignisse im Völkerkrieg 1914-15. Publiée par Verein für Kriegshilfe. Östlicher Kriegsschauplatz (Théâtre d’opérations oriental). 30 août au 6 septembre 1915. Domaine public"]]
 
-Figure 15. “Östlicher Kriegsschauplatz” - The Eastern Theater of War, from 30 August to 6 September 1915. In *Die militärischen Ereignisse im Völkerkrieg 1914-15*. Vereinigung für Private Kriegshilfe, Munich, 1914-15. Public Domain  
+Figure 15. « Östlicher Kriegsschauplatz » — Théâtre d’opérations oriental, du 30 août au 6 septembre 1915. Extrait de *Die militärischen Ereignisse im Völkerkrieg 1914-15*. Vereinigung für Private Kriegshilfe, Munich, 1914-15. Domaine public
 
-These kinds of small-scale public maps were issued weekly. The regular frequency of publication made them an important medium of information and propaganda: they showed the progress or lack of progress of front lines, informed readers at least roughly about areas at risk of being directly affected by the war, and demonstrated territorial gains and losses. However, the small-scale maps did not give readers a real idea of the situation along the front line. The armies kept large-scale maps showing trenches and fortified places secret, because publicly known details would allow the enemy to direct its attacks with greater precision.
+Ces cartes à petite échelle destinées au grand public étaient publiées chaque semaine. Cette périodicité régulière en faisait un important vecteur d’information et de propagande : elles montraient les avancées ou l’absence d’avancées du front, renseignaient les lecteurs, au moins de manière approximative, sur les zones susceptibles d’être directement touchées par la guerre et illustraient les gains et les pertes territoriales. Toutefois, ces cartes à petite échelle ne permettaient pas aux lecteurs de se faire une idée précise de la situation le long de la ligne de front. Les armées gardaient secrètes les cartes à grande échelle représentant les tranchées et les positions fortifiées, car la divulgation de ces détails aurait permis à l’ennemi de diriger ses attaques avec davantage de précision.
 
-[[iiif reporting-war-1915-kriegshilfe-western-front-01 "Map no. 21: Die militärischen Ereignisse vom 9. bis 16. Februar 1915, Westlicher Kriegsschauplatz. In *Die militärischen Ereignisse im Völkerkrieg 1914-15*. Published by Vereinigung für Private Kriegshilfe, Munich, 1914-15. Public Domain"]]
+[[iiif reporting-war-1915-kriegshilfe-western-front-01 "Carte n° 21 : Die militärischen Ereignisse vom 9. bis 16. Februar 1915, Westlicher Kriegsschauplatz. In *Die militärischen Ereignisse im Völkerkrieg 1914-15*. Publiée par Vereinigung für Private Kriegshilfe, Munich, 1914-15. Domaine public"]]
 
-Figure 16. “Westlicher Kriegsschauplatz” - The Western Theater of War, from 9 to 16 February 1915. In *Die militärischen Ereignisse im Völkerkrieg 1914-15*. Vereinigung für Private Kriegshilfe, Munich, 1914-15. Public Domain 
+Figure 16. « Westlicher Kriegsschauplatz » — Théâtre d’opérations occidental, du 9 au 16 février 1915. Extrait de *Die militärischen Ereignisse im Völkerkrieg 1914-15*. Vereinigung für Private Kriegshilfe, Munich, 1914-15. Domaine public
 
-[[iiif reporting-war-1915-kriegshilfe-western-front-02 "Large scale map, Franco-German front, February 1915. Herder Institute. Public Domain"]]
-Figure 16bis. Detail of the previous map
+[[iiif reporting-war-1915-kriegshilfe-western-front-02 "Carte à grande échelle, front franco-allemand, février 1915. Institut Herder. Domaine public"]]
+
+Figure 16 *bis*. Détail de la carte précédente.
 
  
-A couple of decades after a war is over, archives in many countries open these kinds of large-scale maps to public access. Such maps were usually printed by army map services. Surveying officers at the front line would observe the situation and draw and annotate maps by hand to provide a reliable image of the situation. The question “What does the map show us?” may lead us to a variety of answers: of course, the topography of the hills and valleys south of Verdun as well as the dense network of trenches are visible on the map. In addition, it served as a representation of static warfare (armies on both sides fighting over just a few hundred metres to capture the opposite trench) and also as a representation of a huge graveyard for the thousands of soldiers who died in these fields.
+Quelques décennies après la fin d’une guerre, les archives de nombreux pays ouvrent au public l’accès à ce type de cartes à grande échelle. Ces cartes étaient généralement imprimées par les services cartographiques des armées. Sur la ligne de front, les officiers chargés des relevés observaient la situation, puis dessinaient et annotaient les cartes à la main afin de fournir une représentation fiable de celle-ci. À la question « Que nous montre cette carte ? », plusieurs réponses sont possibles : bien sûr, la topographie des collines et des vallées au sud de Verdun, ainsi que le réseau dense de tranchées, sont visibles sur la carte. Mais celle-ci représente également la guerre de position (les armées des deux camps se battant pour conquérir la tranchée adverse, parfois au prix de combats pour quelques centaines de mètres seulement) et peut aussi être considérée comme l’image d’un immense cimetière où reposent les milliers de soldats morts dans ces champs.
 
-Today, several small-scale maps about ongoing wars in the world, for example the war between Russia and Ukraine that began in 2022, continue to be printed in newspapers and periodicals, and there are also many more maps online at both small and large scales. These digital maps are either static images or dynamic web map services that provide specific data and illustrate changes over time (the latter are based on the use of geographic information systems, which we will see in more detail in assignment 4). Prominent examples of web map services documenting the Russia-Ukraine war are the [LiveUAmap](https://liveuamap.com/en/), the [ACLEDdata](https://acleddata.com/monitor/ukraine-conflict-monitor) map or the web map of the [Neue Zürcher Zeitung](https://www.nzz.ch/english/ukraine-war-interactive-map-of-the-current-front-line-ld.1688087).
+Aujourd’hui, plusieurs cartes à petite échelle consacrées aux guerres en cours dans le monde, notamment à la guerre entre la Russie et l’Ukraine commencée en 2022, continuent d’être publiées dans les journaux et les périodiques. De nombreuses autres cartes sont également disponibles en ligne, à petite comme à grande échelle. Ces cartes numériques prennent soit la forme d’images statiques, soit celle de services cartographiques en ligne dynamiques, qui fournissent des données spécifiques et illustrent les évolutions dans le temps. Ces derniers reposent sur l’utilisation de systèmes d’information géographique (SIG), que nous étudierons plus en détail dans l’exercice 4. Parmi les exemples les plus connus de services cartographiques en ligne consacrés à la guerre entre la Russie et l’Ukraine figurent [LiveUAmap](https://liveuamap.com/fr/){:target="_blank"}, la carte d’[ACLEDdata](https://acleddata.com/monitor/ukraine-conflict-monitor){:target="_blank"} et la carte interactive du [Neue Zürcher Zeitung](https://www.nzz.ch/english/ukraine-war-interactive-map-of-the-current-front-line-ld.1688087){:target="_blank"}.
 
 
-[[iiif reporting-war-2023_live-ukraine-map-01 "Screenshot of Ukraine on the service Live Universal Awareness Map"]]
+[[iiif reporting-war-2023_live-ukraine-map-01 "Capture d’écran de l’Ukraine sur le service Live Universal Awareness Map"]]
 
-Figure 17. Screenshot of Ukraine on LiveUAmap on 7 June 2023. [URL](https://liveuamap.com/en/time/07.06.2023). Image reproduced for the purpose of this lesson in accordance with [terms of use](https://liveuamap.com/about#terms). 
+Figure 17. Capture d’écran de l’Ukraine sur LiveUAmap, le 7 juin 2023. [URL](https://liveuamap.com/fr/time/07.06.2023){:target="_blank"} Image reproduite aux fins de cette leçon, conformément aux [conditions d’utilisation](https://liveuamap.com/about#terms){:target="_blank"}.
 
-These web map services illustrating the Russia-Ukraine war offer multi-scale maps. At small scales they provide an overview, while at larger scales users can zoom in to the front line in a particular region. The content of the maps is derived from various sources, such as messenger services, military press briefings, etc. Although we can zoom in to a large-scale map, and although we can find detailed information about the front line, most maps do not provide data about the positions of fortified places or military installations on the Ukrainian side.
+Ces services cartographiques en ligne consacrés à la guerre entre la Russie et l’Ukraine proposent des cartes à différentes échelles. À petite échelle, ils offrent une vue d’ensemble, tandis qu’à plus grande échelle, les utilisateurs peuvent zoomer sur la ligne de front dans une région donnée. Le contenu des cartes provient de diverses sources, telles que des services de messagerie, des points de presse militaires, etc. Même s’il est possible de zoomer sur une carte à grande échelle et de trouver des informations détaillées sur la ligne de front, la plupart des cartes ne fournissent pas de données sur les positions des sites fortifiés ou des installations militaires du côté ukrainien.
 
-Now it’s over to you: apply the basic principles of source criticism in all three cases below (refer to the Methodology section).
+À vous maintenant : appliquez les principes fondamentaux de la critique des sources dans les trois cas présentés ci-dessous (reportez-vous à la section « Méthodologie »).
 
-First, compare maps from World War One and the Russia-Ukraine war. Are you able to identify the context of creation, the intention of the maps and the sources of information? What do you notice about the creators? Are there any significant differences, and if so, why?
+Tout d’abord, comparez des cartes de la Première Guerre mondiale et de la guerre entre la Russie et l’Ukraine. Êtes-vous en mesure de déterminer le contexte de création des cartes, leur objectif et les sources d’information utilisées ? Que remarquez-vous au sujet de leurs créateurs ? Existe-t-il des différences significatives ? Si oui, comment les expliquer ?
 
-Second, focus on the online maps about the Russia-Ukraine war. Explore and compare maps provided by LiveUAmap and the [Institute for the Study of War](https://understandingwar.org/analysis/map-room/?_map_type=interactive-map).
-* Apply source criticism (use the questions provided in the Methodology section)
-* Analyse any differences you identify between them.   
+Ensuite, concentrez-vous sur les cartes en ligne consacrées à la guerre entre la Russie et l’Ukraine. Examinez et comparez les cartes proposées par LiveUAmap et l’[Institute for the Study of War](https://understandingwar.org/analysis/map-room/?_map_type=interactive-map){:target="_blank"}.
+* Appliquez la critique des sources (en vous appuyant sur les questions proposées dans la section « Méthodologie »)
+* Analysez les différences que vous relevez
 
-Finally, choose at least two web map services documenting conflicts and wars in the world. You may use some of those mentioned above or do some research on the web to find services you are particularly interested in. If you are short of ideas, we provide some references in the reading suggestions below. Once your choice is made:
-* Apply source criticism as previously
-* Explore additional sources of information that can be combined with the maps: instant messaging services, (social) media, etc. 
-* Can you identify government and non-government institutions that provide details about events of war shown on the map? 
-* Is there more information about one side of the front than the other? If so, why? 
+Enfin, choisissez au moins deux services cartographiques en ligne qui documentent des conflits et des guerres dans le monde. Vous pouvez choisir parmi ceux mentionnés ci-dessus ou effectuer des recherches sur le Web afin de trouver des services qui vous intéressent particulièrement. Si vous manquez d’idées, vous trouverez quelques références dans les suggestions de lectures ci-dessous. Une fois votre choix effectué :
+* Appliquez la critique des sources comme précédemment.
+* Examinez d’autres sources d’information pouvant être croisées avec les cartes : services de messagerie instantanée, médias et réseaux (sociaux), etc.
+* Pouvez-vous identifier des institutions gouvernementales et non gouvernementales qui fournissent des précisions sur les événements de guerre représentés sur les cartes ?
+* Les informations disponibles sont-elles plus abondantes pour un côté du front que pour l’autre ? Si oui, pourquoi ?
 
 <!-- section -->
 
 
-### Reading/viewing suggestions
+### Suggestions de lecture et de consultation
 <!-- section-contents --> 
 
-*Aerial photography*
+*Photographie aérienne*
 
-A prisoner-focused article highlighting the importance of aerial photography for reconstructing memory:
+Un article consacré aux prisonniers, qui souligne l’importance de la photographie aérienne pour reconstituer la mémoire :
 
-“Fünfteichen camp – Overview”. *Holocaust Matters*. Resource for Holocaust Education. 18 May 2017. Overview courtesy of The United States Holocaust Memorial Museum ENCYCLOPEDIA OF CAMPS AND GHETTOS, 1933–1945. [https://www.holocaustmatters.org/fnfteichen-camp-overview/](https://www.holocaustmatters.org/fnfteichen-camp-overview/)
+« Fünfteichen camp – Overview ». *Holocaust Matters*. Ressource pédagogique sur l’histoire de la Shoah. 18 mai 2017. Présentation reproduite avec l’aimable autorisation de l’Encyclopedia of Camps and Ghettos, 1933–1945 du United States Holocaust Memorial Museum. <https://www.holocaustmatters.org/fnfteichen-camp-overview/>{:target="_blank"}
 
-*Conflict related web map services* 
+*Services cartographiques en ligne consacrés aux conflit* 
 
-[War Watch](https://warwatch.ch/)
+[War Watch](https://warwatch.ch/){:target="_blank"}
 
-[War Mapper](https://www.warmapper.org/)
+[War Mapper](https://www.warmapper.org/){:target="_blank"}
 
 <!-- briefing-teacher -->
