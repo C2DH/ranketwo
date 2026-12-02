@@ -2,174 +2,171 @@
 layout: assignment
 unit: digital-maps 
 lang: fr
-title: "Datasets as maps: exploring historical geographic information systems (GIS)"
+title: "Les jeux de données comme cartes : explorer les systèmes d’information géographique (SIG) historiques"
 cover:
 documents:
   - 
 tags:
 outcomes: 
-  - Understand GIS as layered spatial information and explore the nature of its datasets
-  - Critically engage with local history using geospatial data, applying historical data criticism 
+  - Comprendre les SIG comme des systèmes d’information spatiale organisés en couches et explorer la nature des jeux de données qu’ils utilisent.
+  - Étudier de manière critique l’histoire locale à l’aide de données géospatiales, en appliquant les principes de la critique historique des données.
 order: 4
 ---
-Geographic information systems, hereafter GIS, are not exactly maps. A [GIS](https://en.wikipedia.org/wiki/Geographic_information_system) is a computer system that allows us to display data on a [georeferenced](https://en.wikipedia.org/wiki/Georeferencing) area, providing us with a digital map encoded with [geographic coordinates](https://en.wikipedia.org/wiki/Geographic_coordinate_system). In other words, a GIS provides us with a map, created digitally, representing an area that is attached to geographic coordinates, i.e. its exact geographic positions on Earth represented mathematically, for analytical purposes. By also displaying data (for example the number of inhabitants per neighbourhood in a city), we can determine any spatial patterns that may exist, or present results of previous analytical research.
+Les systèmes d’information géographique, ci-après dénommés « SIG », ne sont pas à proprement parler des cartes. Un [SIG](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27information_g%C3%A9ographique){:target="_blank"} est un système informatique qui permet d’afficher des données sur une zone [géoréférencée](https://fr.wikipedia.org/wiki/G%C3%A9or%C3%A9f%C3%A9rencement){:target="_blank"} et de produire ainsi une carte numérique associée à des [coordonnées géographiques](https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_g%C3%A9ographiques){:target="_blank"}. Autrement dit, un SIG permet de créer numériquement une carte représentant une zone dont les coordonnées géographiques indiquent les positions exactes sur la Terre, exprimées mathématiquement à des fins d’analyse. En affichant également des données (par exemple, le nombre d’habitants par quartier dans une ville), il est possible de déterminer les éventuelles configurations spatiales ou de présenter les résultats de recherches analytiques antérieures.
 
-A GIS allows the layering of information. Imagine transparent sheets laid on top of each other: the first layer shows a base map, the next may depict roads, another rivers, and yet another indicates locations of specific historical events. Each layer contains different types of data that you can turn on and off to see patterns and connections. As historians, we can layer different historical sources, e.g. census data, trade routes or national borders, and analyse spatial change over time or discover connections that are not obvious when looking at other types of sources.
+Un SIG permet de superposer des couches d’information. Imaginez des feuilles transparentes superposées : la première couche présente un fond de carte, la suivante peut représenter les routes, une autre les cours d’eau et une autre encore indiquer les lieux où se sont produits certains événements historiques. Chaque couche contient différents types de données que vous pouvez afficher ou masquer afin de faire apparaître des configurations et des liens. En tant qu’historiens, nous pouvons superposer différentes sources historiques, par exemple des données de recensement, des routes commerciales ou des frontières nationales, et analyser les évolutions spatiales au fil du temps ou découvrir des liens qui ne sont pas évidents à la lecture d’autres types de sources.
 
 <!-- more -->
 
 <!-- briefing-student -->
 
-### 4.a Understanding the concept of layered information | 15 mins
+### 4.a Comprendre le principe des couches d’information | 15 mins
 <!-- section-contents -->
 
-*By Eliane Schmid* 
+*Par Eliane Schmid* 
 
-To understand what layered geographic information can look like, access the [spatio-temporal map](https://ww2.lu/spatiotemporal-map) created for the online exhibition “World War II Luxembourg”.
-* First, explore the maps. There are four different maps that you can choose from.
-* Click on them one by one and notice how the same space is represented differently each time.
-* Describe briefly what each layer represents.
-* Zoom in and out to see which layers have limits and which ones extend far beyond the borders of Luxembourg, or even Europe. Why is that?
-* Study the most colourful map carefully:
-  * What does it depict?
-  * How does its appearance change when you change the map layer lying underneath it?
-  * Why is it projected at an angle?
+Pour comprendre à quoi peut ressembler une représentation géographique en couches, consultez la [carte spatio-temporelle](https://ww2.lu/spatiotemporal-map){:target="_blank"} créée pour l’exposition en ligne « World War II Luxembourg ».
+* Commencez par étudier les cartes. Vous avez le choix entre quatre cartes différentes.
+* Cliquez successivement sur chacune d’elles et observez comment un même espace est représenté différemment à chaque fois.
+* Décrivez brièvement ce que représente chaque couche.
+* Zoomez et dézoomez pour déterminer quelles couches sont limitées à une zone donnée et lesquelles s’étendent bien au-delà des frontières du Luxembourg, voire de l’Europe. Pourquoi ?
+* Examinez attentivement la carte la plus colorée :
+  * Que représente-t-elle ?
+  * Comment son apparence change-t-elle lorsque vous modifiez la couche cartographique située en dessous ?
+  * Pourquoi est-elle représentée selon un angle oblique ?
 
-Turning these layers on and off is a simple yet pertinent example of GIS. These four different maps are four different layers of information that we can call upon and rearrange. They are four different ways of visualising spatial data.
+L’activation et la désactivation de ces couches constituent un exemple simple, mais pertinent, d’utilisation d’un SIG. Ces quatre cartes correspondent à quatre couches d’information différentes que nous pouvons afficher et réorganiser. Elles offrent quatre manières différentes de visualiser des données spatiales.
 
-Now compare this to your everyday use of Google Maps and the different functions it offers. Had you ever thought about these functions as an act of activating and deactivating layers of information? Play around with Google Maps, or any map provider of your choice, on your browser or smartphone and think about the information that can be revealed or hidden. Type different keyword searches, such as “pharmacy” or “railway station”, and think of these in terms of information layers that are being turned on and off. You can also build your own layer of data to add to the map, guided by the exercise that follows.
+Comparez maintenant cette expérience à votre utilisation quotidienne de Google Maps et aux différentes fonctionnalités de cet outil. Aviez-vous déjà envisagé ces fonctionnalités comme une opération consistant à activer et à désactiver des couches d’information ? Explorez Google Maps, ou tout autre service cartographique de votre choix, sur votre navigateur ou votre smartphone, et réfléchissez aux informations qu’il est possible de faire apparaître ou de masquer. Effectuez différentes recherches par mots-clés, par exemple « pharmacie » ou « gare », et considérez ces recherches comme l’activation ou la désactivation de couches d’information. Vous pouvez également créer votre propre couche de données et l’ajouter à la carte, en suivant les indications de l’exercice ci-dessous.
 
 
 <!-- section -->
 
-### 4.b What’s in a name? Street names as a reflection of local histories | 60 mins
+### 4.b Qu’y a-t-il dans un nom ? Les noms de rues, reflets de l’histoire locale | 60 mins
 <!-- section-contents -->
 
-*By Werner Tschacher, Stefan Krebs*
+*Par Werner Tschacher et Stefan Krebs*
 
 
-*This assignment is based on a [teaching dossier](https://minett-stories.lu/media/pdf/education/street-names-dossier-en.pdf) that was produced for the online exhibition [“Minett Stories”](https://minett-stories.lu/), in connection with the research project “Remixing Industrial Pasts in the Digital Ages”, carried out with the support of Esch2022 asbl between 2019 and 2023 at the University of Luxembourg’s Centre for Contemporary and Digital History (C2DH). The assignment can be adapted to other national/local contexts for which geospatial data are available.*
+*Cet exercice s’appuie sur un [dossier pédagogique](https://minett-stories.lu/media/pdf/education/street-names-dossier-en.pdf){:target="_blank"} élaboré pour l’exposition en ligne [« Minett Stories »](https://minett-stories.lu/fr/){:target="_blank"}, dans le cadre du projet de recherche « Remixing Industrial Pasts in the Digital Ages » (Réinterpréter les passés industriels à l’ère numérique), mené avec le soutien d’Esch2022 asbl entre 2019 et 2023 au Centre d'histoire contemporaine et numérique (C2DH) de l’université du Luxembourg. Cet exercice peut être adapté à d’autres contextes nationaux ou locaux pour lesquels des données géospatiales sont disponibles.*
 
-#### Historical context: exploring place names in Southern Luxembourg 
+#### Contexte historique : examiner les noms de lieux dans le sud du Luxembourg 
 
-Landscape and place names play an important role as reference points for regional identity. The place names in the south of Luxembourg have changed several times in connection with the industrial transformation of the landscape. Before industrialisation, the entire southern region in Luxembourg was part of a larger region known traditionally as “Gutland” because of its fertile soil. When the southern region entered the industrial age in 1850, the landscape changed first, and then the names. As iron ore mining intensified, industrial open-cast mining and quarrying underground brought the colour of the red-brown minette ore to the surface at more and more points in the green landscape.
+Le paysage et les noms de lieux jouent un rôle important en tant que repères de l’identité régionale. Dans le sud du Luxembourg, les noms de lieux ont changé à plusieurs reprises au gré de la transformation industrielle du paysage. Avant l’industrialisation, toute la région méridionale du Luxembourg faisait partie d’un territoire plus vaste traditionnellement appelé « Gutland », en raison de la fertilité de ses sols. Lorsque cette région est entrée dans l’ère industrielle, vers 1850, le paysage a d’abord changé, puis les noms de lieux ont évolué à leur tour. À mesure que l’extraction du minerai de fer s’intensifiait, l’exploitation minière à ciel ouvert et les travaux souterrains dans les carrières faisaient apparaître, en de plus en plus d’endroits du paysage verdoyant, la couleur rouge-brun du minerai de fer appelé « minette ».
 
-Industrialisation tore the land up, deforesting areas so that production sites could be built on them. Contemporary sources testify that new regional names – “Minett” and “Rote Erde” (Red Earth) – were created after the mid-19th century to reflect the mining activities of extracting the minette ore. The French word “minette” literally means small mine or small vein, given the low iron content of the ore. Thus, [the naming (and renaming) of the area currently known as the Minett reflected the industrial development of the region(https://minett-stories.lu/en/story/naming-and-renaming-of-the-luxembourg-southern-region). 
+L’industrialisation a profondément bouleversé le territoire, entraînant le déboisement de certaines zones pour y aménager des sites de production. Des sources contemporaines attestent que de nouveaux noms régionaux — « Minett » et « Rote Erde » (terre rouge) — sont apparus après le milieu du XIXe siècle pour évoquer les activités d’extraction du minerai de minette. Le mot français « minette » désigne littéralement une petite mine ou un petit filon, en référence à la faible teneur en fer du minerai. Ainsi, les changements successifs de nom de la région aujourd’hui appelée « Minett » reflètent le développement industriel de ce territoire (<https://minett-stories.lu/fr/story/naming-and-renaming-of-the-luxembourg-southern-region>{:target="_blank"})
 
-Let us examine the traces of this historical heritage in Luxembourg’s second largest urban area, [Esch-sur-Alzette](https://en.wikipedia.org/wiki/Esch-sur-Alzette). This was the traditional centre of the Minett region, often referred to as the “Métropole du fer” (iron metropolis) or “rote Stadt” (red town) in the 20th century.
+Examinons les traces de cet héritage historique dans la deuxième agglomération urbaine du Luxembourg, [Esch-sur-Alzette](https://fr.wikipedia.org/wiki/Esch-sur-Alzette){:target="_blank"}. Cette ville était le centre traditionnel de la région de Minett. Au XXe siècle, elle était souvent surnommée la « Métropole du fer » ou la « rote Stadt » (ville rouge).
 
-#### Instructions
+#### Consignes
 
-For this exercise, you will use [Luxembourg’s national official geoportal](https://www.geoportail.lu/en/), a government-developed [web portal aimed at collecting, describing and presenting geospatial data](https://en.wikipedia.org/wiki/Geoportal). Geoportals are essential resources for finding good quality geospatial data – imagine them as libraries that enable you to work with this kind of data.
+Pour cet exercice, vous utiliserez le [géoportail national officiel du Luxembourg](https://www.geoportail.lu/fr/){:target="_blank"}, un [portail web conçu par les pouvoirs publics pour collecter, décrire et présenter des données géospatiales](https://en.wikipedia.org/wiki/Geoportal){:target="_blank"}. Les géoportails sont des ressources essentielles pour trouver des données géospatiales de qualité : imaginez-les comme des bibliothèques qui vous permettent de travailler avec ce type de données.
 
-Go to the [street name directory for Esch-sur-Alzette](https://map.geoportail.lu/addresses/Esch-sur-Alzette/?lang=en) to access a comprehensive list of all of the town’s street names. Then look for those that are associated with industry – there are several such names, some adopting general terms (e.g. Rue de l’Acier, Rue de l’Industrie, Rue de l’Usine) and some referencing former steelworks and mines (e.g. An der Schmelz, Avenue des Hauts-Fourneaux, Ennert den Héichiewen, Rue des Mines), industrial professions (e.g. Avenue des Sidérurgistes, Rue des Fondeurs, Rue des Mineurs) and the names of inventors and industrialists (e.g. Rue Henry Bessemer, Place Norbert Metz, Rue Émile Mayrisch, Rue Léon Metz, Rue Sidney Thomas). All these names refer to the multiple facets of the industrial history of the Minett region and its centre, Esch-sur-Alzette. The same applies to other towns and locations in the southern region such as Pétange, Differdange, Dudelange, Bettembourg and Rumelange.
+Consultez la [liste des rues d’Esch-sur-Alzette](https://map.geoportail.lu/addresses/Esch-sur-Alzette/?lang=fr){:target="_blank"} pour obtenir une liste exhaustive de tous les noms de rues de la ville. Recherchez ensuite ceux qui sont liés à l’industrie. Il en existe plusieurs, certains faisant référence à des notions générales (par exemple, rue de l’Acier, rue de l’Industrie, rue de l’Usine), d’autres à d’anciennes usines sidérurgiques et mines (par exemple, An der Schmelz, avenue des Hauts-Fourneaux, Ennert den Héichiewen, rue des Mines), aux professions industrielles (par exemple, avenue des Sidérurgistes, rue des Fondeurs, rue des Mineurs) ou encore aux noms d’inventeurs et d’industriels (par exemple, rue Henry Bessemer, place Norbert Metz, rue Émile Mayrisch, rue Léon Metz, rue Sidney Thomas). Tous ces noms renvoient aux multiples facettes de l’histoire industrielle de la région du Minett et de son centre, Esch-sur-Alzette. Il en va de même pour d’autres villes et localités du sud du Luxembourg, telles que Pétange, Differdange, Dudelange, Bettembourg et Rumelange.
 
-Make a list of the street names you found and reflect on them (or discuss the names if you are working in groups). Try to establish a typology that groups these names into categories (names of places, people, professions, etc.).
+Dressez la liste des noms de rues que vous avez relevés et réfléchissez à leur signification (ou discutez-en si vous travaillez en groupe). Essayez d’établir une typologie en regroupant ces noms par catégories (lieux, personnes, professions, etc.).
 
-> Tip: you can compare the list you established with our non-exhaustive [list](/assets/doc/industrial-streetnames-esch.txt)
+> Conseil : vous pouvez comparer la liste que vous avez établie avec notre [liste](/assets/doc/industrial-streetnames-esch.txt){:target="_blank"} non exhaustive :
 
-Do some research online to collect information and photos about the different street names. Prepare short information files about each street name. For example, for a person you can note their dates of birth and death, their profession, their link to the town’s industrial past and any other information you find relevant. For a place named after a profession, you might like to look for the origins of the name, how the professional activity changed over time, and any traces of the activity in the street. If you wish to dig deeper, you may conduct research in the town archives or interview people.
+Effectuez des recherches en ligne afin de recueillir des informations et des photographies sur les différentes rues. Préparez de courtes fiches documentaires pour chaque nom de rue. Pour une personne, par exemple, vous pouvez indiquer ses dates de naissance et de décès, sa profession, ses liens avec le passé industriel de la ville et toute autre information que vous jugez pertinente. Pour une rue dont le nom fait référence à une profession, vous pouvez rechercher l’origine de ce nom, l’évolution de l’activité professionnelle au fil du temps et les traces éventuelles de cette activité dans la rue. Si vous souhaitez approfondir vos recherches, vous pouvez consulter les archives municipales ou interroger des habitants.
 
-Finally, you can do some field work: visit the streets you found and familiarise yourself with the location and surroundings. You can check if there are any visible traces associating the streets with the historical past after which they were named: architecture, monuments, relics of past activities, etc. If you find any, take photos on your phone, or if not take photos of the street signs.
+Enfin, vous pouvez effectuer un travail de terrain : rendez-vous dans les rues que vous avez relevées afin de vous familiariser avec les lieux et leurs environs. Vérifiez s’il subsiste des traces visibles du passé historique auquel ces rues doivent leur nom : architecture, monuments, vestiges d’activités anciennes, etc. Si vous en trouvez, prenez-les en photo avec votre téléphone ; sinon, photographiez les plaques de rue.
 
-Now you have enough information to link to geospatial data and create your own map! You could simply create a map by tagging the names of the streets related to the industrial past of Esch-sur-Alzette. Or you could go a step further and integrate the photos you took during your field work. If you do this, you will have created a new layer that you can integrate into a user-friendly service like [Google Maps](https://www.google.com/maps/d/) or an open source service like [uMap](https://umap.openstreetmap.fr/en/).
+Vous disposez maintenant de suffisamment d’informations pour les relier à des données géospatiales et créer votre propre carte ! Vous pouvez simplement créer une carte en ajoutant des repères correspondant aux noms des rues liées au passé industriel d’Esch-sur-Alzette. Vous pouvez également aller plus loin en intégrant les photos prises lors de votre travail de terrain. Vous aurez ainsi créé une nouvelle couche d’information que vous pourrez intégrer à un service facile à utiliser, comme [Google Maps](https://www.google.fr/maps/d/){:target="_blank"}, ou à un service libre comme [uMap](https://umap.openstreetmap.fr/){:target="_blank"}.
 
-To use Google Maps, please read the instructions available in: Clifford, Jim, Josh MacFadyen, and Daniel Macfarlane. “Intro to Google Maps and Google Earth”. _Programming Historian 2_ (2013), [https://doi.org/10.46430/phen0028](https://doi.org/10.46430/phen0028)
+Pour utiliser Google Maps, veuillez consulter les instructions disponibles dans l’ouvrage de Clifford, Jim, Josh MacFadyen, et Daniel Macfarlane. « Intro to Google Maps and Google Earth ». *Programming Historian 2* (2013), <https://doi.org/10.46430/phen0028>{:target="_blank"}
 
-To use uMap, please follow the instructions available in [this tutorial](https://youtu.be/sfyw8fJOIJY).
+Pour utiliser uMap, veuillez suivre les instructions proposées dans [ce tutoriel](https://youtu.be/sfyw8fJOIJY){:target="_blank"}.
 
-<!--
-If you wish to use an interface exclusively in French, instructions on how to use [GoGoCarto](https://gogocarto.fr/) are provided in the French version of this lesson.
--->
-If you publish your map, please [contact us](mailto:ranke2@uni.lu) so that we can include the link in this lesson!
+Si vous publiez votre carte, veuillez [nous contacter](mailto:ranke2@uni.lu) afin que nous puissions ajouter un lien vers celle-ci dans cette leçon !
 
 <!-- section -->
 
-### 4.c Evaluating GIS datasets about historical phenomena | 30 mins
+### 4.c Évaluer des jeux de données SIG portant sur des phénomènes historiques | 30 mins
 <!-- section-contents -->
 
-*By Christian Lotz*
+*Par Christian Lotz*
 
-This assignment does not provide an introduction to GIS and mapping software, as such resources are already available online (see reading suggestions below). Instead, it focuses on how historians can critically evaluate available GIS datasets and the maps created based on such data.
+Cet exercice ne vise pas à présenter les SIG et les logiciels de cartographie, car de telles ressources sont déjà disponibles en ligne (voir les suggestions de lecture ci-dessous). Il porte plutôt sur la manière dont les historiens peuvent évaluer de façon critique les jeux de données SIG disponibles et les cartes réalisées à partir de ces données.
 
-Simply put, GIS data, known as [geopackages](https://en.wikipedia.org/wiki/GeoPackage), are a combination of folders containing spatial data, attribute data and metadata<!--Integrate here the links to the lessons of Moritz Feichtinger on data and Sofia Papastamkou on metadata once they are published - to explain further attribute data and metadata-->. Spatial data are necessary to create the representation of the space the map focuses on, whereas attribute data serve to describe the space with a variety of features, depending the point of view/intention of the map. These data create the layers of the map. Finally, the metadata provide descriptive and technical information about the two other types of data. Once imported into a GIS application, these data serve to create the layers of the map that we previously imagined as sheets of different information attached to a map.
+En termes simples, les données SIG, regroupées dans des fichiers appelés [geopackages](https://fr.wikipedia.org/wiki/Geopackage){:target="_blank"}, comprennent des données spatiales, des données attributaires et des métadonnées. Les données spatiales sont nécessaires pour représenter l’espace auquel la carte est consacrée, tandis que les données attributaires servent à décrire cet espace au moyen de diverses caractéristiques, en fonction du point de vue adopté ou de l’objectif poursuivi par la carte. Ces données constituent les différentes couches de la carte. Enfin, les métadonnées fournissent des informations descriptives et techniques sur les deux autres types de données. Une fois importées dans une application SIG, ces données permettent de créer les couches de la carte, que nous avons précédemment imaginées comme des feuilles contenant différentes informations et superposées à une carte.
 
-GIS data are available in various repositories, such as [Harvard-GIS](https://library.harvard.edu/services-tools/harvard-geospatial-library){:target="_blank"}, which specialises in geospatial data. They can also be available in scientific repositories not necessarily specialising in geospatial data, or centralised repositories where governments enable open datasets to be published. Historians and other users can download geopackages from these repositories to use with the software of their choice, or they can create and contribute their own datasets.
+Les données SIG sont disponibles dans différents dépôts, tels que la bibliothèque de données géospatiales de Harvard ([Harvard-GIS](https://library.harvard.edu/services-tools/harvard-geospatial-library){:target="_blank"}), spécialisée dans les données géospatiales. Elles peuvent également être consultées dans des dépôts scientifiques qui ne sont pas nécessairement spécialisés dans les données géospatiales, ou dans des répertoires centralisés où les pouvoirs publics permettent la publication de jeux de données ouverts. Les historiens et les autres utilisateurs peuvent télécharger des geopackages depuis ces répertoires pour les exploiter avec le logiciel de leur choix, ou créer leurs propres jeux de données et contribuer à ces ressources.
 
-Regarding digital source criticism, we should focus on the following questions:
+Pour procéder à une critique des sources numériques, nous devons nous poser les questions suivantes :
 
-* What is the origin of the data used to create the dataset?
-* How did the creators of the dataset transform the original information into data? Which categories did the creators of the dataset prioritise when transforming the information into data?
-* What are the technical components and environment that may have had an impact on the creation of the dataset?
+* Quelle est l’origine des données utilisées pour créer le jeu de données ?
+* Comment les auteurs du jeu de données ont-ils transformé les informations d’origine en données ? Quelles catégories ont-ils privilégiées lors de cette transformation ?
+* Quels éléments techniques et quel environnement ont pu influer sur la création du jeu de données ?
 
-Good quality metadata, and the existence of detailed documentation, are crucial elements for evaluating datasets. Sometimes, information about datasets is provided in specific scholarly publications known as data papers (peer-reviewed articles describing a dataset).
+Des métadonnées de qualité et une documentation détaillée sont indispensables pour évaluer les jeux de données. Parfois, les informations relatives à ces jeux de données sont présentées dans des publications scientifiques spécifiques, appelées data papers (articles évalués par les pairs qui décrivent un jeu de données).
 
-Let’s take a closer look at two datasets imported and opened with QGIS software, displayed in the two screenshots below.
+Examinons de plus près deux jeux de données importés et ouverts dans le logiciel QGIS, présentés dans les deux captures d’écran ci-dessous.
 
-The screenshot below (figure ) shows a dataset about the Kingdom of Poland as part of the Russian Empire at the beginning of the 19th century. The dataset comes from the [Imperiia Project](https://imperiia.omeka.fas.harvard.edu/) run by researcher Kelly O’Neill at Harvard University, which created datasets about the administrative borders of the Russian Empire.
-The authors of the dataset describe the preparation of data and the sources from which they extracted the information about borders. For each administrative entity, its name is given in Russian (both in Cyrillic and in a Latin transliteration).
+La capture d’écran ci-dessous (figure) montre un jeu de données relatif au royaume de Pologne, qui faisait partie de l’Empire russe au début du XIXe siècle. Ce jeu de données provient du [projet Imperiia](https://imperiia.omeka.fas.harvard.edu/){:target="_blank"}, dirigé par la chercheuse Kelly O’Neill à l’université Harvard, qui a créé des jeux de données consacrés aux frontières administratives de l’Empire russe. Les auteurs du jeu de données décrivent la préparation des données ainsi que les sources dont ils ont extrait les informations relatives aux frontières. Pour chaque entité administrative, le nom est indiqué en russe, à la fois en alphabet cyrillique et en translittération latine.
 
-[[iiif abb-5-1-qgis-imperiia-project-02 "Visualisation of a historical dataset, Imperiia project, in QGIS - the Kingdom of Poland as part of the Russian Empire in the 19th c."]]
+[[iiif abb-5-1-qgis-imperiia-project-02 "Visualisation d’un jeu de données historiques dans QGIS, projet Imperiia – le royaume de Pologne au sein de l’Empire russe au XIXe siècle"]]
 
-Figure 18. Visualisation of a historical dataset, Imperiia Project, in QGIS – the Kingdom of Poland as part of the Russian Empire in the 19th century.
+Figure 18. Visualisation d’un jeu de données historiques dans QGIS, projet Imperiia – le royaume de Pologne au sein de l’Empire russe au XIXe siècle.
 
-Dataset reference: O’Neill, Kelly. 2016. “Administrative Boundaries of the Russian Empire (1820s): Provinces (Oblasti).” Harvard Dataverse. https://doi.org/doi:10.7910/DVN/5LUP5S. 
+Référence du jeu de données : O’Neill, Kelly. 2016. « Administrative Boundaries of the Russian Empire (1820s): Provinces (Oblasti). » [Frontières administratives de l’Empire russe (années 1820) : provinces (oblasts)] Harvard Dataverse. <https://doi.org/doi:10.7910/DVN/5LUP5S>{:target="_blank"}.
 
-The following screenshot shows a dataset about the border of the partitions of Poland. The dataset was created by Christopher Winters at the University of Chicago. Compared to the previous dataset, the amount of additional information is very different. While the Imperiia Project provides sources for the dataset, there are no sources given in Winters’ dataset. The absence of sources does not mean that the dataset is wrong or that the depicted line of the border is not correct. However, from a historian’s perspective, it is far more difficult to deal with material that does not provide any information about its origin.
+La capture d’écran suivante présente un jeu de données relatif aux frontières issues des partages de la Pologne. Ce jeu de données a été créé par Christopher Winters, de l’université de Chicago. La quantité d’informations complémentaires fournies est très différente de celle du jeu de données précédent. Alors que le projet Imperiia indique les sources utilisées pour constituer le jeu de données, aucune source n’est mentionnée dans celui de Winters. L’absence de sources ne signifie pas que le jeu de données est erroné ni que la ligne de frontière représentée est incorrecte. Toutefois, du point de vue d’un historien, il est beaucoup plus difficile d’exploiter des documents qui ne fournissent aucune information sur leur origine.
 
-[[iiif abb-5-2-qgis-winter-poland-borders-uchicago-01 "Visualisation of Polish historical boundaries based on datasets of historian Christopher Winters, obtained in QGIS - the Kingdom of Poland as part of the Russian Empire in the 19th c."]]
+[[iiif abb-5-2-qgis-winter-poland-borders-uchicago-01 "Visualisation des frontières historiques de la Pologne à partir de jeux de données élaborés par l’historien Christopher Winters, réalisée dans QGIS – le royaume de Pologne au sein de l’Empire russe au XIXe siècle"]]
 
-Figure 19. Visualisation of Polish historical boundaries based on datasets of historian Christopher Winters, obtained in QGIS – the Kingdom of Poland as part of the Russian Empire in the 19th century.
+Figure 19. Visualisation des frontières historiques de la Pologne à partir de jeux de données élaborés par l’historien Christopher Winters, réalisée dans QGIS – le royaume de Pologne au sein de l’Empire russe au XIXe siècle.
 
-Dataset reference: Brown, Sam. n.d. “Polish historical boundaries”. Includes shapefiles showing the boundaries of Poland at the time of the Third Partition; the Duchy of Warsaw in 1807; the Kingdom of Poland under the Czars; and Interwar Poland; also województwa, 1945-1968. Library of the University of Chicago. https://www.lib.uchicago.edu/e/collections/maps/uofcgis.html
+Référence du jeu de données : Brown, Sam. s.d. « Polish historical boundaries » [Frontières historiques de la Pologne]. Comprend des fichiers shapefile représentant les frontières de la Pologne à l’époque du troisième partage, celles du duché de Varsovie en 1807, du royaume de Pologne sous les tsars et de la Pologne de l’entre-deux-guerres, ainsi que les voïvodies de 1945 à 1968. Bibliothèque de l’université de Chicago. <https://www.lib.uchicago.edu/e/collections/maps/uofcgis.html>{:target="_blank"}
 
-Browse the resources available on the website [The Historical GIS Research Network](http://hgis.org.uk/). Explore available datasets and compare them. In particular, look for information about the origin of the data, the design and creation of the data, and the technical environment in which the dataset was created.
+Consultez les ressources disponibles sur le site du [Historical GIS Research Network](http://hgis.org.uk/){:target="_blank"} (réseau de recherche sur les SIG historiques). Examinez les jeux de données disponibles et comparez-les. Recherchez en particulier des informations sur l’origine des données, leur conception et leur création, ainsi que sur l’environnement technique dans lequel le jeu de données a été créé.
 
 <!-- section -->
 
-### Reading/viewing suggestions
+### Suggestions de lecture et de consultation
 <!-- section-contents --> 
 
 *On GIS historical criticism*
 
-Wilm, Julius (April 13, 2023). Layering in GIS as a Method of Historical Deconstruction and Source Criticism. *TRAFO – Blog for Transregional Research*. DOI: [https://doi.org/10.58079/ut6o](https://doi.org/10.58079/ut6o) Retrieved 28 May 2025 
+Wilm, Julius (13 avril 2023). «Layering in GIS as a Method of Historical Deconstruction and Source Criticism» [La superposition des couches dans les SIG comme méthode de déconstruction historique et de critique des sources]. *TRAFO – Blog for Transregional Research*. DOI. <https://doi.org/10.58079/ut6o>{:target="_blank"} (consulté le 28 mai 2025)
 
-*Historical projects using GIS*
+*Projets historiques utilisant les SIG*
 
-American Panorama. An Atlas of United States History. [https://dsl.richmond.edu/panorama/](https://dsl.richmond.edu/panorama/)
+American Panorama. An Atlas of United States History. <https://dsl.richmond.edu/panorama/>{:target="_blank"}
 
-Land Acquisition and Dispossession. Mapping the Homestead Act, 1863-1912. [https://dsl.richmond.edu/panorama/homesteading/map/](https://dsl.richmond.edu/panorama/homesteading/map/)
+Land Acquisition and Dispossession [Acquisition des terres et dépossession]. Mapping the Homestead Act, 1863-1912 [Cartographier le Homestead Act (loi sur les concessions de terres), 1863-1912]. <https://dsl.richmond.edu/panorama/homesteading/map/>{:target="_blank"}
 
-Julius Wilm, Robert K. Nelson, and Justin Madron, “Homesteading,” American Panorama, ed. Robert K. Nelson and Edward L. Ayers, accessed April 7, 2026, [https://dsl.richmond.edu/panorama/homesteading/](https://dsl.richmond.edu/panorama/homesteading/)
+Julius Wilm, Robert K. Nelson et Justin Madron, « Homesteading », American Panorama, sous la direction de Robert K. Nelson et Edward L. Ayers, consulté le 7 avril 2026, <https://dsl.richmond.edu/panorama/homesteading/>{:target="_blank"}.
 
-Julius Wilm. Land Acquisition and Marginalization in the US West and South, 1863-1934. *History, GIS and US Studies* website https://juliuswilm.com/index.html [https://juliuswilm.com/projects.html](https://juliuswilm.com/projects.html)
+Julius Wilm. Land Acquisition and Marginalization in the US West and South, 1863-1934 [Acquisition des terres et marginalisation dans l’Ouest et le Sud des États-Unis, 1863-1934]. Site consacré à *l’histoire, aux SIG et aux études américaines* : <https://juliuswilm.com/index.html>{:target="_blank"} <https://juliuswilm.com/projects.html>{:target="_blank"}
 
-Yan Wu, Cameron Blevins, Steven Braun. Gossamer Network. Companion website to Cameron Blevins, Paper Trails: The US Post and the Making of the American West (Oxford University Press, 2021). [https://gossamernetwork.com/](https://gossamernetwork.com/)
+Yan Wu, Cameron Blevins, Steven Braun. Gossamer Network. Site complémentaire de l’ouvrage de Cameron Blevins, Paper Trails : The US Post and the Making of the American West (Oxford University Press, 2021). <https://gossamernetwork.com/>{:target="_blank"}
 
-*Case studies in historical research using GIS*
+*Études de cas de recherches historiques utilisant les SIG*
 
-Vieira Paulino, Joana. 2025. “Child Abandonment in 19th Century Lisbon: The Provenance and Distribution of Foundlings Through a GIS Lens”. European Journal of Geography 16 (1):s75-s89. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.j.pau.75.89) 
+Vieira Paulino, Joana. 2025. « Child Abandonment in 19th Century Lisbon : The Provenance and Distribution of Foundlings Through a GIS Lens » [L’abandon d’enfants à Lisbonne au XIXᵉ siècle : origine et répartition des enfants trouvés à travers le prisme des SIG]. Revue européenne de géographie 16 (1):s75-s89. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.j.pau.75.89){:target="_blank"}
 
-Fretwell, Laura Brannan, and Eliane Schmid. 2025. “Layering Public Park Histories: Uncovering the Effects of Restoration Idea[l]s in Post-War Urban Spaces in Germany and the U.S.”. European Journal of Geography 16 (1):s30-s44. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.l.bra.30.44)
+Fretwell, Laura Brannan, et Eliane Schmid. 2025. « Layering Public Park Histories :  Uncovering the Effects of Restoration Idea[l]s in Post-War Urban Spaces in Germany and the U.S. » [Superposer les histoires des parcs publics : mettre au jour les effets des idéaux de restauration dans les espaces urbains d’après-guerre en Allemagne et aux États-Unis] Revue européenne de géographie 16 (1):s30-s44. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.l.bra.30.44){:target="_blank"}
 
 
-*Watch:*
+*Regardez :*
 
-The European public service channel Arte has a program called “Mapping the World”, where maps take center stage to explain geopolitical events, past and present. Scan through the episode that shows different ways data is visualized and mapped and ask yourself what kind of information these maps communicate and to what effect:
+La chaîne publique européenne Arte propose une émission intitulée « Le Dessous des cartes », qui s’appuie sur des cartes pour expliquer les événements géopolitiques, passés et présents. Parcourez l’épisode qui présente différentes manières de visualiser et de cartographier des données. Demandez-vous quelles informations ces cartes communiquent et dans quel but.
 
-[Mapping the World. Rising Sea Levels: A Global Issue](https://www.arte.tv/en/videos/119961-011-A/mapping-the-world/) (12min16)
+[Quand la mer monte : un enjeu mondial &#124; Le Dessous des cartes &#124; ARTE](https://www.arte.tv/fr/videos/119961-011-A/le-dessous-des-cartes/){:target="_blank"} (12min16)
+
+En anglais
+[Mapping the World. Rising Sea Levels: A Global Issue](https://www.arte.tv/en/videos/119961-011-A/mapping-the-world/){:target="_blank"}
 
 In German
-[Mit offenen Karten. Der Globale Anstieg des Meerespiegels](https://www.arte.tv/de/videos/119961-011-A/mit-offenen-karten/)
-
-In French
-[Quand la mer monte : un enjeu mondial | Le Dessous des cartes | ARTE](https://www.arte.tv/fr/videos/119961-011-A/le-dessous-des-cartes/)
+[Mit offenen Karten. Der Globale Anstieg des Meerespiegels](https://www.arte.tv/de/videos/119961-011-A/mit-offenen-karten/){:target="_blank"}
 
 
-*Educational resources to obtain technical skills on GIS*
-Hafen, Konrad. QGIS Tutorial for Beginners. November 11, 2021 Available at: [https://opensourceoptions.com/qgis-tutorial-for-beginners/](https://opensourceoptions.com/qgis-tutorial-for-beginners/){:target="_blank"} 
+*Ressources pédagogiques pour acquérir des compétences techniques en SIG*
 
-Geospatial School. QGIS for Beginners. YouTube Video. 26 January 2021. 50:40 minutes. [https://youtu.be/Eg4_duqH5Q4](https://youtu.be/Eg4_duqH5Q4){:target="_blank"} 
+Hafen, Konrad. QGIS Tutorial for Beginners [Tutoriel QGIS pour débutants]. 11 novembre 2021. Disponible à l’adresse suivante : <https://opensourceoptions.com/qgis-tutorial-for-beginners/>{:target="_blank"}
+
+Geospatial School. QGIS for Beginners [QGIS pour débutants]. Vidéo YouTube 26 janvier 2021. 50:40 minutes. <https://youtu.be/Eg4_duqH5Q4>{:target="_blank"}
 
 
 <!-- briefing-teacher -->
