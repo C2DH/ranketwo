@@ -21,21 +21,21 @@ Having examined the challenges involved in code preservation and considered hist
 ### 4.a GitHub Archive Program - a corporate initiative | 15 mins
 <!-- section-contents -->
  
-The [GitHub Archive Program](https://archiveprogram.github.com/) is a corporate initiative that represents a specific institutional logic. GitHub, owned by Microsoft since 2018, is a commercial platform where most of the world’s open-source development now takes place. The Archive Program, which includes the Arctic Code Vault, serves multiple purposes: genuine preservation, corporate social responsibility and platform legitimation. This is not criticism but context: understanding *who* preserves code and *why* shapes how we interpret preservation choices.
+The [GitHub Archive Program](https://archiveprogram.github.com/){:target="_blank"} is a corporate initiative that represents a specific institutional logic. GitHub, owned by Microsoft since 2018, is a commercial platform where most of the world’s open-source development now takes place. The Archive Program, which includes the Arctic Code Vault, serves multiple purposes: genuine preservation, corporate social responsibility and platform legitimation. This is not criticism but context: understanding *who* preserves code and *why* shapes how we interpret preservation choices.
 
-Launched in 2020, the program creates secure, long-term backups through multiple storage methods. Perhaps most striking is the [Arctic Code Vault](https://www.youtube.com/watch?v=0v9Rwqxa8eI), housed in an abandoned mine deep within the Svalbard Arctic archipelago, where code is stored in a facility designed to last centuries.
+Launched in 2020, the program creates secure, long-term backups through multiple storage methods. Perhaps most striking is the [Arctic Code Vault](https://www.youtube.com/watch?v=0v9Rwqxa8eI){:target="_blank"}, housed in an abandoned mine deep within the Svalbard Arctic archipelago, where code is stored in a facility designed to last centuries.
 
 ![GitHub Open Source Archive Box with AI-generated design](/assets/images/source-code-as-cultural-heritage/github-archive-box.jpg "GitHub Archive Box")
 
-Figure 8. Archival case for the GitHub Archive Program, containing 17,000 open-source repositories archived on hardened film. Design by Alex Maki-Jokela. [GitHub Archive Program](https://archiveprogram.github.com/greatest-hits/)
+Figure 8. Archival case for the GitHub Archive Program, containing 17,000 open-source repositories archived on hardened film. Design by Alex Maki-Jokela. [GitHub Archive Program](https://archiveprogram.github.com/greatest-hits/){:target="_blank"}
 
 ![Interior of the Svalbard Global Seed Vault storage facility in the Arctic](/assets/images/source-code-as-cultural-heritage/svalbard-seed-vault-img-8894.JPG "Svalbard Global Seed Vault entrance")
 
-Figure 9. The Svalbard Global Seed Vault, Arctic Norway. The GitHub Arctic Code Vault is located nearby. Credit: Bjoertvedt, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Svalbard_seed_vault_IMG_8894.JPG)
+Figure 9. The Svalbard Global Seed Vault, Arctic Norway. The GitHub Arctic Code Vault is located nearby. Credit: Bjoertvedt, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/){:target="_blank"}, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Svalbard_seed_vault_IMG_8894.JPG){:target="_blank"}
 
 Explore the GitHub Archive Program.
 
-Visit and carefully examine the [home page of the GitHub Archive Program](archiveprogram.github.com){:target="_blank"}.
+Visit and carefully examine the [home page of the GitHub Archive Program](https://archiveprogram.github.com){:target="_blank"}.
 
 Guiding questions:
 
@@ -54,15 +54,15 @@ Rather than focusing primarily on preserving source code as text, the Internet A
 
 ![Staff at the Internet Archive warehouse sorting physical software materials for the software collection](/assets/images/source-code-as-cultural-heritage/internet-archive-software-collection-sorting.jpg "Internet Archive software collection sorting")
 
-Figure 10. Archivists at the Internet Archive’s warehouse sorting physical software materials, 2018. Jason Scott. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2018-03_Internet_Archive_software_collection_sorting.jpg). [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+Figure 10. Archivists at the Internet Archive’s warehouse sorting physical software materials, 2018. Jason Scott. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2018-03_Internet_Archive_software_collection_sorting.jpg){:target="_blank"}. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/){:target="_blank"}
 
 This image is a reminder that heritage preservation involves physical labour and curatorial work, reflecting the human effort behind digitisation and archiving initiatives that is rarely visible in the final archive.
 
 Explore the Internet Archive Software Collection.
 
-Visit and browse the [collection](archive.org/details/software){:target="_blank"}.
+Visit and browse the [collection](https://archive.org/details/software){:target="_blank"}.
 
-For a specific example, examine [this one](archive.org/details/jsmess_engine_v2){:target="_blank"}.
+For a specific example, examine [this one](https://archive.org/details/jsmess_engine_v2){:target="_blank"}.
  
 
 Guiding questions:
@@ -77,11 +77,11 @@ Guiding questions:
 <!-- section-contents -->
 [Software Heritage](https://www.softwareheritage.org/){:target="_blank"} is a non-profit initiative founded in France in 2016 to preserve and provide access to publicly available source code. Supported by academic, government and industry partners, it applies archival principles such as comprehensive collection, documentation, persistent identification and open access. Like a library for software, it aims to preserve the broadest possible record of software development for future research. 
 
-For a detailed introduction to navigating Software Heritage, see the Programming Historian lesson [Préserver les logiciels de recherche](https://programminghistorian.org/fr/lecons/preserver-logiciels-recherche) (in French).
+For a detailed introduction to navigating Software Heritage, see the Programming Historian lesson [Préserver les logiciels de recherche](https://programminghistorian.org/fr/lecons/preserver-logiciels-recherche){:target="_blank"} (in French).
 
 ![Software Heritage browse interface showing the Apollo-11 repository structure](/assets/images/source-code-as-cultural-heritage/software-heritage-apollo11-browse.jpg "Software Heritage: Apollo-11 repository directory structure")
 
-Figure 11. The Software Heritage browse interface displaying the Apollo-11 repository. Source: [Software Heritage](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/chrislgarry/Apollo-11). The Apollo 11 repository is itself a reconstructed version of the original 1960s code. Its preservation by Software Heritage captures not only the code, but also the successive transformations and scholarly work involved in making it accessible today.
+Figure 11. The Software Heritage browse interface displaying the Apollo-11 repository. Source: [Software Heritage](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/chrislgarry/Apollo-11){:target="_blank"}. The Apollo 11 repository is itself a reconstructed version of the original 1960s code. Its preservation by Software Heritage captures not only the code, but also the successive transformations and scholarly work involved in making it accessible today.
 
 #### Understanding how Software Heritage developed into a major preservation initiative7
 
@@ -144,7 +144,7 @@ To understand the different approaches to software preservation, consider this a
 2. Archive storage (GitHub Arctic Vault): Creates secure “vaults” that protect against catastrophic loss
 3. Executable preservation (Internet Archive): Maintains the “reading experience” (how users actually interacted with the software)
 
-Each approach preserves a unique dimension of software as cultural heritage, and together they provide a more comprehensive historical record ([Matthews *et al.* 2010](https://www.ijdc.net/index.php/ijdc/article/view/145/210)).
+Each approach preserves a unique dimension of software as cultural heritage, and together they provide a more comprehensive historical record ([Matthews *et al.* 2010](https://www.ijdc.net/index.php/ijdc/article/view/145/210){:target="_blank"}).
 
 | Initiative | Institutional basis | Primary values | Preservation focus |
 |------------|-------------------|----------------|-------------------|
