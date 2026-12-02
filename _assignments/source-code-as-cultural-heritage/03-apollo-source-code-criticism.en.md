@@ -15,7 +15,7 @@ On 20 July 1969, [Apollo 11](https://en.wikipedia.org/wiki/Apollo_11){:target="_
 
 ![The Apollo Guidance Computer (AGC) hardware module](/assets/images/source-code-as-cultural-heritage/apollo-guidance-computer-agc.jpg "Apollo Guidance Computer")
 
-Figure 5: The Apollo Guidance Computer (AGC), 1969. Rama. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_Guidance_Computer_(AGC).jpg) [CC BY-SA 2.0 FR](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en)
+Figure 5: The Apollo Guidance Computer (AGC), 1969. Rama. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_Guidance_Computer_(AGC).jpg){:target="_blank"} [CC BY-SA 2.0 FR](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en){:target="_blank"}
 
 The preservation of Apollo’s source code represents a rare exception in software history. Source code from the 1960s presents particular challenges: very little has survived, and what has often did so by accident. The Apollo Guidance Computer software survived because paper listings ended up in institutional collections, primarily the MIT Museum, and because dedicated individuals later undertook the task of digitisation and transcription. This case demonstrates that even when source code survives, it doesn’t carry everything with it. Paper listings document technical decisions but not the conditions in which they were made, the labour that produced them or the institutional dynamics that shaped the project.
 
@@ -149,7 +149,7 @@ Added historical context (2009, from oral history):
 
 This transparency is itself a marker of careful heritagisation – the archive documents its own construction. *Editor’s note: the markers for inserting comments may vary depending on the file format and the programming or markup language, but this is beyond the scope of the current lesson.*
 
-The BURN_BABY_BURN routine name is not an anomaly. Software development has historically incorporated humour, wordplay and cultural references as part of its working culture. The name can be traced back to the phrase used by disc jockey Magnificent Montague on the Los Angeles radio station KGFJ, which became associated with the Watts uprising of August 1965. It is therefore a reference that carried multiple resonances: musical intensity, social upheaval and the literal burning of rocket fuel. Crucially, this meaning would be invisible without Don Eyles’ testimony at a 2009 reunion of AGC developers – it is an example of how oral history can unlock what code alone cannot reveal ([Tiwari et al. 2024](https://doi.org/10.1109/ICSE-SEIS.2024.12){:target="_blank"}; [Montague and Baker 2003](https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/){:target="_blank"}).
+The BURN_BABY_BURN routine name is not an anomaly. Software development has historically incorporated humour, wordplay and cultural references as part of its working culture. The name can be traced back to the phrase used by disc jockey Magnificent Montague on the Los Angeles radio station KGFJ, which became associated with the Watts uprising of August 1965. It is therefore a reference that carried multiple resonances: musical intensity, social upheaval and the literal burning of rocket fuel. Crucially, this meaning would be invisible without Don Eyles’ testimony at a 2009 reunion of AGC developers – it is an example of how oral history can unlock what code alone cannot reveal ([Tiwari et al. 2024](https://arxiv.org/abs/2312.01680){:target="_blank"}; [Montague and Baker 2003](https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/){:target="_blank"}).
 
 
 #### From paper to digital, a chain of transmission
@@ -176,11 +176,11 @@ The code alone does not reveal who produced it, in what conditions, or what that
 
 Watch the video animation of the lesson from 00:01:34 to 00:01:57. The excerpts shown describe Margaret Hamilton’s experience on working in exclusively male environments. 
 
-[Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)) directed the team at the MIT Instrumentation Laboratory that produced the Apollo on-board flight software. She is also credited with coining the term “[software engineering](https://en.wikipedia.org/wiki/Software_engineering){:target="_blank"}”. The stacks of printed code beside her – roughly her own height – illustrate the sheer physical scale of software projects in the 1960s, when code existed primarily as printed documentation. 
+[Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)){:target="_blank"} directed the team at the MIT Instrumentation Laboratory that produced the Apollo on-board flight software. She is also credited with coining the term “[software engineering](https://en.wikipedia.org/wiki/Software_engineering){:target="_blank"}”. The stacks of printed code beside her – roughly her own height – illustrate the sheer physical scale of software projects in the 1960s, when code existed primarily as printed documentation. 
 
 ![Margaret Hamilton standing beside software code listings for the Apollo program](/assets/images/source-code-as-cultural-heritage/margaret-hamilton-restoration.jpg "Margaret Hamilton with Apollo source code, 1969")
 
-Figure 7. Margaret Hamilton, director of MIT’s Software Engineering Division, beside the Apollo program’s source code listings, 1969. Draper Laboratory. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg). Public Domain
+Figure 7. Margaret Hamilton, director of MIT’s Software Engineering Division, beside the Apollo program’s source code listings, 1969. Draper Laboratory. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg){:target="_blank"}. Public Domain
 
 Considering Margaret Hamilton’s experience, reflect on:
 
@@ -192,7 +192,7 @@ You can also watch the whole [interview of Margaret Hamilton](https://www.youtub
 
 These details about gender dynamics, professional recognition and the practical conditions of technical labour do not appear in the code itself. The programming profession became increasingly masculinised during the 1960s and 1970s: although women had played a significant role in the early days of programming, the professionalisation of the field involved constructing a gendered professional identity that marginalised women’s contributions ([Ensmenger 2010](https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/){:target="_blank"}). 
 
-Hamilton’s testimony provides a first-person account of navigating these dynamics during one of the period’s most prominent software projects. Her account shows how oral history interviews with software pioneers can serve as essential sources for computing history, capturing dimensions of experience that no other source, however well preserved, can supply on its own. The [Computer History Museum](https://computerhistory.org/) and [NASA History Office](https://www.nasa.gov/history/history-office/){:target="_blank"} hold collections of such interviews that provide indispensable context for interpreting archival materials.
+Hamilton’s testimony provides a first-person account of navigating these dynamics during one of the period’s most prominent software projects. Her account shows how oral history interviews with software pioneers can serve as essential sources for computing history, capturing dimensions of experience that no other source, however well preserved, can supply on its own. The [Computer History Museum](https://computerhistory.org/){:target="_blank"} and [NASA History Office](https://www.nasa.gov/history/history-office/){:target="_blank"} hold collections of such interviews that provide indispensable context for interpreting archival materials.
 
 <!-- section -->
 
