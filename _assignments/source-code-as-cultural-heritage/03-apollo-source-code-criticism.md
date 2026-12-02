@@ -47,7 +47,7 @@ The columns of abbreviated instructions may seem impenetrable at first – this 
 
 <!-- section -->
 
-### 3.a Reading the paper listing | 30 mins  
+### 3.a Reading the paper listing | 15 mins  
 <!-- section-contents -->
  
 Examine Figure 6 carefully. Without any programming knowledge, reflect on the following questions:
@@ -61,7 +61,7 @@ This exercise demonstrates a key principle and the limitations of that principle
 
 <!-- section -->
 
-### 3.b From paper to digital: questions of reconstruction | 30 mins
+### 3.b From paper to digital: questions of reconstruction | 35 mins
 <!-- section-contents -->
 
 The paper listings held at the MIT Museum are not what most people encounter today when they access the Apollo code. The version available online is a digital reconstruction that has been transcribed, formatted and hosted on platforms that did not exist in 1969. For historians, this raises a familiar methodological concern: when we work with a copy or transcription rather than an original, we need to understand the chain of transmission. Who produced the version we are consulting? Under what circumstances? What transformations occurred along the way?
@@ -169,7 +169,7 @@ Transmission is never neutral. Each stage enabled certain forms of access – di
 
 <!-- section -->
 
-### 3.c Hidden histories: gender and invisible labour | 30 mins
+### 3.c Hidden histories: gender and invisible labour | 20 mins
 <!-- section-contents -->
 
 The code alone does not reveal who produced it, in what conditions, or what that labour cost. To learn about those aspects, historians need other sources, such as oral history.
