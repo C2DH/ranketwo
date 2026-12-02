@@ -37,34 +37,43 @@ But where did this tradition come from? It can be traced back to Brian Kernighan
 
 <!-- section -->
 
-### 1.b Defining source code | 20 mins 
+### 1.b Defining source code | 35 mins 
 <!-- section-contents --> 
 
 The exercise above points to a specificity at the heart of source code as a historical source: the text you just ran was written for humans to read. Machines read it too: compilers and interpreters parse the source text before any processor can execute it. 
 
 In everyday computing, source code is often understood as the human-readable text written by programmers, whereas a program is understood as the executable set of instructions that a computer carries out. Research on the history of computing, however, has shown that these terms have been used in different ways over time and in different technical contexts. The following exercise invites you to explore these distinctions.
 
-What is the difference between source code and a program?
+* Read the definitions of source code and program in Wikipedia. 
+* Consult the relevant sections of de Mol and Bullynck (2022) in the reading suggestions to explore how these notions have changed over time.
 
-Read the definitions of source code and program in Wikipedia. Then read the chapter by de Mol and Bullynck (2022) in the reading suggestions.
-
-Reflect on the following questions:
+Guiding questions:
 
 * How do the two Wikipedia articles define these terms?
 * What relationship do de Mol and Bullynck identify between algorithms, code and programs?
 * Is source code the same thing as a program? Why or why not?
 * Why might historians be interested in source code as an artefact, rather than only in the program it helps produce?
 
+Tip: think of source code as a symbolic representation of computational instructions, and a program as the sequence of operations those instructions cause a machine to perform.
 
+* Watch the video animation of the lesson from 00:00:44 to 00:01:07. How are different levels of abstraction in source code differentiated? What does this mean for historical research? 
 
-If source code can be understood as a symbolic representation or inscription of computational instructions; and if program can be understood as an organised sequence of operations carried out by a machine or even the software system itself, can you understand  the difference between the two notions?    
+Before answering, keep the following points in mind:  
+Code exists at different levels of abstraction, from machine code and assembly language, which are closely tied to specific hardware, to higher-level languages such as Python or C. These different forms emerged historically and mediate in different ways between human intentions and machine operations.
 
-* **Program**: A set of instructions that tells a computer what to do. A program can exist as a compiled executable file, as source code run directly by an interpreter, or, in earlier computing, as instructions entered directly in machine code.
-* **Source code**: The human-readable form in which a programmer writes these instructions. Depending on the language, source code may be translated into another form before running, or be read and run directly by an interpreter.
-* **Programming language**: The shared vocabulary and grammar used to write source code, such as C, Python or Fortran. Since the 1950s, many programming languages have been created, each with its own syntax, design philosophy and community of practitioners.
-* **Open source and proprietary code**: Not all source code is equally accessible. Code can be released as [free and open source](https://opensource.org/osd) or kept [proprietary](https://en.wikipedia.org/wiki/Proprietary_software), a distinction that fundamentally determines who can read, analyse and preserve it.
-* **Levels of abstraction**: Not all source code sits at the same distance from the hardware. Programming languages range from high-level languages like Python or C, designed to be readable without knowledge of the underlying machine, via assembly language, to machine code executed directly by the processor.
+Rather than distinct categories, these levels form a continuum. The distinction between human-readable and machine-executable code is often a matter of degree rather than an absolute divide. A single artefact may be both interpretable by humans and directly executable by a machine, while the same computational process can be represented in multiple forms.
 
+For historians, the key point is that code never exists in isolation. Whether it can be executed depends on a broader technical environment, including hardware, operating systems, compilers or interpreters. Understanding code therefore requires understanding the context in which it operated.
+
+The level of abstraction also shapes how code can be read. Higher-level languages may make comments, naming conventions and structural choices more immediately visible, while lower-level code often requires more technical knowledge. Yet all forms of code can reveal historical information when analysed in their proper context. When the specific execution context context (a compiler, an interpreter, a hardware architecture) no longer exists, the code becomes inert as software, even if it survives as a document.  
+
+Finally, whether code is released as [free and open source](https://opensource.org/osd) or kept [proprietary](https://en.wikipedia.org/wiki/Proprietary_software){:target="_blank"} fundamentally shapes its accessibility, preservation and potential use as historical evidence.
+
+* Reflect on the following assumptions: 
+  * “Programs must be written for people to read, and only incidentally for machines to execute” ([Abelson and Sussman 1996](https://sarabander.github.io/sicp/html/index.xhtml){:target="_blank"}).
+  * Programs should be understood as works of literature addressed to human readers, with the computer as a secondary audience (Knuth 1984).
+  
+<!--
 Programming languages did not all appear at once. They developed historically as successive solutions to the same problem: how to give instructions to a machine without having to think like one. The earliest programmers worked directly in machine code – pure binary instructions understood only by a specific processor. Assembly language emerged as a first step towards human readability, replacing binary sequences with abbreviated names for operations but remaining tightly bound to a specific hardware architecture. High-level languages like Fortran (1957) and COBOL (1959) went further, allowing programmers to write instructions closer to human reasoning and leaving it to a compiler to translate them into something the machine could execute. Each step up the hierarchy increased abstraction from the hardware, thereby also increasing portability, readability and the possibility of writing code without intimate knowledge of the machine underneath (Petzold 1999; Tanenbaum 2012). The video introduction to this lesson illustrates this hierarchy visually. 
 
 This historical development has a direct consequence for historians. Source code does not run on its own – it depends on a specific execution context: a compiler, an interpreter, a hardware architecture. When that context no longer exists, the code becomes inert as software, even if it survives as a document. Understanding what a piece of code required in order to run is part of understanding the technological moment in which it was produced.
@@ -72,6 +81,8 @@ This historical development has a direct consequence for historians. Source code
 The level of abstraction also shapes what a historian can read from the artefact. Higher-level languages tend to preserve more immediately legible traces of authorial choices, naming conventions and cultural references – they were designed to be read by humans across different machines. Assembly language sits closer to the hardware and is less transparent on first encounter. But as the BURN_BABY_BURN routine in section 3 will show, even assembly-level code can yield significant historical meaning to a non-specialist: a routine name, comment or structural choice can all become readable when brought into dialogue with the right historical sources and methods. The abstraction level may affect the way in which we read the code, but it does not prevent us from reading it.
 
 Consider the insightful observation made by Harold Abelson and Gerald Jay Sussman in 1996, which remains highly relevant in best programming practices today: “Programs must be written for people to read, and only incidentally for machines to execute” ([Abelson and Sussman 1996](https://sarabander.github.io/sicp/html/index.xhtml)). Donald Knuth made a related argument in 1984, proposing that programs should be understood as works of literature addressed to human readers, with the computer as a secondary audience (Knuth 1984). This implies that code is more than written words: it is text that becomes an action once it is run, producing an effect beyond the page it is written on. Because code is read, taught and imitated within communities, certain conventions can acquire historical significance, becoming part of programming culture itself.
+-->
+
 <!-- section -->
 
 ### 1.c Source code as a historical source | 30 mins
