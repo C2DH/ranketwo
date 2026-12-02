@@ -73,7 +73,7 @@ Guiding questions:
 
 <!-- section -->
 
-### 4.c Software Heritage - mission, scope and infrastructure | 40 mins
+### 4.c Software Heritage - mission, scope and infrastructure | 50 mins
 <!-- section-contents -->
 [Software Heritage](https://www.softwareheritage.org/){:target="_blank"} is a non-profit initiative founded in France in 2016 to preserve and provide access to publicly available source code. Supported by academic, government and industry partners, it applies archival principles such as comprehensive collection, documentation, persistent identification and open access. Like a library for software, it aims to preserve the broadest possible record of software development for future research. 
 
