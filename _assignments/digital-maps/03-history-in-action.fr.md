@@ -8,7 +8,8 @@ documents:
   - 
 tags:
 outcomes: 
-  -  
+  - Comparer et recouper différentes technologies de représentation de l’espace.
+  - Comprendre comment la disponibilité de données numériques en réseau influe sur la production et la diffusion des cartes.
 order: 3 
 ---
 Dans les exercices précédents, nous avons principalement travaillé sur des cartes planes à deux dimensions. Au fil de l’histoire, différentes technologies ont transformé la représentation de l’espace : de la photographie aérienne aux cartes web interactives actuelles fondées sur des données numériques en réseau, chaque technologie offre de nouvelles possibilités, tout en introduisant de nouvelles limites et de nouveaux biais.
