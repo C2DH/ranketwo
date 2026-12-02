@@ -2,7 +2,7 @@
 title: "Cartes et recherche historique : approches critiques dans les contextes numériques"
 layout: unit
 date: 2026-04-08
-publication_date: 2026-07-17
+publication_date: 2026-12-02
 toc: on
 research-phase: hermeneutics
 activities: 
@@ -16,9 +16,9 @@ authors:
   - tabitha-redepenning
   - eliane-schmid
   - werner-tschacher
-  - stefan-krebs
 editors: 
   - sofia-papastamkou
+  - stefan-krebs
 reviewers:
  - lauren-coetzee
  - julius-wilm
