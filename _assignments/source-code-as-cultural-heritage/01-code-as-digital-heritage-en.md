@@ -24,7 +24,7 @@ Every app, website and digital service we use today is built on layers of source
 Look at the image below. It is a piece of paper, containing a short handwritten text by computer scientist [Brian Kernighan](https://en.wikipedia.org/wiki/Brian_Kernighan){:target="_blank"}, reproduced on dot-matrix computer paper. Before reading on, take a moment to consider: what do you think this document does? Who was it written for, a human or a machine?
 
 ![The famous “Hello, World!” program written in C by Brian Kernighan on dot-matrix computer paper, from The C Programming Language (1978)](/assets/images/source-code-as-cultural-heritage/hello-world-brian-kernighan-1978.jpg "Hello World program by Brian Kernighan")
-Figure 1. Brian Kernighan,“Hello, World!” program in C, handwritten and reproduced on dot-matrix computer paper, made for Artsy's *Algorythm Auction*. 1974 and 1978. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hello_World_Brian_Kernighan_1978.jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+Figure 1. Brian Kernighan, “Hello, World!” program in C, handwritten and reproduced on dot-matrix computer paper, made for Artsy's *Algorythm Auction*. 1974 and 1978. Via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hello_World_Brian_Kernighan_1978.jpg){:target="_blank"}. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/){:target="_blank"}.
 
 Now try to execute the same piece of code yourself using this [W3Schools editor](https://www.w3schools.com/c/tryc.php?filename=demo_helloworld){:target="_blank"}. Click on the link and press `Run`.  
 
@@ -67,7 +67,7 @@ For historians, the key point is that code never exists in isolation. Whether it
 
 The level of abstraction also shapes how code can be read. Higher-level languages may make comments, naming conventions and structural choices more immediately visible, while lower-level code often requires more technical knowledge. Yet all forms of code can reveal historical information when analysed in their proper context. When the specific execution context context (a compiler, an interpreter, a hardware architecture) no longer exists, the code becomes inert as software, even if it survives as a document.  
 
-Finally, whether code is released as [free and open source](https://opensource.org/osd) or kept [proprietary](https://en.wikipedia.org/wiki/Proprietary_software){:target="_blank"} fundamentally shapes its accessibility, preservation and potential use as historical evidence.
+Finally, whether code is released as [free and open source](https://opensource.org/osd){:target="_blank"} or kept [proprietary](https://en.wikipedia.org/wiki/Proprietary_software){:target="_blank"} fundamentally shapes its accessibility, preservation and potential use as historical evidence.
 
 * Reflect on the following statements: 
   * “Programs must be written for people to read, and only incidentally for machines to execute” ([Abelson and Sussman 1996](https://sarabander.github.io/sicp/html/index.xhtml){:target="_blank"}).
@@ -90,7 +90,7 @@ Consider the insightful observation made by Harold Abelson and Gerald Jay Sussma
 ### 1.c Source code as a historical source | 30 mins
 <!-- section-contents -->
 
-Go to the *[Source Code Exhibition](https://www.sourcecode-exhibition.softwareheritage.org/)* and examine the following document: 
+Go to the *[Source Code Exhibition](https://www.sourcecode-exhibition.softwareheritage.org/){:target="_blank"}* and examine the following document: 
 [OPTIMIZING THE FUTURE: the Fortran Source Code of the Latin American World Model](https://www.sourcecode-exhibition.softwareheritage.org/optimizing-the-future-the-fortran-source-code-of-the-latin-american-world-model/){:target="_blank"}.
 
 The [Latin American World Model (LAWM)](https://encyclopedia.pub/entry/31189){:target="_blank"} was a program developed in the 1970s by a multidisciplinary Argentinian team as an explicit political response to Western-dominated global models of development. Its source code, preserved as a printed sheet, is written in [Fortran](https://en.wikipedia.org/wiki/Fortran){:target="_blank"}, one of the earliest programming languages, developed in 1957 for scientific computing.
@@ -126,11 +126,11 @@ Look at the image below. You are looking at a storage medium from 1984. It conta
 
 ![Original cassette tape of Jet Set Willy for the Commodore 64, showing the game label on a standard audio cassette](/assets/images/source-code-as-cultural-heritage/jet-set-willy-cassette.jpg "Jet Set Willy cassette tape")
 
-Figure 2: Original cassette tape of *Jet Set Willy* (Commodore 64 version, 1984). *Source: “The Ultimate Tape Archive” collection, [Internet Archive](https://archive.org/details/uta_Jet_Set_Willy_1984_Software_Projects_387).* 
+Figure 2: Original cassette tape of *Jet Set Willy* (Commodore 64 version, 1984). *Source: “The Ultimate Tape Archive” collection, [Internet Archive](https://archive.org/details/uta_Jet_Set_Willy_1984_Software_Projects_387){:target="_blank"}.* 
 
 Jet Set Willy was a platform game originally created by Matthew Smith for the [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum){:target="_blank"} personal computer and then ported to other platforms. 
 
-In that early home computing era of the late 1970s to mid-1980s, software with game data could be stored on audio cassettes, as well as other data carriers such as floppy disks or cartridges, and users would load the game by playing the tape into their computer. Crucially, what cassettes preserved was the executable code, the machine-readable version of the program, and not the source code originally written by the programmer. Source code, with its human-readable logic, comments and variable names, typically remained with the developer or publisher. When companies went bankrupt, restructured or simply failed to archive their materials, this source code was often lost. What researchers can recover from surviving cassettes is a [reconstruction of how the program functions](https://en.wikipedia.org/wiki/Reverse_engineering), not the original code as written. Nowadays, the game can be played [on a browser-based emulator (directly in your browser) on the Internet Archive](https://archive.org/details/Jet_Set_Willy_1984_Software_Projects), which runs a preserved tape image of the original executable code rather than a reverse-engineered reconstruction.
+In that early home computing era of the late 1970s to mid-1980s, software with game data could be stored on audio cassettes, as well as other data carriers such as floppy disks or cartridges, and users would load the game by playing the tape into their computer. Crucially, what cassettes preserved was the executable code, the machine-readable version of the program, and not the source code originally written by the programmer. Source code, with its human-readable logic, comments and variable names, typically remained with the developer or publisher. When companies went bankrupt, restructured or simply failed to archive their materials, this source code was often lost. What researchers can recover from surviving cassettes is a [reconstruction of how the program functions](https://en.wikipedia.org/wiki/Reverse_engineering){:target="_blank"}, not the original code as written. Nowadays, the game can be played [on a browser-based emulator (directly in your browser) on the Internet Archive](https://archive.org/details/Jet_Set_Willy_1984_Software_Projects){:target="_blank"}, which runs a preserved tape image of the original executable code rather than a reverse-engineered reconstruction.
 
 Now you will compare and analyse two perspectives on video code preservation. Read both articles carefully to identify their approaches to digital heritage preservation and the challenges they address. *Estimated reading time: 15-20 minutes*
 
@@ -204,8 +204,8 @@ Shustek, Len. 2006. “What Should We Collect to Preserve the History of Softwar
 
 
 **On Jet Set Willy**
-Aycock, John, Andrew Reinhard, and Archaeogaming. 2017. “Copy Protection in Jet Set Willy: Developing Methodology for Retrogame Archaeology”. *Internet Archaeology* 45. [DOI](https://doi.org/10.11141/ia.45.2)
+Aycock, John, Andrew Reinhard, and Archaeogaming. 2017. “Copy Protection in Jet Set Willy: Developing Methodology for Retrogame Archaeology”. *Internet Archaeology* 45. [DOI](https://doi.org/10.11141/ia.45.2){:target="_blank"}
 
-Internet Archive. *Jet Set Willy* (Commodore 64, 1984). Playable in browser-based emulator. [URL](https://archive.org/details/Jet_Set_Willy_1984_Software_Projects)
+Internet Archive. *Jet Set Willy* (Commodore 64, 1984). Playable in browser-based emulator. [URL](https://archive.org/details/Jet_Set_Willy_1984_Software_Projects){:target="_blank"}
 
 <!-- briefing-teacher -->
