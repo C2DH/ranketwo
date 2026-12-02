@@ -1,8 +1,8 @@
 ---
 title: "Source code as cultural heritage"
 layout: unit
-date: 2026-10-12
-publication_date: 
+date: 2026-12-02
+publication_date: 2026-12-02 
 toc: on
 research-phase: analysis
 activities: 
