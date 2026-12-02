@@ -69,9 +69,11 @@ The level of abstraction also shapes how code can be read. Higher-level language
 
 Finally, whether code is released as [free and open source](https://opensource.org/osd) or kept [proprietary](https://en.wikipedia.org/wiki/Proprietary_software){:target="_blank"} fundamentally shapes its accessibility, preservation and potential use as historical evidence.
 
-* Reflect on the following assumptions: 
+* Reflect on the following statements: 
   * “Programs must be written for people to read, and only incidentally for machines to execute” ([Abelson and Sussman 1996](https://sarabander.github.io/sicp/html/index.xhtml){:target="_blank"}).
   * Programs should be understood as works of literature addressed to human readers, with the computer as a secondary audience (Knuth 1984).
+
+What do these statements suggest about source code as a cultural artefact? How do they challenge the idea that code is merely a technical tool?
   
 <!--
 Programming languages did not all appear at once. They developed historically as successive solutions to the same problem: how to give instructions to a machine without having to think like one. The earliest programmers worked directly in machine code – pure binary instructions understood only by a specific processor. Assembly language emerged as a first step towards human readability, replacing binary sequences with abbreviated names for operations but remaining tightly bound to a specific hardware architecture. High-level languages like Fortran (1957) and COBOL (1959) went further, allowing programmers to write instructions closer to human reasoning and leaving it to a compiler to translate them into something the machine could execute. Each step up the hierarchy increased abstraction from the hardware, thereby also increasing portability, readability and the possibility of writing code without intimate knowledge of the machine underneath (Petzold 1999; Tanenbaum 2012). The video introduction to this lesson illustrates this hierarchy visually. 
@@ -111,7 +113,7 @@ This vulnerability is not merely abstract. Source code is vulnerable to what Sil
 
 <!-- section -->
 
-### 1.d The fragility of source code and the preservation challenge | 35 mins
+### 1.d The fragility of source code and the preservation challenge | 45 mins
 <!-- section-contents -->
 
 This section uses the history of video game preservation to illustrate the risks of technological obsolescence, platform change and storage fragility.
@@ -147,7 +149,7 @@ Like games, early web applications, mobile apps and desktop software that fundam
 
 <!-- section -->
 
-### 1.e How source code became cultural heritage | 25 mins  
+### 1.e How source code became cultural heritage | 20 mins  
 <!-- section-contents -->
 
 The institutional recognition of source code as cultural heritage began with the [2003 UNESCO Charter on the Preservation of Digital Heritage](https://unesdoc.unesco.org/ark:/48223/pf0000179529){:target="_blank"}, which represented a significant milestone. The Charter formally acknowledged that born-digital materials – content that originates in digital form – constitute an important part of our cultural legacy. These materials include databases, websites, software and other digital content that have never existed in physical form.
