@@ -1,16 +1,16 @@
 ---
-title: "Cartographie et enquête historique: approches critiques dans des contextes numériques"
+title: "Cartes et recherche historique : approches critiques dans les contextes numériques"
 type: clip
 lang: fr
 parent: digital-maps
 duration: 5
-iframe: digital-maps 
+iframe: digital-maps-french 
 ---
 
 {: .headsup}
 
-Une animation vidéo sur la cartographie numérique expliquant pourquoi les historiens et historiennes devraient s’y intéresser.
+Une animation vidéo proposant une brève introduction aux cartes numériques et expliquant pourquoi elles présentent un intérêt pour les historiens.
 
-Créée par [Gorille](https://www.gorille.co/){:target="_blank"}.  
+Créée par [Lars Schönfelder](https://lars-schoenfelder.de/){:target="_blank"}.  
 
 <!-- more -->
