@@ -63,7 +63,7 @@ Vous pouvez élaborer votre propre liste de contrôle au fil de cette leçon, en
 
 ![Comment interpréter une carte historique](/assets/images/digital-maps/principes-lecture-carte.jpg "Comment interpréter une carte historique")
 
-Fig. 1 Comment interpréter une carte historique. Créé par l’équipe de Ranke.2. (Sur la base des principes énoncés dans Michelle LeBlanc, *Reading Maps : How to Analyze a Map* . 31 octobre 2017 [https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/](https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/){:target="_blank"}
+Fig. 1 Comment interpréter une carte historique. Créé par l’équipe de Ranke.2. Sur la base des principes énoncés dans Michelle LeBlanc, *Reading Maps : How to Analyze a Map* . 31 octobre 2017 [https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/](https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/){:target="_blank"}
 
 
 {:.table.border.table-sm.text-sm.text-bold-highlight}
