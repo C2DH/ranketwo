@@ -63,15 +63,15 @@ Vous pouvez élaborer votre propre liste de contrôle au fil de cette leçon, en
 
 ![Comment interpréter une carte historique](/assets/images/digital-maps/principes-lecture-carte.jpg "Comment interpréter une carte historique")
 
-Fig. 1 Comment interpréter une carte historique. Créé par l’équipe de Ranke.2. (SUr la base des principes énoncés dans Michelle LeBlanc, *Reading Maps : How to Analyze a Map* . 31 octobre 2017 [https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/](https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/){:target="_blank"}
+Fig. 1 Comment interpréter une carte historique. Créé par l’équipe de Ranke.2. (Sur la base des principes énoncés dans Michelle LeBlanc, *Reading Maps : How to Analyze a Map* . 31 octobre 2017 [https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/](https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/){:target="_blank"}
 
 
 {:.table.border.table-sm.text-sm.text-bold-highlight}
 | 1. PERSPECTIVE | 2. PUBLIC ET FINALITÉ | 3. CHOIX | 4. CONNAISSANCES ET ÉVOLUTION |
 |-------------------|--------------------------|----------------|---------------------------|
-| • Auteur de la carte (qui ? où ?) | • Utilité (à quoi sert-elle ?) | • Que montre-t-elle ? | • État des connaissances scientifiques à l’époque |
-| • Espace géographique (quelle étendue ?) | • Argument (quel message ?) | • Que manque-t-il ? | • Technologies disponibles |
-| • Projection |  | • Comment les informations sont-elles représentées ? |  |	 
+| Auteur de la carte (qui ? où ?) | Utilité (à quoi sert-elle ?) | Que montre-t-elle ? | État des connaissances scientifiques à l’époque |
+| Espace géographique (quelle étendue ?) | Argument (quel message ?) | Que manque-t-il ? | Technologies disponibles |
+| Projection |  | Comment les informations sont-elles représentées ? |  |	 
 
 
 ### Exemple
