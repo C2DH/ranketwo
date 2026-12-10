@@ -14,7 +14,7 @@ order: 3
 ---
 Dans les exercices précédents, nous avons principalement travaillé sur des cartes planes à deux dimensions. Au fil de l’histoire, différentes technologies ont transformé la représentation de l’espace : de la photographie aérienne aux cartes web interactives actuelles fondées sur des données numériques en réseau, chaque technologie offre de nouvelles possibilités, tout en introduisant de nouvelles limites et de nouveaux biais.
 
-Dans cet exercice, vous comparerez différentes formes de représentation spatiale et examinerez comment les technologies sur lesquelles elles reposent influencent ce qui devient visible, ce qui demeure caché et la manière dont les informations sont interprétées. En confrontant des cartes historiques, des photographies aériennes et des plateformes cartographiques numériques contemporaines, vous développerez une compréhension critique de la manière dont les cartes sont produites, dont elles transmettent des informations et dont les données numériques transforment les pratiques cartographiques.
+Dans cet exercice, vous comparerez différentes formes de représentation de l’espace et examinerez comment les technologies qui les sous-tendent influencent ce qui devient visible, ce qui reste invisible et la manière dont les informations sont interprétées. En confrontant des cartes historiques, des photographies aériennes et des plateformes cartographiques numériques contemporaines, vous développerez une compréhension critique de la production des cartes, de la transmission de l’information spatiale et de la manière dont les données numériques transforment les pratiques cartographiques.
 
 <!-- more -->
 
@@ -53,7 +53,7 @@ L’analyse de la photographie et sa comparaison avec les cartes topographiques 
 
 La comparaison des cartes topographiques et de la photographie aérienne met en évidence certaines différences, mais aussi les différences entre les connaissances dont disposaient les divers acteurs à un moment donné. Elle montre tout l’éventail des utilisations possibles de la photographie aérienne, qui constitue un complément précieux à la cartographie topographique. Les connaissances spécialisées des historiens sont souvent essentielles pour intégrer et mettre en relation tous ces éléments dans la visualisation et la représentation d’un lieu à une époque donnée.
 
-Pour obtenir davantage d’informations sur les bâtiments et les infrastructures, vous pouvez consulter l’[article de Wikipédia consacré à l’histoire de Fünfteichen et de Markstädt](https://en.wikipedia.org/wiki/Mi%C5%82oszyce){:target="_blank"}.
+Pour obtenir davantage d’informations sur les bâtiments et les infrastructures, vous pouvez consulter l’[article en anglais de Wikipédia consacré à l’histoire de Fünfteichen et de Markstädt](https://en.wikipedia.org/wiki/Mi%C5%82oszyce){:target="_blank"}.
 
 Vous trouverez également des informations sur l’usine d’armement située près de Jeltsch/Jelcz et sur les vestiges aujourd’hui presque invisibles de celle-ci dans [cet article en polonais](https://wposzukiwaniu.pl/bertha-werk-krupp-fabryka/){:target="_blank"}.
 
@@ -113,7 +113,7 @@ Enfin, choisissez au moins deux services cartographiques en ligne qui documenten
 <!-- section -->
 
 
-### Suggestions de lecture et de consultation
+### Suggestions de lecture/vidéos
 <!-- section-contents --> 
 
 *Photographie aérienne*
@@ -122,7 +122,7 @@ Un article consacré aux prisonniers, qui souligne l’importance de la photogra
 
 « Fünfteichen camp – Overview ». *Holocaust Matters*. Ressource pédagogique sur l’histoire de la Shoah. 18 mai 2017. Présentation reproduite avec l’aimable autorisation de l’Encyclopedia of Camps and Ghettos, 1933–1945 du United States Holocaust Memorial Museum. <https://www.holocaustmatters.org/fnfteichen-camp-overview/>{:target="_blank"}
 
-*Services cartographiques en ligne consacrés aux conflit* 
+*Services cartographiques en ligne consacrés aux conflits* 
 
 [War Watch](https://warwatch.ch/){:target="_blank"}
 
