@@ -97,6 +97,10 @@ Réfléchissez ensuite à la question suivante : ces contributions seraient-elle
 ### Suggestions de lectures/vidéos
 <!-- section-contents --> 
 
+Arnaud, Jean-Luc. « Nouvelles méthodes, nouveaux usages de la cartographie et de l'analyse spatiale en histoire ». Dans *Les historiens et l’informatique : un métier à réinventer*, edité par Genet Jean-Philippe; Zorzi Andrea. Ecole française de Rome, pp.199-220, 2011. [URL](https://shs.hal.science/halshs-01219083v1)
+
+Legris, Mathilde. « Comment on a fabriqué les cartes ». *Conflits*. 3 octobre 2026. [URL](https://www.revueconflits.com/histoire-comment-on-a-fabrique-les-cartes/)
+
 Volynskaya, Alina. « Chapter 1 : Traditional Archive, Knowledge Repository and the Digital » *(Chapitre 1 : Les archives traditionnelles, les répertoires de connaissances et le numérique)*. Publié dans *Digital Archives of Science: Revisiting the Vestiges of Knowledge-Making*, 23-37. De Gruyter Oldenbourg, 2026. [DOI](https://doi.org/10.1515/9783111729664-003){:target="_blank"}
 
 Salimi, Hamid, Somayeh Fadaei Nezhad Bahramjerdi, et Rana Tootoonchi. 2025. « The Role of Geographic Information Systems (GIS) in Participatory Conservation of Heritage Areas » [Le rôle des systèmes d’information géographique (SIG) dans la conservation participative des zones patrimoniales]. *Revue européenne de géographie* 16 (1):s1-s11. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.h.sal.1.11){:target="_blank"}
