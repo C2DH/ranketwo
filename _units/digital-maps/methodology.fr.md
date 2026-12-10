@@ -41,7 +41,7 @@ Comment lire une carte historique ? Compte tenu des aspects exposés ci-dessus, 
 
 1. Perspective
    - Cartographe : qui a créé la carte et où
-   - Champ couvert et échelle : qu’est-ce qui est représenté (une partie du monde, le monde entier, etc.)
+   - Champ couvert et échelle : qu’est-ce qui est décrit (une partie du monde, le monde entier, etc.)
    - Projection
 
 2. Public cible et objectif
@@ -61,9 +61,9 @@ Comment lire une carte historique ? Compte tenu des aspects exposés ci-dessus, 
 Vous pouvez élaborer votre propre liste de contrôle au fil de cette leçon, en y ajoutant des éléments ou en modifiant le cadre de base présenté ci-dessus. À l’issue de cet exercice, vous aurez constitué votre propre catalogue d’éléments cartographiques.
 
 
-![Comment interpréter une carte historique](/assets/images/digital-maps/historical-map-criticism-conceptual.jpg "Comment interpréter une carte historique")
+![Comment interpréter une carte historique](/assets/images/digital-maps/principes-lecture-carte.jpg "Comment interpréter une carte historique")
 
-Fig. 1 Comment interpréter une carte historique. Créé par l’équipe Ranke.2 à partir de Michelle LeBlanc, *Reading Maps : How to Analyze a Map* (Lire les cartes : comment analyser une carte). 31 octobre 2017 <https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/>{:target="_blank"}
+Fig. 1 Comment interpréter une carte historique. Créé par l’équipe de Ranke.2. (SUr la base des principes énoncés dans Michelle LeBlanc, *Reading Maps : How to Analyze a Map* . 31 octobre 2017 [https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/](https://web.archive.org/web/20230529030026/https://www.choices.edu/video/reading-maps-analyze-map/){:target="_blank"}
 
 
 {:.table.border.table-sm.text-sm.text-bold-highlight}
