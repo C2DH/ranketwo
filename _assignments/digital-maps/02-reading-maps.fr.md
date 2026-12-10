@@ -2,17 +2,19 @@
 layout: assignment
 unit: digital-maps 
 lang: fr
-title: "Apprendre à lire les récits que racontent les cartes"
+title: "Lire les récits que portent les cartes"
 cover:
 documents:
   - 
 tags:
 outcomes: 
-  -  Acquérir une culture cartographique permettant d’appliquer la critique des sources.
+  -  Appliquer la critique des sources aux cartes
 order: 2 
 ---
 
-Il est important de comprendre comment les étapes décrites dans la [section « Méthodologie »](#c-methodology.fr) s’appliquent à la critique des sources. Lors de l’analyse des cartes en tant que sources historiques, il convient de commencer par se poser des questions fondamentales, telles que : Qui a produit la carte et à quelle époque ? Dans quel but et pour qui ? Quel est le contenu de la carte ? Comment ce contenu est-il présenté ? Certaines de ces questions peuvent trouver une réponse dans les informations descriptives fournies avec les cartes, dans d’autres sources ou grâce à un examen attentif du contenu des cartes elles-mêmes. Il convient de garder à l’esprit que les créateurs des cartes, c’est-à-dire leurs auteurs, cartographes et éditeurs, doivent prendre des décisions lors de leur réalisation afin de sélectionner les caractéristiques, les objets ou les informations à représenter. Ils doivent également respecter des conventions en matière de conception cartographique, notamment les symboles et les styles élaborés au fil des siècles, en particulier depuis le XIXe siècle. Les cartes résultent donc d’une succession de décisions qui aboutissent à une représentation en deux ou trois dimensions d’éléments spécifiques de l’espace. Elles constituent ainsi un moyen de catégoriser, de systématiser, de mettre sur un même plan, de réduire et de stéréotyper les caractéristiques spatiales et les particularités des objets qu’elles représentent. Elles reposent sur une équivalence visuelle entre différentes manifestations d’un même phénomène, définies arbitrairement comme une norme ou un ensemble de caractéristiques. Le choix de la zone représentée sur une carte ainsi que la désignation de centres et de lieux périphériques sont donc étroitement liés.
+Il est important de comprendre comment les étapes décrites dans la [section « Méthodologie »](#c-methodology.fr) s’appliquent à la critique des sources. Lors de l’analyse des cartes en tant que sources historiques, il convient de commencer par se poser des questions fondamentales, telles que : Qui a produit la carte et à quelle époque ? Dans quel but et pour qui ? Quel est le contenu de la carte ? Comment ce contenu est-il présenté ? Certaines de ces questions peuvent trouver une réponse dans les informations descriptives fournies avec les cartes, dans d’autres sources ou grâce à un examen attentif du contenu des cartes elles-mêmes. 
+
+Il convient de garder à l’esprit que la réalisation d’une carte repose sur une série de choix concernant la sélection des caractéristiques, des objets ou des informations à représenter. Elle s’inscrit également dans des conventions de conception cartographique, notamment des symboles et des styles élaborés au fil des siècles, en particulier depuis le XIXe siècle. Les cartes résultent ainsi d’une succession de décisions qui aboutissent à une représentation en deux ou trois dimensions d’éléments spécifiques de l’espace. Elles constituent ainsi un moyen de catégoriser, de systématiser, de mettre sur un même plan, de réduire et de stéréotyper les caractéristiques spatiales et les particularités des objets qu’elles représentent. Elles reposent sur une équivalence visuelle entre différentes manifestations d’un même phénomène, définies arbitrairement comme une norme ou un ensemble de caractéristiques. Le choix de la zone représentée sur une carte ainsi que la désignation de centres et de lieux périphériques sont donc étroitement liés.
 
 Veuillez vous reporter à la [section « Méthodologie »](#c-methodology.fr) pour réaliser les exercices suivants.
 
@@ -25,9 +27,9 @@ Veuillez vous reporter à la [section « Méthodologie »](#c-methodology.fr) po
 
 Pour comprendre ce qu’est une projection cartographique et en quoi les déformations lui sont inhérentes, veuillez lire [l’introduction de l’article de Wikipédia](https://fr.wikipedia.org/wiki/Projection_cartographique){:target="_blank"}.
 
-Regardez ensuite la vidéo de six minutes intitulée [« Why All World Maps Are Wrong »](https://youtu.be/kIID5FDi2JQ){:target="_blank"} (Pourquoi toutes les cartes du monde sont fausses).
+Regardez ensuite la vidéo de six minutes qui préconise que [toutes les cartes du monde sont fausses](https://youtu.be/kIID5FDi2JQ){:target="_blank"} (vous pouvez activer les sous-titres en français).
 
-Testez différentes projections cartographiques. Consultez la page [Country Centered Map Projections](https://engaging-data.com/country-centered-map-projections/){:target="_blank"} (Projections cartographiques centrées sur un pays) et cliquez sur le pays dans lequel vous résidez actuellement. Essayez différentes projections cartographiques pour observer comment la représentation du pays change. Réfléchissez aux raisons pour lesquelles il existe différentes projections cartographiques. À quoi servent-elles ?
+Testez différentes projections cartographiques. Consultez la page [Country Centered Map Projections](https://engaging-data.com/country-centered-map-projections/){:target="_blank"} qui propose des pProjections cartographiques centrées sur un pays et cliquez sur le pays dans lequel vous résidez actuellement. Essayez différentes projections cartographiques pour observer comment la représentation du pays change. Réfléchissez aux raisons pour lesquelles il existe différentes projections cartographiques. À quoi servent-elles ?
 
 Pour en savoir plus sur les projections, vous pouvez poursuivre la lecture de l’article de Wikipédia.
 
@@ -39,7 +41,7 @@ Vous pouvez également consulter la [liste des projections](https://fr.wikipedia
 ### 2.b Comparer les perspectives | 30 mins
 <!-- section-contents -->
 
-L’analyse des cartes fait l’objet de nombreuses réflexions méthodologiques, généralement réunies sous l’appellation de « [cartographie critique](https://en.wikipedia.org/wiki/Critical_cartography){:target="_blank"} ». L’approche à adopter dépend largement du type de documents cartographiques étudiés et de la question de recherche. Malgré la diversité des outils d’analyse disponibles, de nombreux chercheurs privilégient les approches comparatives.
+L’analyse des cartes fait l’objet de nombreuses réflexions méthodologiques, généralement réunies sous l’appellation de « [cartographie critique](https://hal.science/halshs-05343132/){:target="_blank"} ». L’approche à adopter dépend largement du type de documents cartographiques étudiés et de la question de recherche. Malgré la diversité des outils d’analyse disponibles, de nombreux chercheurs privilégient les approches comparatives.
 
 Nous pouvons commencer par des questions simples : pourquoi une carte donnée représente-t-elle un élément d’une certaine manière, et pourquoi cet élément est-il représenté différemment sur une autre carte ? Progressivement, nous pouvons approfondir l’analyse de la carte et examiner les explications possibles de ces différences.
 
@@ -64,7 +66,7 @@ Après cette première étape, approfondissez l’analyse des détails cartograp
 
 *  Quel continent est placé au centre de chacune des cartes ? Les cartographes ont-ils choisi des projections cartographiques différentes ? Si oui, pourquoi ?
 
-L’examen détaillé des cartes et l’analyse comparative peuvent s’avérer assez difficiles, car nous ne disposons pas nécessairement des connaissances contextuelles nécessaires pour comprendre le processus de réalisation des cartes et les décisions prises par les cartographes. Il convient donc de procéder avec prudence lorsque nous commençons à interpréter les cartes et à formuler des hypothèses pour expliquer leur apparence et leur contenu. Lors de l’analyse d’une carte, il faut garder à l’esprit que ses auteurs, cartographes et éditeurs doivent prendre de nombreuses décisions au cours de sa réalisation, qu’elles soient implicites ou explicites, conscientes ou inconscientes. Les cartographes sélectionnent certains éléments parmi la multitude d’informations spatiales disponibles et se concentrent sur quelques-uns qu’ils souhaitent représenter visuellement. Des « langages » et des styles cartographiques spécifiques (symboles, couleurs, etc.) se sont développés au fil des siècles. Depuis le XIXe siècle, l’intensification des échanges internationaux entre cartographes et éditeurs a conduit à l’adoption de diverses conventions en matière de conception des cartes, notamment celle consistant à placer le nord géographique en haut de la carte.
+L’examen détaillé des cartes et l’analyse comparative peuvent s’avérer assez difficiles, car nous ne disposons pas nécessairement des connaissances contextuelles nécessaires pour comprendre le processus de réalisation des cartes et les décisions prises par les cartographes. Il convient donc de procéder avec prudence lorsque nous commençons à interpréter les cartes et à formuler des hypothèses pour expliquer leur apparence et leur contenu. Lors de l’analyse d’une carte, il faut garder à l’esprit que toute carte résulte de nombreux choix, qu’ils soient implicites ou explicites, conscients ou inconscients. Les cartographes sélectionnent certains éléments parmi la multitude d’informations spatiales disponibles et se concentrent sur quelques-uns qu’ils souhaitent représenter visuellement. Des « langages » et des styles cartographiques spécifiques (symboles, couleurs, etc.) se sont développés au fil des siècles. Depuis le XIXe siècle, de nombreuses conventions de conception cartographique se sont progressivement imposées à l’échelle internationale, notamment celle qui consiste à placer le nord géographique en haut de la carte.
 
 Examinez maintenant deux cartes de la Méditerranée présentées dans les figures 5 et 6 ci-dessous et consignez vos observations à la lumière de ce que vous avez appris précédemment.
 
@@ -75,13 +77,13 @@ Figure 5. « Petite carte d’Orient et de la Méditerranée » (1840), conserv�
 
 [[iiif mediterranean-without-borders "Sabine Réthoré, Méditerranée Sans Frontières, Mucem, Marseille, France. Licence Art Libre"]]
 
-Figure 6. « Méditerranée Sans Frontières » (2011) par l’artiste Sabine Réthoré, exposée au [Musée des civilisations de l’Europe et de la Méditerranée](https://mucem.org/){:target="_blank"}. La carte est librement accessible sur le site web de l’artiste, sous Licence Art Libre. Source : <http://sabine-rethore.net/fr/cartes/mediterraneesans.html>{:target="_blank"}
+Figure 6. « Méditerranée Sans Frontières » (2011) par l’artiste Sabine Réthoré, exposée au [Musée des civilisations de l’Europe et de la Méditerranée](https://mucem.org/){:target="_blank"}. La carte est librement accessible sur le site web de l’artiste, sous Licence Art Libre. Source : [SIte web de Sabine Rethoré](http://sabine-rethore.net/fr/cartes/mediterraneesans.html){:target="_blank"}
 
-Réfléchissez à la manière dont la production des cartes repose sur une succession de décisions et filtre, de ce fait, la réalité spatiale. Il est probable que le cartographe ait eu recours à des techniques particulières pour favoriser une interprétation spécifique de sa carte et prévenir les interprétations qu’il souhaitait éviter. Les cartes constituent un moyen de catégoriser, de systématiser, de mettre sur un même plan et de stéréotyper les caractéristiques spatiales et les particularités des objets qu’elles représentent.
+Réfléchissez à la manière dont la production des cartes repose sur une succession de décisions et filtre, de ce fait, la réalité spatiale. Il est probable que le/la cartographe ait eu recours à des techniques particulières pour favoriser une interprétation spécifique de sa carte et prévenir les interprétations qu’il/elle souhaitait éviter. Les cartes constituent un moyen de catégoriser, de systématiser, de mettre sur un même plan et de stéréotyper les caractéristiques spatiales et les particularités des objets qu’elles représentent.
 
 <!-- section -->
 
-### 2.c Mettre en lumière les choix, le public cible et les objectifs : imaginer les populations à travers les cartes | 45 mins
+### 2.c Révéler les choix et les intentions : les populations imaginées par les cartes | 45 mins
 <!-- section-contents -->
 
 *Par Peter Haslinger*
@@ -140,19 +142,17 @@ Après avoir servi à l’usage auquel elles étaient destinées, ces cartes ont
 
 *Par Christian Lotz*
 
-*Acquis d’apprentissage – Initiation aux cartes en tant que visualisations de données*
-
 Les cartes peuvent constituer un outil particulièrement efficace pour visualiser le pouvoir. Les entités politiques — royaumes, États-nations et empires — les ont utilisées pour délimiter leurs frontières, faire apparaître leurs ambitions territoriales ou démontrer leur influence. Les cartographes ont associé la sélection des données à des techniques de visualisation afin de mettre en évidence le pouvoir et l’influence et d’étayer des arguments. L’exemple suivant s’appuie sur deux cartes du monde qui présentent, sous des angles différents, l’influence de l’Empire britannique dans les années 1920 et 1930.
 
 #### Informations contextuelles et cartes
 
-La carte présentée à la figure 9 ci-dessous est extraite du « Chambers of Commerce Atlas », publié à Londres en 1928. Les [chambres de commerce](https://en.wikipedia.org/w/index.php?title=British_Chambers_of_Commerce&oldid=1270196576){:target="_blank"} comptent parmi les principales institutions britanniques chargées de faciliter les échanges commerciaux à l’échelle mondiale. Cet atlas s’adressait à un public britannique et, plus largement, à tous les lecteurs anglophones qui s’intéressaient aux routes commerciales, ainsi qu’à la répartition géographique des ressources naturelles et des capacités commerciales. La « carte générale de référence » utilise la couleur rose pour désigner les territoires liés à l’Empire britannique et au Commonwealth. Il s’agit d’une technique évidente (et colorée) pour mettre en évidence l’influence britannique dans le monde entier. Toutefois, la carte véhicule également des représentations culturelles dominantes propres à une puissance impériale, comme en témoigne l’emploi de certains noms de lieux : Bombay (en Inde) et Constantinople (en Turquie), par exemple, plutôt que Mumbai et İstanbul. Bien que ces anciens noms soient couramment employés en anglais pour désigner ces deux villes et qu’ils soient donc familiers au public britannique, leur utilisation suggère également un monde dans lequel le Royaume-Uni occupe une position dominante sur les plans culturel, financier et politique.
+La carte présentée à la figure 9 ci-dessous est extraite de l'Atlas de la Chambre de commerce britannique publié à Londres en 1928. Les [chambres de commerce](https://fr.wikipedia.org/wiki/Chambre_de_commerce_britannique){:target="_blank"} comptent parmi les principales institutions britanniques chargées de faciliter les échanges commerciaux à l’échelle mondiale. Cet atlas s’adressait à un public britannique et, plus largement, à tous les lecteurs anglophones qui s’intéressaient aux routes commerciales, ainsi qu’à la répartition géographique des ressources naturelles et des capacités commerciales. La « carte générale de référence » utilise la couleur rose pour désigner les territoires liés à l’Empire britannique et au Commonwealth. Il s’agit d’une technique évidente (et colorée) pour mettre en évidence l’influence britannique dans le monde entier. Toutefois, la carte véhicule également des représentations culturelles dominantes propres à une puissance impériale, comme en témoigne l’emploi de certains noms de lieux : Bombay (en Inde) et Constantinople (en Turquie), par exemple, plutôt que Mumbai et İstanbul. Bien que ces anciens noms soient couramment employés en anglais pour désigner ces deux villes et qu’ils soient donc familiers au public britannique, leur utilisation suggère également un monde dans lequel le Royaume-Uni occupe une position dominante sur les plans culturel, financier et politique.
 
 [[iiif chambers-of-commerce-1928-world-map "Chambers of Commerce Atlas, Carte générale de référence, 1928"]]
 
 Figure 9. « World – General Reference Map Showing Political Divisions » (Monde – Carte générale de référence présentant les divisions politiques). Dans *The Chambers of Commerce Atlas*, publié sous les auspices de l’Association des chambres de commerce britanniques : étude systématique du commerce mondial, des ressources économiques et des communications S.l. : George Philip & Son, ltd, 1928. Domaine public
 
-La carte présentée à la figure 10 ci-dessous, intitulée « Mouvements internationaux de capitaux », figure dans « Atlas of To-day and To-morrow », publié à Londres en 1938 par Alexander (Sándor) Radó. Cet atlas met en évidence les clivages provoqués par les conflits mondiaux du début du XXe siècle. La plupart des cartes de l’atlas sont en noir et blanc, même si certaines comportent également du rouge. Sur cette carte, des cercles et des flèches illustrent les volumes de capitaux transférés des grandes puissances vers d’autres régions du monde. La force visuelle de la carte tient aux flèches et aux lignes qui relient différentes parties du monde. Plusieurs interprétations sont possibles : Les lignes et les flèches illustrent-elles la rivalité entre l’Empire britannique et la puissance montante des États-Unis d’Amérique ? Ou la carte permet-elle de comparer visuellement les stratégies d’investissement : les capitaux britanniques sont investis à l’étranger, tandis que les capitaux français, par exemple, sont principalement dirigés vers les pays d’Europe centrale et orientale ? Ou ces lignes représentent-elles des tentacules symboliques qui s’étendent pour s’emparer de portions toujours plus vastes du monde ?
+La carte présentée à la figure 10 ci-dessous, intitulée « Mouvements internationaux de capitaux », figure dans « Atlas of To-day and To-morrow », publié à Londres en 1938 par Alexander (Sándor) Radó. Cet atlas met en évidence les clivages provoqués par les conflits mondiaux du début du XXe siècle. La plupart des cartes de l’atlas sont en noir et blanc, même si certaines comportent également du rouge. Sur cette carte, des cercles et des flèches illustrent les volumes de capitaux transférés des grandes puissances vers d’autres régions du monde. La force visuelle de la carte tient aux flèches et aux lignes qui relient différentes parties du monde. Plusieurs interprétations sont possibles. Les lignes et les flèches illustrent-elles la rivalité entre l’Empire britannique et la puissance montante des États-Unis d’Amérique ? Ou la carte permet-elle de comparer visuellement les stratégies d’investissement : les capitaux britanniques sont investis à l’étranger, tandis que les capitaux français, par exemple, sont principalement dirigés vers les pays d’Europe centrale et orientale ? Ou ces lignes représentent-elles des tentacules symboliques qui s’étendent pour s’emparer de portions toujours plus vastes du monde ?
 
 [[iiif international-movements-of-capital-1938 "A. Radó, Mouvements internationaux de capitaux, The Atlas of To-day and To-morrow, 1938. Domaine public"]]
 
@@ -160,9 +160,9 @@ Figure 10. Alexander Radó, « International Movements of Capital » (Mouvements
 
 Examinez les cartes en tenant compte des informations contextuelles présentées ci-dessus. Si vous avez besoin de renseignements supplémentaires sur le contexte dans lequel elles ont été créées, vous pouvez également effectuer vos propres recherches en ligne. Les articles Wikipédia consacrés aux créateurs des cartes peuvent vous aider à répondre aux questions ci-dessous :
 
-Contributeurs de Wikipédia, « British Chambers of Commerce », Wikipédia, l’encyclopédie libre, <https://en.wikipedia.org/w/index.php?title=British_Chambers_of_Commerce&oldid=1270196576>{:target="_blank"} (consulté le 17 février 2025).
+Contributeurs de Wikipédia, « British Chambers of Commerce », Wikipédia, l’encyclopédie libre, <https://en.wikipedia.org/wiki/British_Chambers_of_Commerce>{:target="_blank"} (consulté le 12 décembre 2026).
 
-Contributeurs de Wikipédia, « Alexander Radó », Wikipédia, l’encyclopédie libre, <https://fr.wikipedia.org/wiki/Alexandre_Rad%C3%B3>{:target="_blank"} (consulté le 17 février 2025).
+Contributeurs de Wikipédia, « Alexander Radó », Wikipédia, l’encyclopédie libre, <https://fr.wikipedia.org/wiki/Alexandre_Rad%C3%B3>{:target="_blank"} (consulté le 12 décembre 2026).
 
 
 Répondez ensuite aux questions suivantes pour chaque carte :
@@ -187,22 +187,24 @@ Choix
 
 La carte de Radó présentée dans la section 2.d se caractérise par une dynamique particulière qui la rapproche des visualisations interactives contemporaines, fondées sur la disponibilité de données numériques et de logiciels spécialisés. Toutefois, nous n’avons pas directement accès aux données utilisées par le créateur de la carte, car les technologies de l’époque ne le permettaient pas — à supposer même qu’il ait souhaité nous donner accès à son jeu de données.
 
-Pour approfondir cette question, consultez le site web [Our World in Data](https://ourworldindata.org/){:target="_blank"}. Consultez la page « [À propos](https://ourworldindata.org/about){:target="_blank"} » pour découvrir les objectifs de cette initiative et les personnes qui y contribuent.
+Pour approfondir cette question, consultez le site web [Our World in Data](https://ourworldindata.org/){:target="_blank"}. Pour découvrir les objectifs de cette initiative et les personnes qui y contribuent, consultez la page « [À propos](https://ourworldindata.org/about){:target="_blank"} » (en anglais).
 
-Choisissez une carte de votre choix. Nous utiliserons ici la carte du monde présentant le produit intérieur brut (PIB) par habitant pour l’année en cours : [PIB par habitant](https://ourworldindata.org/grapher/gdp-per-capita-worldbank){:target="_blank"}.
+Choisissez une carte de votre choix. Nous utiliserons ici la carte du monde présentant le produit intérieur brut (PIB) par habitant pour l’année 2025 : [PIB par habitant](https://ourworldindata.org/grapher/gdp-per-capita-worldbank){:target="_blank"}.
 
 * Quels types de visualisations sont accessibles en dehors de la carte ? Conseil : utilisez le tableau situé en haut de la carte pour accéder aux différentes visualisations.
-*	Avez-vous accès aux données utilisées par le ou les créateurs de la carte ?
+*	Avez-vous accès aux données utilisées pour la création de la carte ?
 *	Pouvez-vous retracer l’origine des données ? Pouvez-vous contextualiser les visualisations en appliquant la critique des sources ?
 *	Quels autres éléments ou renseignements vous semblent intéressants ?
 
 
 <!-- section -->
 
-### Suggestions de lecture et de consultation
+### Suggestions de lectures/vidéos
 <!-- section-contents --> 
 
-Archves nationales. « Analyser une carte ». 15 août 2016. <https://www.archives.gov/education/lessons/worksheets/analyze-a-map-intermediate>{:target="_blank"}.
+Binois, Grégoire., et al. « Cartes et usages des cartes : Pour une analyse historienne de sources géographiques ». *Hypothèses*, 2016/1 19, 2016. p.17-25. [DOI](https://doi.org/10.3917/hyp.151.0017) 
+
+National Archives. « Analyze a Map ». 15 août 2016. <https://www.archives.gov/education/lessons/worksheets/analyze-a-map-intermediate>{:target="_blank"}.
 
 Górny, Maciej. *Drawing fatherlands. Geographers and borders in inter-war Europe* (Dessiner les patries : géographes et frontières dans l’Europe de l’entre-deux-guerres). Leiden : Brill 2022
 
@@ -210,6 +212,6 @@ Seegle, Steven. *Map men. Transnational lives and deaths of geographers in the m
 
 Haslinger, Peter. National Geopolitics in Habsburg Central Europe. Imperial and Post-Imperial Perspectives on Hungary and Poland, 1890-1930 (Géopolitique nationale en Europe centrale des Habsbourg : perspectives impériales et postimpériales sur la Hongrie et la Pologne,1890-1930). Dans Jan Arend (éds): *Science and Empire in Eastern Europe. Imperial Russia and the Habsburg Monarchy in the 19th Century* (Science et empire en Europe de l’Est : la Russie impériale et la monarchie des Habsbourg au XIXe siècle). Göttingen : Vandenhoeck & Ruprecht, 2020: 205-236
 
-Osowska, Anna, et Dariusz Przybytek. Cartes thématiques dans l’Atlas géographique et statistique de la Pologne d’Eugeniusz Romer (1916) : perspectives historique et méthodologique (à l’occasion du centenaire de sa publication). *Polish Cartographical Review*, vol. 48, nº 2, 2016, Sciendo. 77-86. DOI. <https://doi.org/10.1515/pcr-2016-0007>{:target="_blank"}
+Osowska, Anna, et Dariusz Przybytek. « Thematic maps in Eugeniusz Romer’s Geographical and Statistical Atlas of Poland from 1916 – the historical and methodological perspective (on the 100-year anniversary of the publication) ». *Polish Cartographical Review*, vol. 48, nº 2, 2016, Sciendo. 77-86. DOI. <https://doi.org/10.1515/pcr-2016-0007>{:target="_blank"}
 
 <!-- briefing-teacher -->
