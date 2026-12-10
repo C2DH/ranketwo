@@ -75,7 +75,7 @@ Fig. 1 Comment interpréter une carte historique. Créé par l’équipe de Rank
 
 
 ### Exemple
-Si vous souhaitez voir comment les principes exposés ci-dessus sont appliqués à l’analyse de cartes historiques, regardez cette vidéo consacrée à l’analyse d’une carte de l’Afrique datant du XVIIe siècle[SC2.1] : [Burns Library: « How to Read a Historical Map » 1886](https://youtu.be/1jY_6mRIPag){:target="_blank"} [Comment lire une carte historique], (6 min 06 s).
+Si vous souhaitez voir comment les principes exposés ci-dessus sont appliqués à l’analyse de cartes historiques, regardez cette vidéo consacrée à l’analyse d’une carte de l’Afrique datant du XVIIe siècle : [Burns Library: « How to Read a Historical Map » 1886](https://youtu.be/1jY_6mRIPag){:target="_blank"} [Comment lire une carte historique], (6 min 06 s).
 
 *Note de l’éditrice :*
 Les principes de la grille d’interprétation ci-dessus s’inspirent de :
