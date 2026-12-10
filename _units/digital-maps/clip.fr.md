@@ -9,7 +9,7 @@ iframe: digital-maps-french
 
 {: .headsup}
 
-Une animation vidéo proposant une brève introduction aux cartes numériques et expliquant pourquoi elles présentent un intérêt pour les historiens.
+Une animation vidéo proposant une brève introduction aux cartes numériques et expliquant pourquoi elles présentent un intérêt pour les historiens et les historiennes.
 
 Créée par [Lars Schönfelder](https://lars-schoenfelder.de/){:target="_blank"}.  
 
