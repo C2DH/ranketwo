@@ -13,7 +13,7 @@ outcomes:
   - Repérer les différentes formes de participation collaborative à la description archivistique des cartes
 order: 1
 ---
-À l’ère numérique, l’accès aux cartes est plus facile que jamais. Les vastes opérations de numérisation menées par les bibliothèques et les archives ont considérablement facilité l’accès aux cartes en ligne. Les bibliothèques numériques et les répertoires en ligne proposent de nombreuses sources cartographiques. Toutefois, toutes les cartes ne sont pas librement accessibles et des disparités peuvent exister en ce qui concerne la qualité de la numérisation, les fonctionnalités techniques et les informations complémentaires fournies pour chaque carte. Ces différences peuvent s’expliquer par les objectifs poursuivis ou les conditions dans lesquelles les archives ont été constituées, les moyens de financement disponibles ou encore le degré d’investissement des communautés concernées.
+À l’ère numérique, l’accès aux cartes est plus facile que jamais. Les vastes opérations de numérisation menées par les bibliothèques et les archives ont considérablement élargi l’accès aux collections cartographiques en ligne. De nombreux répertoires et plateformes numériques mettent ainsi à disposition une grande variété de sources cartographiques. Toutefois, toutes les cartes ne sont pas librement accessibles, et des différences importantes peuvent exister quant à la qualité de la numérisation, aux fonctionnalités techniques offertes ou aux informations contextuelles fournies. Ces disparités peuvent s’expliquer par les objectifs des institutions concernées, les conditions dans lesquelles les collections ont été constituées, les ressources financières disponibles ou encore le degré d’investissement des communautés qui les entretiennent.
 
 <!-- more -->
 
@@ -22,9 +22,9 @@ order: 1
 ### 1.a Consulter les archives cartographiques numériques | 15 mins  
 <!-- section-contents -->
  
-Chaque bibliothèque en ligne présente des avantages et des inconvénients, qui varient en fonction de l’utilisation prévue des ressources et de la ou des questions de recherche étudiées. Pour certains projets, une carte simple donnant une vue d’ensemble d’une région donnée peut suffire. D’autres projets peuvent nécessiter des cartes à très grande échelle, accompagnées d’informations détaillées sur leur date de réalisation, leur éditeur, etc. Dans tous les cas, les informations fournies par un répertoire cartographique doivent permettre aux historiens d’établir avec certitude la provenance de la carte et de déterminer quelles ressources sont disponibles.
+Chaque répertoire cartographique en ligne présente des avantages et des limites, qui varient selon l'usage envisagé des ressources et les questions de recherche étudiées. Pour certains projets, une carte offrant une vue d'ensemble d'une région peut suffire. D'autres nécessitent des cartes à grande échelle, accompagnées d'informations détaillées sur leur date de réalisation, leur auteur, leur éditeur ou leur provenance. Dans tous les cas, les informations fournies par un répertoire cartographique doivent permettre aux historiens et historiennes d'établir l'origine de la carte et d'identifier les ressources disponibles.
 
-La liste suivante présente une sélection de bibliothèques cartographiques en ligne susceptibles d’intéresser les historiens. Il en existe bien d’autres, mais nous pouvons commencer notre examen par celles-ci :
+La liste suivante présente une sélection de répertoires cartographiques en ligne susceptibles d'intéresser les historiens et historiennes. Il en existe bien d'autres, mais ces exemples offrent un point de départ pour explorer les ressources cartographiques accessibles dans les environnements numériques.
 
 
 [OldMapsOnline](https://www.oldmapsonline.org/){:target="_blank"}
@@ -75,13 +75,13 @@ Réfléchissez ensuite aux questions suivantes :
 
 ### 1.c Les archives cartographiques collaboratives | 15 mins
 <!-- section-contents -->
-Au moins deux des sites web suivants, [OldMapsOnline](https://www.oldmapsonline.org/){:target="_blank"} et [Virtuelles Kartenforum](https://kartenforum.slub-dresden.de/en){:target="_blank"}, font appel à la participation active de contributeurs volontaires qui ne font pas partie de l’institution ou de l’équipe chargée de gérer le répertoire cartographique.
+Au moins deux des sites web suivants, [OldMapsOnline](https://www.oldmapsonline.org/){:target="_blank"} et [Virtuelles Kartenforum](https://kartenforum.slub-dresden.de/en){:target="_blank"}, font appel à la participation active de contributeurs et contributrices volontaires qui ne font pas partie de l’institution ou de l’équipe chargée de gérer le répertoire cartographique.
 > Conseil : pour trouver ces informations, consultez les pages « À propos » ou « Communauté ».
 
 Étudiez ces deux répertoires en vous appuyant sur les questions suivantes :
-1. Que demande-t-on aux contributeurs volontaires de faire ? Quel est l’objectif de leur participation ?
+1. Que demande-t-on aux contributeurs et contributrices volontaires de faire ? Quel est l’objectif de leur participation ?
 
-2. Comment les contributeurs bénévoles participent-ils concrètement ? Que doivent-ils faire pour pouvoir contribuer ? Le site web comporte-t-il des rubriques spécifiquement consacrées à cet aspect collaboratif ?
+2. Comment les contributeurs et contributrices bénévoles participent-ils concrètement ? Que doivent-ils faire pour pouvoir contribuer ? Le site web comporte-t-il des rubriques spécifiquement consacrées à cet aspect collaboratif ?
 
 3. Les contributeurs bénévoles doivent-ils respecter des consignes précises ou chacun peut-il contribuer librement, à sa manière ?
 
@@ -94,7 +94,7 @@ Réfléchissez ensuite à la question suivante : ces contributions seraient-elle
 
 <!-- section -->
 
-### Suggestions de lecture et de consultation
+### Suggestions de lectures/vidéos
 <!-- section-contents --> 
 
 Volynskaya, Alina. « Chapter 1 : Traditional Archive, Knowledge Repository and the Digital » (Chapitre 1 : Les archives traditionnelles, les répertoires de connaissances et le numérique). Publié dans *Digital Archives of Science: Revisiting the Vestiges of Knowledge-Making*, 23-37. De Gruyter Oldenbourg, 2026. [DOI](https://doi.org/10.1515/9783111729664-003){:target="_blank"}
