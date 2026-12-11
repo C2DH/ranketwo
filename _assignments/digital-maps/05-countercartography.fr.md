@@ -45,7 +45,7 @@ Examinez la version archivée du site web [Remapping Zurich](https://web.archive
 
 <!-- section -->
 
-### 5.c Prendre en compte les circonstances contextuelles dans le processus cartographique | 15 mins
+### 5.c Plonger dans le contexte de production d’une carte | 15 mins
 <!-- section-contents -->
 
 Dessinez à la main, sur une feuille de papier ou sur une tablette, deux cartes représentant votre trajet quotidien vers l’école, l’université, votre lieu de travail, un lieu de loisirs ou une autre destination similaire. La première carte doit représenter le trajet que vous effectuez le matin, par une journée chaude et ensoleillée, lorsque tout se déroule comme prévu. La seconde doit illustrer votre trajet de retour, lorsqu’il fait sombre, froid et pluvieux et qu’un imprévu survient : une grève des trains, un embouteillage, une crevaison à vélo, la nécessité d’aller chercher votre enfant plus tôt à la crèche, l’oubli de vos clés, etc.
