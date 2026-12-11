@@ -2,7 +2,7 @@
 layout: assignment
 unit: digital-maps 
 lang: fr
-title: "Les jeux de données comme cartes : explorer les systèmes d’information géographique (SIG) historiques"
+title: "Les jeux de données comme cartes : explorer les SIG historiques"
 cover:
 documents:
   - 
@@ -12,7 +12,7 @@ outcomes:
   - Étudier de manière critique l’histoire locale à l’aide de données géospatiales, en appliquant les principes de la critique historique des données.
 order: 4
 ---
-Les systèmes d’information géographique, ci-après dénommés « SIG », ne sont pas à proprement parler des cartes. Un [SIG](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27information_g%C3%A9ographique){:target="_blank"} est un système informatique qui permet d’afficher des données sur une zone [géoréférencée](https://fr.wikipedia.org/wiki/G%C3%A9or%C3%A9f%C3%A9rencement){:target="_blank"} et de produire ainsi une carte numérique associée à des [coordonnées géographiques](https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_g%C3%A9ographiques){:target="_blank"}. Autrement dit, un SIG permet de créer numériquement une carte représentant une zone dont les coordonnées géographiques indiquent les positions exactes sur la Terre, exprimées mathématiquement à des fins d’analyse. En affichant également des données (par exemple, le nombre d’habitants par quartier dans une ville), il est possible de déterminer les éventuelles configurations spatiales ou de présenter les résultats de recherches analytiques antérieures.
+Les [systèmes d’information géographique](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27information_g%C3%A9ographique){:target="_blank"}, ci-après dénommés SIG, ne sont pas à proprement parler des cartes. Un SIG est un système informatique qui permet d’afficher des données sur une zone [géoréférencée](https://fr.wikipedia.org/wiki/G%C3%A9or%C3%A9f%C3%A9rencement){:target="_blank"} et de produire ainsi une carte numérique associée à des [coordonnées géographiques](https://fr.wikipedia.org/wiki/Coordonn%C3%A9es_g%C3%A9ographiques){:target="_blank"}. Autrement dit, un SIG permet de créer numériquement une carte représentant une zone dont les coordonnées géographiques indiquent les positions exactes sur la Terre, exprimées mathématiquement à des fins d’analyse. En affichant également des données (par exemple, le nombre d’habitants par quartier dans une ville), il est possible de déterminer les éventuelles configurations spatiales ou de présenter les résultats de recherches analytiques antérieures.
 
 Un SIG permet de superposer des couches d’information. Imaginez des feuilles transparentes superposées : la première couche présente un fond de carte, la suivante peut représenter les routes, une autre les cours d’eau et une autre encore indiquer les lieux où se sont produits certains événements historiques. Chaque couche contient différents types de données que vous pouvez afficher ou masquer afin de faire apparaître des configurations et des liens. En tant qu’historiens, nous pouvons superposer différentes sources historiques, par exemple des données de recensement, des routes commerciales ou des frontières nationales, et analyser les évolutions spatiales au fil du temps ou découvrir des liens qui ne sont pas évidents à la lecture d’autres types de sources.
 
@@ -42,25 +42,25 @@ Comparez maintenant cette expérience à votre utilisation quotidienne de Google
 
 <!-- section -->
 
-### 4.b Qu’y a-t-il dans un nom ? Les noms de rues, reflets de l’histoire locale | 60 mins
+### 4.b Des noms de rues qui en disent long sur l'histoire locale | 60 mins
 <!-- section-contents -->
 
 *Par Werner Tschacher et Stefan Krebs*
 
 
-*Cet exercice s’appuie sur un [dossier pédagogique](https://minett-stories.lu/media/pdf/education/street-names-dossier-en.pdf){:target="_blank"} élaboré pour l’exposition en ligne [« Minett Stories »](https://minett-stories.lu/fr/){:target="_blank"}, dans le cadre du projet de recherche « Remixing Industrial Pasts in the Digital Ages » (Réinterpréter les passés industriels à l’ère numérique), mené avec le soutien d’Esch2022 asbl entre 2019 et 2023 au Centre d'histoire contemporaine et numérique (C2DH) de l’université du Luxembourg. Cet exercice peut être adapté à d’autres contextes nationaux ou locaux pour lesquels des données géospatiales sont disponibles.*
+*Cet exercice s’appuie sur un [dossier pédagogique](https://minett-stories.lu/media/pdf/education/street-names-dossier-fr.pdf){:target="_blank"} élaboré pour l’exposition en ligne [« Minett Stories »](https://minett-stories.lu/fr/){:target="_blank"}, dans le cadre du projet de recherche « Remixer les passés industriels à l’ère numérique », réalisé avec le soutien d’Esch2022 asbl entre 2019 et 2023 au Luxembourg Centre for Contemporary and Digital History (C²DH) de l’université du Luxembourg. Cet exercice peut être adapté à d’autres contextes nationaux ou locaux pour lesquels des données géospatiales sont disponibles.*
 
 #### Contexte historique : examiner les noms de lieux dans le sud du Luxembourg 
 
 Le paysage et les noms de lieux jouent un rôle important en tant que repères de l’identité régionale. Dans le sud du Luxembourg, les noms de lieux ont changé à plusieurs reprises au gré de la transformation industrielle du paysage. Avant l’industrialisation, toute la région méridionale du Luxembourg faisait partie d’un territoire plus vaste traditionnellement appelé « Gutland », en raison de la fertilité de ses sols. Lorsque cette région est entrée dans l’ère industrielle, vers 1850, le paysage a d’abord changé, puis les noms de lieux ont évolué à leur tour. À mesure que l’extraction du minerai de fer s’intensifiait, l’exploitation minière à ciel ouvert et les travaux souterrains dans les carrières faisaient apparaître, en de plus en plus d’endroits du paysage verdoyant, la couleur rouge-brun du minerai de fer appelé « minette ».
 
-L’industrialisation a profondément bouleversé le territoire, entraînant le déboisement de certaines zones pour y aménager des sites de production. Des sources contemporaines attestent que de nouveaux noms régionaux — « Minett » et « Rote Erde » (terre rouge) — sont apparus après le milieu du XIXe siècle pour évoquer les activités d’extraction du minerai de minette. Le mot français « minette » désigne littéralement une petite mine ou un petit filon, en référence à la faible teneur en fer du minerai. Ainsi, les changements successifs de nom de la région aujourd’hui appelée « Minett » reflètent le développement industriel de ce territoire (<https://minett-stories.lu/fr/story/naming-and-renaming-of-the-luxembourg-southern-region>{:target="_blank"})
+L’industrialisation a profondément bouleversé le territoire, entraînant le déboisement de certaines zones pour y aménager des sites de production. Des sources contemporaines attestent que de nouveaux noms régionaux — « Minett » et « Rote Erde » (terre rouge) — sont apparus après le milieu du XIXe siècle pour évoquer les activités d’extraction du minerai de minette. Le mot français « minette » désigne littéralement une petite mine ou un petit filon, en référence à la faible teneur en fer du minerai. Ainsi, [les changements successifs de nom de la région aujourd’hui appelée « Minett » reflètent le développement industriel de ce territoire](https://minett-stories.lu/fr/story/naming-and-renaming-of-the-luxembourg-southern-region){:target="_blank"})
 
 Examinons les traces de cet héritage historique dans la deuxième agglomération urbaine du Luxembourg, [Esch-sur-Alzette](https://fr.wikipedia.org/wiki/Esch-sur-Alzette){:target="_blank"}. Cette ville était le centre traditionnel de la région de Minett. Au XXe siècle, elle était souvent surnommée la « Métropole du fer » ou la « rote Stadt » (ville rouge).
 
 #### Consignes
 
-Pour cet exercice, vous utiliserez le [géoportail national officiel du Luxembourg](https://www.geoportail.lu/fr/){:target="_blank"}, un [portail web conçu par les pouvoirs publics pour collecter, décrire et présenter des données géospatiales](https://en.wikipedia.org/wiki/Geoportal){:target="_blank"}. Les géoportails sont des ressources essentielles pour trouver des données géospatiales de qualité : imaginez-les comme des bibliothèques qui vous permettent de travailler avec ce type de données.
+Pour cet exercice, vous utiliserez le [géoportail national officiel du Luxembourg](https://www.geoportail.lu/fr/){:target="_blank"}, un portail web conçu par les pouvoirs publics pour collecter, décrire et présenter des données géospatiales. Les [géoportails](https://en.wikipedia.org/wiki/Geoportal){:target="_blank"} sont des ressources essentielles pour trouver des données géospatiales de qualité : imaginez-les comme des bibliothèques qui vous permettent de travailler avec ce type de données.
 
 Consultez la [liste des rues d’Esch-sur-Alzette](https://map.geoportail.lu/addresses/Esch-sur-Alzette/?lang=fr){:target="_blank"} pour obtenir une liste exhaustive de tous les noms de rues de la ville. Recherchez ensuite ceux qui sont liés à l’industrie. Il en existe plusieurs, certains faisant référence à des notions générales (par exemple, rue de l’Acier, rue de l’Industrie, rue de l’Usine), d’autres à d’anciennes usines sidérurgiques et mines (par exemple, An der Schmelz, avenue des Hauts-Fourneaux, Ennert den Héichiewen, rue des Mines), aux professions industrielles (par exemple, avenue des Sidérurgistes, rue des Fondeurs, rue des Mineurs) ou encore aux noms d’inventeurs et d’industriels (par exemple, rue Henry Bessemer, place Norbert Metz, rue Émile Mayrisch, rue Léon Metz, rue Sidney Thomas). Tous ces noms renvoient aux multiples facettes de l’histoire industrielle de la région du Minett et de son centre, Esch-sur-Alzette. Il en va de même pour d’autres villes et localités du sud du Luxembourg, telles que Pétange, Differdange, Dudelange, Bettembourg et Rumelange.
 
@@ -72,9 +72,9 @@ Effectuez des recherches en ligne afin de recueillir des informations et des pho
 
 Enfin, vous pouvez effectuer un travail de terrain : rendez-vous dans les rues que vous avez relevées afin de vous familiariser avec les lieux et leurs environs. Vérifiez s’il subsiste des traces visibles du passé historique auquel ces rues doivent leur nom : architecture, monuments, vestiges d’activités anciennes, etc. Si vous en trouvez, prenez-les en photo avec votre téléphone ; sinon, photographiez les plaques de rue.
 
-Vous disposez maintenant de suffisamment d’informations pour les relier à des données géospatiales et créer votre propre carte ! Vous pouvez simplement créer une carte en ajoutant des repères correspondant aux noms des rues liées au passé industriel d’Esch-sur-Alzette. Vous pouvez également aller plus loin en intégrant les photos prises lors de votre travail de terrain. Vous aurez ainsi créé une nouvelle couche d’information que vous pourrez intégrer à un service facile à utiliser, comme [Google Maps](https://www.google.fr/maps/d/){:target="_blank"}, ou à un service libre comme [uMap](https://umap.openstreetmap.fr/){:target="_blank"}.
+Vous disposez maintenant de suffisamment d’informations pour les relier à des données géospatiales et créer votre propre carte ! Vous pouvez simplement créer une carte en ajoutant des repères correspondant aux noms des rues liées au passé industriel d’Esch-sur-Alzette. Vous pouvez également aller plus loin en intégrant les photos prises lors de votre travail de terrain. Vous aurez ainsi créé une nouvelle couche d’information que vous pourrez intégrer à un service facile à utiliser, comme [Google Maps](https://www.google.com/maps/about/mymaps/){:target="_blank"}, ou à un service libre comme [uMap](https://umap.openstreetmap.fr/){:target="_blank"}.
 
-Pour utiliser Google Maps, veuillez consulter les instructions disponibles dans l’ouvrage de Clifford, Jim, Josh MacFadyen, et Daniel Macfarlane. « Intro to Google Maps and Google Earth ». *Programming Historian 2* (2013), <https://doi.org/10.46430/phen0028>{:target="_blank"}
+Pour utiliser Google Maps, veuillez consulter le tutoriel de Clifford, Jim, Josh MacFadyen, et Daniel Macfarlane. « Intro to Google Maps and Google Earth ». *Programming Historian 2* (2013), [DOI](https://doi.org/10.46430/phen0028){:target="_blank"}
 
 Pour utiliser uMap, veuillez suivre les instructions proposées dans [ce tutoriel](https://youtu.be/sfyw8fJOIJY){:target="_blank"}.
 
@@ -87,29 +87,29 @@ Si vous publiez votre carte, veuillez [nous contacter](mailto:ranke2@uni.lu) afi
 
 *Par Christian Lotz*
 
-Cet exercice ne vise pas à présenter les SIG et les logiciels de cartographie, car de telles ressources sont déjà disponibles en ligne (voir les suggestions de lecture ci-dessous). Il porte plutôt sur la manière dont les historiens peuvent évaluer de façon critique les jeux de données SIG disponibles et les cartes réalisées à partir de ces données.
+Cet exercice ne vise pas à présenter les SIG et les logiciels de cartographie, car de telles ressources sont déjà disponibles en ligne (voir les suggestions de lecture ci-dessous). Il porte plutôt sur la manière dont les historiens et les historiennes peuvent évaluer de façon critique les jeux de données SIG disponibles et les cartes réalisées à partir de ces données.
 
 En termes simples, les données SIG, regroupées dans des fichiers appelés [geopackages](https://fr.wikipedia.org/wiki/Geopackage){:target="_blank"}, comprennent des données spatiales, des données attributaires et des métadonnées. Les données spatiales sont nécessaires pour représenter l’espace auquel la carte est consacrée, tandis que les données attributaires servent à décrire cet espace au moyen de diverses caractéristiques, en fonction du point de vue adopté ou de l’objectif poursuivi par la carte. Ces données constituent les différentes couches de la carte. Enfin, les métadonnées fournissent des informations descriptives et techniques sur les deux autres types de données. Une fois importées dans une application SIG, ces données permettent de créer les couches de la carte, que nous avons précédemment imaginées comme des feuilles contenant différentes informations et superposées à une carte.
 
-Les données SIG sont disponibles dans différents dépôts, tels que la bibliothèque de données géospatiales de Harvard ([Harvard-GIS](https://library.harvard.edu/services-tools/harvard-geospatial-library){:target="_blank"}), spécialisée dans les données géospatiales. Elles peuvent également être consultées dans des dépôts scientifiques qui ne sont pas nécessairement spécialisés dans les données géospatiales, ou dans des répertoires centralisés où les pouvoirs publics permettent la publication de jeux de données ouverts. Les historiens et les autres utilisateurs peuvent télécharger des geopackages depuis ces répertoires pour les exploiter avec le logiciel de leur choix, ou créer leurs propres jeux de données et contribuer à ces ressources.
+Les données SIG sont disponibles dans différents dépôts, tels que la bibliothèque de données géospatiales de Harvard ([Harvard-GIS](https://library.harvard.edu/services-tools/harvard-geospatial-library){:target="_blank"}), spécialisée dans les données géospatiales. Elles peuvent également être consultées dans des dépôts scientifiques non spécialisés ou dans des répertoires centralisés où les pouvoirs publics mettent à disposition des jeux de données ouverts. Il est possible d’y télécharger des géopackages pour les exploiter avec différents logiciels, mais aussi d’y déposer et de partager de nouveaux jeux de données.
 
-Pour procéder à une critique des sources numériques, nous devons nous poser les questions suivantes :
+Pour procéder à une critique des sources, nous devons nous poser les questions suivantes :
 
 * Quelle est l’origine des données utilisées pour créer le jeu de données ?
-* Comment les auteurs du jeu de données ont-ils transformé les informations d’origine en données ? Quelles catégories ont-ils privilégiées lors de cette transformation ?
+* Comment les informations d’origine ont-elles été converties en données ? Quels choix de catégorisation ont été effectués au cours de ce processus ?
 * Quels éléments techniques et quel environnement ont pu influer sur la création du jeu de données ?
 
-Des métadonnées de qualité et une documentation détaillée sont indispensables pour évaluer les jeux de données. Parfois, les informations relatives à ces jeux de données sont présentées dans des publications scientifiques spécifiques, appelées data papers (articles évalués par les pairs qui décrivent un jeu de données).
+Des métadonnées de qualité et une documentation détaillée sont indispensables pour évaluer les jeux de données. Parfois, les informations sur ces jeux de données sont présentées dans des publications scientifiques spécifiques, appelées data papers (articles évalués par les pairs qui décrivent un jeu de données).
 
 Examinons de plus près deux jeux de données importés et ouverts dans le logiciel QGIS, présentés dans les deux captures d’écran ci-dessous.
 
-La capture d’écran ci-dessous (figure) montre un jeu de données relatif au royaume de Pologne, qui faisait partie de l’Empire russe au début du XIXe siècle. Ce jeu de données provient du [projet Imperiia](https://imperiia.omeka.fas.harvard.edu/){:target="_blank"}, dirigé par la chercheuse Kelly O’Neill à l’université Harvard, qui a créé des jeux de données consacrés aux frontières administratives de l’Empire russe. Les auteurs du jeu de données décrivent la préparation des données ainsi que les sources dont ils ont extrait les informations relatives aux frontières. Pour chaque entité administrative, le nom est indiqué en russe, à la fois en alphabet cyrillique et en translittération latine.
+La capture d’écran ci-dessous (figure 18) montre un jeu de données relatif au royaume de Pologne, qui faisait partie de l’Empire russe au début du XIXe siècle. Ce jeu de données provient du [projet Imperiia](https://imperiia.omeka.fas.harvard.edu/){:target="_blank"}, dirigé par la chercheuse Kelly O’Neill à l’université Harvard, qui a créé des jeux de données consacrés aux frontières administratives de l’Empire russe. Les auteurs du jeu de données décrivent la préparation des données ainsi que les sources dont ils ont extrait les informations relatives aux frontières. Pour chaque entité administrative, le nom est indiqué en russe, à la fois en alphabet cyrillique et en translittération latine.
 
 [[iiif abb-5-1-qgis-imperiia-project-02 "Visualisation d’un jeu de données historiques dans QGIS, projet Imperiia – le royaume de Pologne au sein de l’Empire russe au XIXe siècle"]]
 
 Figure 18. Visualisation d’un jeu de données historiques dans QGIS, projet Imperiia – le royaume de Pologne au sein de l’Empire russe au XIXe siècle.
 
-Référence du jeu de données : O’Neill, Kelly. 2016. « Administrative Boundaries of the Russian Empire (1820s): Provinces (Oblasti). » [Frontières administratives de l’Empire russe (années 1820) : provinces (oblasts)] Harvard Dataverse. <https://doi.org/doi:10.7910/DVN/5LUP5S>{:target="_blank"}.
+Référence du jeu de données : O’Neill, Kelly. 2016. « Administrative Boundaries of the Russian Empire (1820s): Provinces (Oblasti) ». Harvard Dataverse. [DOI](https://doi.org/doi:10.7910/DVN/5LUP5S){:target="_blank"}.
 
 La capture d’écran suivante présente un jeu de données relatif aux frontières issues des partages de la Pologne. Ce jeu de données a été créé par Christopher Winters, de l’université de Chicago. La quantité d’informations complémentaires fournies est très différente de celle du jeu de données précédent. Alors que le projet Imperiia indique les sources utilisées pour constituer le jeu de données, aucune source n’est mentionnée dans celui de Winters. L’absence de sources ne signifie pas que le jeu de données est erroné ni que la ligne de frontière représentée est incorrecte. Toutefois, du point de vue d’un historien, il est beaucoup plus difficile d’exploiter des documents qui ne fournissent aucune information sur leur origine.
 
@@ -117,20 +117,26 @@ La capture d’écran suivante présente un jeu de données relatif aux frontiè
 
 Figure 19. Visualisation des frontières historiques de la Pologne à partir de jeux de données élaborés par l’historien Christopher Winters, réalisée dans QGIS – le royaume de Pologne au sein de l’Empire russe au XIXe siècle.
 
-Référence du jeu de données : Brown, Sam. s.d. « Polish historical boundaries » [Frontières historiques de la Pologne]. Comprend des fichiers shapefile représentant les frontières de la Pologne à l’époque du troisième partage, celles du duché de Varsovie en 1807, du royaume de Pologne sous les tsars et de la Pologne de l’entre-deux-guerres, ainsi que les voïvodies de 1945 à 1968. Bibliothèque de l’université de Chicago. <https://www.lib.uchicago.edu/e/collections/maps/uofcgis.html>{:target="_blank"}
+Référence du jeu de données : Brown, Sam. s.d. « Polish historical boundaries ». Comprend des fichiers shapefile représentant les frontières de la Pologne à l’époque du troisième partage, celles du duché de Varsovie en 1807, du royaume de Pologne sous les tsars et de la Pologne de l’entre-deux-guerres, ainsi que les voïvodies de 1945 à 1968. Bibliothèque de l’université de Chicago. [URL](https://www.lib.uchicago.edu/e/collections/maps/uofcgis.html){:target="_blank"}
 
 Consultez les ressources disponibles sur le site du [Historical GIS Research Network](http://hgis.org.uk/){:target="_blank"} (réseau de recherche sur les SIG historiques). Examinez les jeux de données disponibles et comparez-les. Recherchez en particulier des informations sur l’origine des données, leur conception et leur création, ainsi que sur l’environnement technique dans lequel le jeu de données a été créé.
 
 <!-- section -->
 
-### Suggestions de lecture et de consultation
+### Suggestions de lecture/vidéos
 <!-- section-contents --> 
 
-*On GIS historical criticism*
+*Sur la critique de SIG historiques*
 
-Wilm, Julius (13 avril 2023). «Layering in GIS as a Method of Historical Deconstruction and Source Criticism» [La superposition des couches dans les SIG comme méthode de déconstruction historique et de critique des sources]. *TRAFO – Blog for Transregional Research*. DOI. <https://doi.org/10.58079/ut6o>{:target="_blank"} (consulté le 28 mai 2025)
+Pinol, Jean-Luc. « Les systèmes d'information géographique et la pratique de l'histoire ». *Revue d’histoire moderne & contemporaine*, 2011/5 n° 58-4bis, 2011. p.111-126. [DOI](https://doi.org/10.3917/rhmc.585.0111){:target="_blank"}
+
+Wilm, Julius (13 avril 2023). «Layering in GIS as a Method of Historical Deconstruction and Source Criticism» [La superposition des couches dans les SIG comme méthode de déconstruction historique et de critique des sources]. *TRAFO – Blog for Transregional Research*. [DOI](https://doi.org/10.58079/ut6o){:target="_blank"} (consulté le 10 décembre 2026)
 
 *Projets historiques utilisant les SIG*
+
+Alpage. AnaLyse diachronique de l'espace urbain PArisien : approche GEomatique. [https://alpage.huma-num.fr/](https://alpage.huma-num.fr/){:target="_blank"}
+
+Montréal, l’avenir du passé. [https://map.cieq.ca/fr/](https://map.cieq.ca/fr/){:target="_blank"}
 
 American Panorama. An Atlas of United States History. <https://dsl.richmond.edu/panorama/>{:target="_blank"}
 
@@ -143,6 +149,8 @@ Julius Wilm. Land Acquisition and Marginalization in the US West and South, 1863
 Yan Wu, Cameron Blevins, Steven Braun. Gossamer Network. Site complémentaire de l’ouvrage de Cameron Blevins, Paper Trails : The US Post and the Making of the American West (Oxford University Press, 2021). <https://gossamernetwork.com/>{:target="_blank"}
 
 *Études de cas de recherches historiques utilisant les SIG*
+
+Costa, Laurent., et al. « Introduction : Ville et cartographie numérique ». *Histoire urbaine*, 2024/2 n° 70, 2024. p.9-14. [URL](shs.cairn.info/revue-histoire-urbaine-2024-2-page-9?lang=fr){:target="_blank"}.
 
 Vieira Paulino, Joana. 2025. « Child Abandonment in 19th Century Lisbon : The Provenance and Distribution of Foundlings Through a GIS Lens » [L’abandon d’enfants à Lisbonne au XIXᵉ siècle : origine et répartition des enfants trouvés à travers le prisme des SIG]. Revue européenne de géographie 16 (1):s75-s89. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.j.pau.75.89){:target="_blank"}
 
