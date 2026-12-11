@@ -2,28 +2,29 @@
 layout: assignment
 unit: digital-maps 
 lang: fr
-title: "Accessing maps in the digital age"
+title: "Accéder aux cartes à l’ère numérique : le rôle des répertoires en ligne"
 cover:
 documents:
   - 
 tags:
 outcomes: 
-  - S'entraîner à l'analyse critique des archives cartographiques numériques pour évaluer la provenance d'une carte
-  -  
+  - Analyser de manière critique un répertoire numérique afin d’évaluer la provenance d’une carte.
+  - Reconnaître la diversité des répertoires numériques donnant accès à des cartes.
+  - Repérer les différentes formes de participation collaborative à la description archivistique des cartes
 order: 1
 ---
-In today’s digital age, it is easier to access maps than ever before. Large-scale digitisation efforts at libraries and archives have made maps far more easily available through online access. Digital libraries and repositories offer multiple cartographic sources, although not all maps are openly accessible and there can be disparities between the quality of digitisation, the technical features and the additional information provided for each map. This may reflect different purposes or conditions in which the archive was created, different means of funding, or different levels of community investment.
+À l’ère numérique, l’accès aux cartes est plus facile que jamais. Les vastes opérations de numérisation menées par les bibliothèques et les archives ont considérablement élargi l’accès aux collections cartographiques en ligne. De nombreux répertoires et plateformes numériques mettent ainsi à disposition une grande variété de sources cartographiques. Toutefois, toutes les cartes ne sont pas librement accessibles, et des différences importantes peuvent exister quant à la qualité de la numérisation, aux fonctionnalités techniques offertes ou aux informations contextuelles fournies. Ces disparités peuvent s’expliquer par les objectifs des institutions concernées, les conditions dans lesquelles les collections ont été constituées, les ressources financières disponibles ou encore le degré d’investissement des communautés qui les entretiennent.
 
 <!-- more -->
 
 <!-- briefing-student -->
 
-### 1.a Consulting digital map archives | 15 mins  
+### 1.a Consulter les archives cartographiques numériques | 15 mins  
 <!-- section-contents -->
  
-Each online library has its advantages and disadvantages, and these vary depending on the intended use of the resources and the research question(s) being studied. For some projects, a simple map giving an overview of a certain region may be sufficient; other projects may necessitate very large-scale maps, including detailed information about the date of production, the publisher, etc. In any case, the information provided by a map repository should allow historians to establish with certainty the provenance of the map and the available resources.
+Chaque répertoire cartographique en ligne présente des avantages et des limites, qui varient selon l'usage envisagé des ressources et les questions de recherche étudiées. Pour certains projets, une carte offrant une vue d'ensemble d'une région peut suffire. D'autres nécessitent des cartes à grande échelle, accompagnées d'informations détaillées sur leur date de réalisation, leur auteur, leur éditeur ou leur provenance. Dans tous les cas, les informations fournies par un répertoire cartographique doivent permettre aux historiens et historiennes d'établir l'origine de la carte et d'identifier les ressources disponibles.
 
-The following list is a selection of online map libraries that may be of interest for historians. There are many more, but we can start exploring here:
+La liste suivante présente une sélection de répertoires cartographiques en ligne susceptibles d'intéresser les historiens et historiennes. Il en existe bien d'autres, mais ces exemples offrent un point de départ pour explorer les ressources cartographiques accessibles dans les environnements numériques.
 
 
 [OldMapsOnline](https://www.oldmapsonline.org/){:target="_blank"}
@@ -38,68 +39,71 @@ The following list is a selection of online map libraries that may be of interes
 
 [Mapster](http://igrek.amzp.pl/){:target="_blank"}
 
-Please follow the links provided above. Select at least three repositories and compare them by looking for the following information:
+Veuillez suivre les liens fournis ci-dessus Sélectionnez au moins trois répertoires et comparez-les en recherchant les informations suivantes :
 
 
-1. Who is the creator of the website?
+1. Qui est à l’origine du site web ?
 
-2. What is the purpose of the website?
+2. Quel est l’objectif du site web ?
 
-3. What kind of maps does the website provide? Explore the geographic/ thematic scope and language(s) available
+3. Quel type de cartes le site propose-t-il ? Examinez la couverture géographique et thématique ainsi que les langues disponibles.
 
-4. How are the maps displayed? You may find static images (photos of digitised maps) or more interactive artefacts – known as [geographic information systems](https://en.wikipedia.org/wiki/Geographic_information_system) – that provide several layers of information (more on these in assignment 4).
+4. Comment les cartes sont-elles présentées ? Vous trouverez peut-être des images statiques (photographies de cartes numérisées) ou des ressources plus interactives, appelées [systèmes d’information géographique](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27information_g%C3%A9ographique){:target="_blank"}, qui comportent plusieurs couches d’informations (voir l’exercice 4 à ce sujet).
 
-5. Can the maps be downloaded and reused (republished, remixed, etc.) without copyright restrictions? What kind of explicit permission do the users have, if any?
+5. Les cartes peuvent-elles être téléchargées et réutilisées (republiées, remaniées, etc.) sans restrictions liées au droit d’auteur ? De quelles autorisations explicites les utilisateurs disposent-ils, le cas échéant ?
 
 
 <!-- section -->
 
-### 1.b Understanding maps in the archive  | 10 mins
+### 1.b Comprendre les cartes conservées dans les archives | 10 mins
 <!-- section-contents -->
-Maps convey both explicit and implicit information about the time, place and perceived realities they represent. To contextualise and critically evaluate maps as historical sources, systematic descriptive information, known as [metadata](https://en.wikipedia.org/wiki/Metadata), is essential. The availability and quality of these metadata are a key added value that archives offer to historians. The following exercise invites you to explore this dimension and to understand how important it is in critically assessing both the repository and the map itself.
+Les cartes véhiculent des informations explicites et implicites sur l’époque, le lieu et les réalités telles qu’elles étaient perçues et représentées. Pour contextualiser les cartes et les évaluer de manière critique en tant que sources historiques, il est essentiel de disposer d’informations descriptives systématiques, appelées [métadonnées](https://fr.wikipedia.org/wiki/M%C3%A9tadonn%C3%A9e){:target="_blank"}. La disponibilité et la qualité de ces métadonnées constituent une valeur ajoutée majeure des archives pour les historiens. L’exercice suivant vous invite à examiner cette dimension et à comprendre son importance dans l’évaluation critique tant du répertoire que de la carte elle-même.
 
-Compare topographic maps which you can find at [Kartenforum](https://kartenforum.slub-dresden.de/en/){:target="_blank"} and [Arcanum](https://maps.arcanum.com/en/){:target="_blank"}.
+Comparez les cartes topographiques disponibles sur les sites de [Kartenforum](https://kartenforum.slub-dresden.de/en/){:target="_blank"} et d’[Arcanum](https://maps.arcanum.com/en/){:target="_blank"}.
 
-1. Pick one map you find interesting in each of these repositories
-2. Explore what kind of additional information you can find for each map: date of publication, date of digitisation, publisher, author, etc. 
+1. Choisissez une carte qui vous intéresse dans chacun de ces répertoires
+2. Examinez le type d’informations complémentaires disponibles pour chaque carte : date de publication, date de numérisation, éditeur, auteur, etc. 
 
-Now reflect on the following: 
+Réfléchissez ensuite aux questions suivantes :
 
-1. Is there information you need that is missing? If so, why might that be? 
-2. What would you define as the advantages and disadvantages of these two online libraries? Think in terms of accessibility, possibility of reuse, available information or anything else that comes to mind. 
-3. What sort of research might be done with the maps provided?
+1. Certaines informations dont vous avez besoin sont-elles manquantes ? Si oui, pourquoi pourraient-elles faire défaut ?
+2. Quels sont, selon vous, les avantages et les inconvénients de ces deux bibliothèques en ligne ? Prenez en considération l’accessibilité, les possibilités de réutilisation, les informations disponibles et tout autre aspect qui vous paraît pertinent.
+3. Quels types de recherches pourrait-on mener à partir des cartes proposées ?
 
 
 <!-- section -->
 
-### 1.c The collaborative map archive  | 15 mins
+### 1.c Les archives cartographiques collaboratives | 15 mins
 <!-- section-contents -->
-At least two of these websites, [OldMapsOnline](https://www.oldmapsonline.org/){:target="_blank"} and [Virtuelles Kartenforum](https://kartenforum.slub-dresden.de/en){:target="_blank"}, involve the active participation of volunteer contributors who are not part of the institution or team that runs the map repository. 
-> Tip – to find this information, explore the “about” or “community” pages.
+Au moins deux des sites web suivants, [OldMapsOnline](https://www.oldmapsonline.org/){:target="_blank"} et [Virtuelles Kartenforum](https://kartenforum.slub-dresden.de/en){:target="_blank"}, font appel à la participation active de contributeurs et contributrices volontaires qui ne font pas partie de l’institution ou de l’équipe chargée de gérer le répertoire cartographique.
+> Conseil : pour trouver ces informations, consultez les pages « À propos » ou « Communauté ».
 
-Explore these two repositories based on the following questions:  
+Étudiez ces deux répertoires en vous appuyant sur les questions suivantes :
+1. Que demande-t-on aux contributeurs et contributrices volontaires de faire ? Quel est l’objectif de leur participation ?
 
-1. What are volunteer contributors asked to do? What is the purpose of involving them? 
+2. Comment les contributeurs et contributrices bénévoles participent-ils concrètement ? Que doivent-ils faire pour pouvoir contribuer ? Le site web comporte-t-il des rubriques spécifiquement consacrées à cet aspect collaboratif ?
 
-2. How do volunteer contributors actually contribute in practice? What do they need to do to be able to contribute? Are there specific parts of the website dedicated to this collaborative aspect? 
+3. Les contributeurs bénévoles doivent-ils respecter des consignes précises ou chacun peut-il contribuer librement, à sa manière ?
 
-3. Are there specific instructions volunteer contributors need to follow (guidelines) or is anyone allowed to contribute as they wish? 
+4. Comment les contributions sont-elles vérifiées et validées ?
 
-4. How are the contributions checked and approved?
+5. Comment les contributions sont-elles attribuées à leurs auteurs ? Les contributeurs sont-ils identifiés ou leur contribution est-elle reconnue ?
 
-5. How are the contributions credited? Are contributors visible or rewarded?
-
-Now reflect on the following question: would these contributions be possible without the existence of a website? If there had not been a website, could external users have found another way to get involved and contribute their knowledge? Reflecting on this should help you to understand how digital technologies and the web enable the formation of [communities](https://en.wikipedia.org/wiki/Community_of_practice) around domains and resources of perceived shared interest. Such “zones” can bring historians into contact with citizen science and participatory practices.
+Réfléchissez ensuite à la question suivante : ces contributions seraient-elles possibles sans l’existence d’un site web ? En l’absence d’un tel site, les utilisateurs extérieurs auraient-ils pu trouver un autre moyen de participer et de mettre leurs connaissances à contribution ? Cette réflexion devrait vous aider à comprendre comment les technologies numériques et le Web favorisent la formation de [communautés](https://fr.wikipedia.org/wiki/Communaut%C3%A9_de_pratique){:target="_blank"} autour de domaines et de ressources que leurs membres considèrent comme présentant un intérêt commun. Ces « espaces » peuvent mettre les historiens en contact avec les pratiques de sciences citoyennes et de participation collaborative.
 
 
 <!-- section -->
 
-### Reading/viewing suggestions
+### Suggestions de lectures/vidéos
 <!-- section-contents --> 
 
-Volynskaya, Alina. “Chapter 1: Traditional Archive, Knowledge Repository and the Digital”. In *Digital Archives of Science: Revisiting the Vestiges of Knowledge-Making*, 23-37. De Gruyter Oldenbourg, 2026. [DOI](https://doi.org/10.1515/9783111729664-003)
+Arnaud, Jean-Luc. « Nouvelles méthodes, nouveaux usages de la cartographie et de l'analyse spatiale en histoire ». Dans *Les historiens et l’informatique : un métier à réinventer*, edité par Genet Jean-Philippe; Zorzi Andrea. Ecole française de Rome, pp.199-220, 2011. [URL](https://shs.hal.science/halshs-01219083v1)
 
-Salimi, Hamid, Somayeh Fadaei Nezhad Bahramjerdi, and Rana Tootoonchi. 2025. “The Role of Geographic Information Systems (GIS) in Participatory Conservation of Heritage Areas”. *European Journal of Geography* 16 (1):s1-s11. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.h.sal.1.11)
+Legris, Mathilde. « Comment on a fabriqué les cartes ». *Conflits*. 3 octobre 2026. [URL](https://www.revueconflits.com/histoire-comment-on-a-fabrique-les-cartes/)
+
+Volynskaya, Alina. « Chapter 1 : Traditional Archive, Knowledge Repository and the Digital » *(Chapitre 1 : Les archives traditionnelles, les répertoires de connaissances et le numérique)*. Publié dans *Digital Archives of Science: Revisiting the Vestiges of Knowledge-Making*, 23-37. De Gruyter Oldenbourg, 2026. [DOI](https://doi.org/10.1515/9783111729664-003){:target="_blank"}
+
+Salimi, Hamid, Somayeh Fadaei Nezhad Bahramjerdi, et Rana Tootoonchi. 2025. « The Role of Geographic Information Systems (GIS) in Participatory Conservation of Heritage Areas » [Le rôle des systèmes d’information géographique (SIG) dans la conservation participative des zones patrimoniales]. *Revue européenne de géographie* 16 (1):s1-s11. [DOI](https://doi.org/10.48088/ejg.si.spat.hum.h.sal.1.11){:target="_blank"}
 
 
 <!-- briefing-teacher -->
