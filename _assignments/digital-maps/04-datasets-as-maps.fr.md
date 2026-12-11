@@ -163,18 +163,10 @@ La chaîne publique européenne Arte propose une émission intitulée « Le Dess
 
 [Quand la mer monte : un enjeu mondial &#124; Le Dessous des cartes &#124; ARTE](https://www.arte.tv/fr/videos/119961-011-A/le-dessous-des-cartes/){:target="_blank"} (12min16)
 
-En anglais
-[Mapping the World. Rising Sea Levels: A Global Issue](https://www.arte.tv/en/videos/119961-011-A/mapping-the-world/){:target="_blank"}
-
-In German
-[Mit offenen Karten. Der Globale Anstieg des Meerespiegels](https://www.arte.tv/de/videos/119961-011-A/mit-offenen-karten/){:target="_blank"}
-
 
 *Ressources pédagogiques pour acquérir des compétences techniques en SIG*
 
-Hafen, Konrad. QGIS Tutorial for Beginners [Tutoriel QGIS pour débutants]. 11 novembre 2021. Disponible à l’adresse suivante : <https://opensourceoptions.com/qgis-tutorial-for-beginners/>{:target="_blank"}
-
-Geospatial School. QGIS for Beginners [QGIS pour débutants]. Vidéo YouTube 26 janvier 2021. 50:40 minutes. <https://youtu.be/Eg4_duqH5Q4>{:target="_blank"}
+UMR 5319 PASSAGES/UMR 6554 LETG. Tutoriel QGis. [URL](https://tutoqgis.cnrs.fr/){:target="_blank"}
 
 
 <!-- briefing-teacher -->
