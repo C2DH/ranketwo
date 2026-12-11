@@ -14,7 +14,7 @@ order: 5
 ---
 *Par Eliane Schmid* 
 
-Tous les exemples de cartes étudiés dans les exercices précédents montrent à quel point leur conception peut varier, malgré le consensus général sur les éléments que la plupart d’entre elles devraient comporter. Nous avons également appris que la cartographie a pour objectif premier de transmettre des informations : les utilisateurs doivent pouvoir se représenter l’espace et comprendre les données, tout en étant amenés à s’intéresser à un récit particulier. Au-delà de ces exemples de cartes plus conventionnels, il existe toutefois un mouvement qui cherche à lever le voile scientifique dont les cartes sont parées. Les cartes ne représentent pas une vérité *unique*. Nous avons appris, à travers le récit *De la rigueur de la science*, que cela n’est ni possible ni souhaitable.
+Tous les exemples de cartes étudiés dans les exercices précédents montrent à quel point leur conception peut varier, malgré le consensus général sur les éléments que la plupart d’entre elles devraient comporter. Nous avons également appris que la cartographie vise avant tout à transmettre des informations : elle doit permettre aux personnes qui consultent une carte de se représenter l’espace, de comprendre les données et de s’intéresser à un récit particulier. Au-delà de ces exemples de cartes plus conventionnels, il existe toutefois un mouvement qui cherche à lever le voile scientifique dont les cartes sont parées. Les cartes ne représentent pas une vérité *unique*. Nous avons appris, à travers le récit *De la rigueur de la science*, que cela n’est ni possible ni souhaitable.
 
 <!-- more -->
 
@@ -23,7 +23,7 @@ Tous les exemples de cartes étudiés dans les exercices précédents montrent �
 ### 5.a Lire les cartes à contre-courant | 15 mins
 <!-- section-contents -->
 
-Regardez les six premières minutes du documentaire [This Is Not an Atlas – A Documentary on Counter-Cartographies](https://www.youtube.com/watch?v=T8-GKyy3j6I){:target="_blank"} [Ceci n’est pas un atlas – Un documentaire sur les contre-cartographies].
+Regardez les six premières minutes du documentaire sur les contre-cartographie [Ceci n’est pas un atlas](https://www.youtube.com/watch?v=T8-GKyy3j6I){:target="_blank"} (en anglais et sous-titré en français). 
 
 Répondez ensuite aux questions suivantes.
 
@@ -56,11 +56,14 @@ Réfléchissez à la manière dont votre parcours personnel façonne votre perce
 
 <!-- section -->
 
-### Suggestions de lecture et de consultation
+### Suggestions de lecture/vidéos
 <!-- section-contents --> 
 
-Zwer, Nepthys. « When Jacques Bertin anticipated radical cartography. » *imago mundi*, 31 octobre 2023. <https://www.imagomundi.fr/article51.html>{:target="_blank"}
+Zwer, Nepthys. « Quand Jacques Bertin anticipait la cartographie radicale » *imago mundi*, 7 juillet 2023. [URL](https://www.imagomundi.fr/article51.html){:target="_blank"}
 
 kollektiv orangotango+, ed. 2018. *This Is Not an Atlas: A Global Collection of Counter-Cartographies*. Bielefeld: transcript-Verlag. [DOI](https://doi.org/10.14361/9783839445198){:target="_blank"}.
+
+Tracks. *Contre-cartographie : ce que Google Maps ne vous montre pas*. *ARTE arte.fr*. s. d. [URL](https://www.arte.tv/fr/videos/119473-020-A/tracks/){:target="_blank"} Consulté le 11 décembre 2026. 
+
 
 <!-- briefing-teacher -->
