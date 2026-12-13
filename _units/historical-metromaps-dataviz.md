@@ -33,7 +33,7 @@ cover:
   caption: "" 
 order:  
 og:
-  description: ""
+  description: "https://commons.wikimedia.org/wiki/File:Kyiv_metro_history_-_map_only.gif"
 ---
 
 This lesson offers an introduction to the critical analysis of metro maps as both historical sources and data visualisations. What you learn in this lesson can be applied to various types of data visualisation, as well as to maps of metro systems in various cities and historical periods.
